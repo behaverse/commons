@@ -1,0 +1,59 @@
+{
+  "id": "msg_eight_white_eight_black_buttons",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "832ed98c",
+      "text": "You will see 8 white and 8 black buttons on the screen, each with a digit or letter on it."
+    },
+    "de": {
+      "version": 1,
+      "hash": "8de3a9fe",
+      "text": "Auf dem Bildschirm sehen Sie 8 weiße und 8 schwarze Schaltflächen, jeweils mit einer Ziffer oder einem Buchstaben.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "d6e4c67f",
+      "text": "Verá en la pantalla 8 botones blancos y 8 botones negros, cada uno con un dígito o una letra.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "9619d715",
+      "text": "روی صفحه 8 دکمهٔ سفید و 8 دکمهٔ سیاه می‌بینید که روی هر کدام یک رقم یا حرف است.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "24fa64f6",
+      "text": "Vous verrez à l'écran 8 boutons blancs et 8 boutons noirs, portant chacun un chiffre ou une lettre.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "62eb5951",
+      "text": "Dir gesitt um Ecran 8 wäiss an 8 schwaarz Knäppercher, jiddereen mat enger Zëffer oder engem Buschtaf.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "874e7a30",
+      "text": "Verá no ecrã 8 botões brancos e 8 botões pretos, cada um com um dígito ou uma letra.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_lets_practice_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "a6194033",
+      "text": "Let's practice!"
+    },
+    "de": {
+      "version": 1,
+      "hash": "1d39cf8e",
+      "text": "Üben wir!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "ddad6e6c",
+      "text": "¡Practiquemos!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "094cde7d",
+      "text": "تمرین کنیم!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "a5bb9fb6",
+      "text": "Entraînons-nous !",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "c113562b",
+      "text": "Loosst eis üben!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "19a34651",
+      "text": "Vamos treinar!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

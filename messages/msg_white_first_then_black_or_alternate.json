@@ -1,0 +1,59 @@
+{
+  "id": "msg_white_first_then_black_or_alternate",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "d6e2e684",
+      "text": "If the first two buttons are white, click on all the white buttons in ascending order, then click on all black buttons in ascending order.\n\nIf the first two buttons have different colors, click alternatively on white and black, in ascending order."
+    },
+    "de": {
+      "version": 1,
+      "hash": "77a2f9cc",
+      "text": "Wenn die ersten beiden Schaltflächen weiß sind, klicken Sie alle weißen Schaltflächen in aufsteigender Reihenfolge an, danach alle schwarzen Schaltflächen in aufsteigender Reihenfolge.\n\nWenn die ersten beiden Schaltflächen verschiedene Farben haben, klicken Sie abwechselnd auf eine weiße und eine schwarze Schaltfläche, in aufsteigender Reihenfolge.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "3b3a6096",
+      "text": "Si los dos primeros botones son blancos, haga clic en todos los botones blancos en orden ascendente y luego en todos los botones negros en orden ascendente.\n\nSi los dos primeros botones son de colores distintos, haga clic alternativamente en uno blanco y uno negro, en orden ascendente.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "ad477b0b",
+      "text": "اگر دو دکمهٔ اول سفیدند، بر همهٔ دکمه‌های سفید به ترتیب صعودی کلیک کنید و سپس بر همهٔ دکمه‌های سیاه به ترتیب صعودی.\n\nاگر دو دکمهٔ اول رنگ‌های متفاوت دارند، به‌نوبت بر یک دکمهٔ سفید و یک دکمهٔ سیاه کلیک کنید، به ترتیب صعودی.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "6bf51211",
+      "text": "Si les deux premiers boutons sont blancs, cliquez sur tous les boutons blancs dans l'ordre croissant, puis sur tous les boutons noirs dans l'ordre croissant.\n\nSi les deux premiers boutons sont de couleurs différentes, cliquez alternativement sur un blanc et sur un noir, dans l'ordre croissant.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "05fe0eea",
+      "text": "Wann déi éischt zwee Knäppercher wäiss sinn, klickt all wäiss Knäppercher an opsteigender Reihenfolleg un, duerno all schwaarz Knäppercher an opsteigender Reihenfolleg.\n\nWann déi éischt zwee Knäppercher ënnerschiddlech Faarwe hunn, klickt ofwiesselnd op e wäisst an e schwaarzt Knäppchen, an opsteigender Reihenfolleg.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "082fa367",
+      "text": "Se os dois primeiros botões forem brancos, clique em todos os botões brancos por ordem crescente e depois em todos os botões pretos por ordem crescente.\n\nSe os dois primeiros botões tiverem cores diferentes, clique alternadamente num botão branco e num preto, por ordem crescente.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

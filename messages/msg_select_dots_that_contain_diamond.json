@@ -1,0 +1,59 @@
+{
+  "id": "msg_select_dots_that_contain_diamond",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "eae609f5",
+      "text": "After all the dots have stopped moving, you will be asked to select all the dots that contain a diamond by clicking on them."
+    },
+    "de": {
+      "version": 1,
+      "hash": "cc23e5d8",
+      "text": "Wenn sich alle Punkte nicht mehr bewegen, werden Sie aufgefordert, alle Punkte auszuwählen, die eine Raute enthalten, indem Sie sie anklicken.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "a8a52371",
+      "text": "Cuando todos los puntos se hayan detenido, se le pedirá que seleccione, haciendo clic en ellos, todos los puntos que contengan un rombo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "362fd070",
+      "text": "وقتی همهٔ نقطه‌ها از حرکت ایستادند، از شما خواسته می‌شود با کلیک کردن، همهٔ نقطه‌هایی را که لوزی دارند انتخاب کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "bd519f5f",
+      "text": "Quand tous les points se seront arrêtés, on vous demandera de sélectionner, en cliquant dessus, tous les points qui contiennent un losange.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ae1e3b89",
+      "text": "Wann all Punkten opgehalen hunn, sech ze beweegen, gitt Dir opgefuerdert, all Punkten ze wielen, déi eng Raut enthalen, andeems Dir drop klickt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "2b8ec63a",
+      "text": "Quando todos os pontos pararem de se mover, ser-lhe-á pedido que selecione, clicando neles, todos os pontos que contêm um losango.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

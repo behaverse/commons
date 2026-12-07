@@ -1,0 +1,59 @@
+{
+  "id": "msg_click_option_that_completes_pattern",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 2,
+      "hash": "77bede8b",
+      "text": "Click on the option that completes the pattern."
+    },
+    "de": {
+      "version": 1,
+      "hash": "fd11218f",
+      "text": "Klicken Sie auf die Option, die das Muster vervollständigt.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "d7a8300c",
+      "text": "Haga clic en la opción que completa el patrón.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "df86e24c",
+      "text": "بر گزینه‌ای کلیک کنید که الگو را کامل می‌کند.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "caf23923",
+      "text": "Cliquez sur l'option qui complète le motif.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "1f2982d2",
+      "text": "Klickt op d'Optioun, déi d'Muster vervollstänneg.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "e934f418",
+      "text": "Clique na opção que completa o padrão.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

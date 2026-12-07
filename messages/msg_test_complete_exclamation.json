@@ -1,0 +1,59 @@
+{
+  "id": "msg_test_complete_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "34876e5b",
+      "text": "Test complete!"
+    },
+    "de": {
+      "version": 1,
+      "hash": "4d8695ea",
+      "text": "Test abgeschlossen!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "eb83c7dc",
+      "text": "¡Prueba completada!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "f1539c95",
+      "text": "آزمون کامل شد!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "8fdbb9c2",
+      "text": "Test terminé !",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "7ea29427",
+      "text": "Test ofgeschloss!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "6e30add3",
+      "text": "Teste concluído!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

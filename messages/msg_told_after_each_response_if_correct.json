@@ -1,0 +1,59 @@
+{
+  "id": "msg_told_after_each_response_if_correct",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "6292ba5a",
+      "text": "You will be told after each response whether your choice was correct or not."
+    },
+    "de": {
+      "version": 1,
+      "hash": "69ce6ef1",
+      "text": "Nach jeder Antwort wird Ihnen mitgeteilt, ob Ihre Wahl richtig war oder nicht.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "a5655eea",
+      "text": "Después de cada respuesta se le dirá si su elección fue correcta o no.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "4b97b692",
+      "text": "پس از هر پاسخ به شما گفته می‌شود که انتخابتان درست بود یا نه.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "3da840a5",
+      "text": "Après chaque réponse, on vous dira si votre choix était correct ou non.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "c22a00ca",
+      "text": "No all Äntwert gëtt Iech gesot, ob Är Wiel richteg war oder net.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "8071a169",
+      "text": "Depois de cada resposta, ser-lhe-á dito se a sua escolha estava correta ou não.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_test_contains_blocks_each_lasts_minutes",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "371e82c2",
+      "text": "This test contains {test_block_count, plural, one {# block} other {# blocks}} and each block lasts {block_duration_in_minutes, plural, one {# minute} other {# minutes}}."
+    },
+    "de": {
+      "version": 1,
+      "hash": "8a299ada",
+      "text": "Dieser Test enthält {test_block_count, plural, one {# Block} other {# Blöcke}}, und jeder Block dauert {block_duration_in_minutes, plural, one {# Minute} other {# Minuten}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "b019f648",
+      "text": "Esta prueba contiene {test_block_count, plural, one {# bloque} other {# bloques}} y cada bloque dura {block_duration_in_minutes, plural, one {# minuto} other {# minutos}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "f708b915",
+      "text": "این آزمون {test_block_count, plural, one {# بلوک} other {# بلوک}} دارد و هر بلوک {block_duration_in_minutes, plural, one {# دقیقه} other {# دقیقه}} طول می‌کشد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "c6d6e926",
+      "text": "Ce test comporte {test_block_count, plural, one {# bloc} other {# blocs}}, et chaque bloc dure {block_duration_in_minutes, plural, one {# minute} other {# minutes}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "1c735d37",
+      "text": "Dësen Test enthält {test_block_count, plural, one {# Block} other {# Bléck}}, an all Block dauert {block_duration_in_minutes, plural, one {# Minutt} other {# Minutten}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "b80a6f62",
+      "text": "Este teste contém {test_block_count, plural, one {# bloco} other {# blocos}} e cada bloco dura {block_duration_in_minutes, plural, one {# minuto} other {# minutos}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

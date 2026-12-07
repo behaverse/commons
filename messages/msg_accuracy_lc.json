@@ -1,0 +1,59 @@
+{
+  "id": "msg_accuracy_lc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "69fed781",
+      "text": "accuracy: {accuracy, number, percent}"
+    },
+    "de": {
+      "version": 1,
+      "hash": "e32fbaf9",
+      "text": "Genauigkeit: {accuracy, number, percent}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "8966faea",
+      "text": "precisión: {accuracy, number, percent}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "16813634",
+      "text": "دقت: {accuracy, number, percent}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "5c9a7081",
+      "text": "précision : {accuracy, number, percent}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "3d1135ea",
+      "text": "Genauegkeet: {accuracy, number, percent}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "c42c239a",
+      "text": "precisão: {accuracy, number, percent}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

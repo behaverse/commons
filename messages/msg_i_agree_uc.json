@@ -1,0 +1,53 @@
+{
+  "id": "msg_i_agree_uc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "99955b75",
+      "text": "I agree"
+    },
+    "de": {
+      "version": 1,
+      "hash": "0fda6b4e",
+      "text": "Ich bin damit einverstanden,",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "b763965e",
+      "text": "Estoy de acuerdo",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "12f26fe1",
+      "text": "موافقم",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "9ef09315",
+      "text": "Je suis d'accord",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "a3ece9d8",
+      "text": "Ech sinn averstanen",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "7c71a072",
+      "text": "Concordo",
+      "source_version": 1,
+      "status": "draft"
+    }
+  }
+}

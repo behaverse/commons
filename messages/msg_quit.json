@@ -1,0 +1,53 @@
+{
+  "id": "msg_quit",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "b3d25536",
+      "text": "Quit?"
+    },
+    "de": {
+      "version": 1,
+      "hash": "eb371f76",
+      "text": "Verlassen?",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "10498262",
+      "text": "¿Dejar?",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "f9183dac",
+      "text": "می خواهید خارج شوید؟",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ab499722",
+      "text": "Quitter ?",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "dfe38d5e",
+      "text": "Ophalen?",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "84b872a9",
+      "text": "Sair?",
+      "source_version": 1,
+      "status": "draft"
+    }
+  }
+}

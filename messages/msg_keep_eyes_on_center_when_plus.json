@@ -1,0 +1,59 @@
+{
+  "id": "msg_keep_eyes_on_center_when_plus",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "beba10fc",
+      "text": "Keep your eyes focused on the screen center when there is a +."
+    },
+    "de": {
+      "version": 1,
+      "hash": "359b11a9",
+      "text": "Richten Sie den Blick auf die Bildschirmmitte, wenn ein + zu sehen ist.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "a37127d2",
+      "text": "Mantenga la vista fija en el centro de la pantalla cuando aparezca un +.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "c462bffc",
+      "text": "وقتی علامت + هست، چشمتان را روی مرکز صفحه نگه دارید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "35126d50",
+      "text": "Gardez les yeux fixés sur le centre de l'écran quand il y a un +.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "035e10a9",
+      "text": "Hält Är Aen op d'Mëtt vum Ecran gerecht, wann e + ze gesinn ass.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "3c0aa784",
+      "text": "Mantenha o olhar fixo no centro do ecrã quando aparecer um +.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

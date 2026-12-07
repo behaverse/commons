@@ -1,0 +1,59 @@
+{
+  "id": "msg_type_letters_you_remember_in_order",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 2,
+      "hash": "bcf8ad52",
+      "text": "Type the letters you remember, in the same order they were shown."
+    },
+    "de": {
+      "version": 2,
+      "hash": "1dcbcde3",
+      "text": "Geben Sie die Buchstaben, an die Sie sich erinnern, in derselben Reihenfolge ein, in der sie gezeigt wurden.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 2,
+      "hash": "ee8cb28c",
+      "text": "Escriba las letras que recuerde, en el mismo orden en que se mostraron.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 2,
+      "hash": "b1a3c5f6",
+      "text": "حرف‌هایی را که به یاد دارید، به همان ترتیبی که نشان داده شدند تایپ کنید.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 2,
+      "hash": "68945c58",
+      "text": "Tapez les lettres dont vous vous souvenez, dans le même ordre que celui dans lequel elles ont été montrées.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 2,
+      "hash": "07a01a4a",
+      "text": "Tippt d'Buschtawen, un déi Dir Iech erënnert, an der selwechter Reihenfolleg an, an där se gewise goufen.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 2,
+      "hash": "8da70724",
+      "text": "Escreva as letras de que se lembra, pela mesma ordem em que foram mostradas.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

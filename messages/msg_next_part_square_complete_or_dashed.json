@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_part_square_complete_or_dashed",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "bb2fa082",
+      "text": "The next part of the test will be very similar to what you just experienced. The only difference now is that the square may be complete or dashed."
+    },
+    "de": {
+      "version": 1,
+      "hash": "97438b29",
+      "text": "Der nächste Teil des Tests ähnelt stark dem, was Sie gerade erlebt haben. Der einzige Unterschied ist, dass das Quadrat durchgezogen oder gestrichelt sein kann.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "9383ee56",
+      "text": "La siguiente parte de la prueba será muy parecida a lo que acaba de hacer. La única diferencia es que el cuadrado puede ser continuo o discontinuo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "e3b0d9ed",
+      "text": "بخش بعدی آزمون بسیار شبیه چیزی است که همین الان تجربه کردید. تنها تفاوت این است که مربع ممکن است پیوسته یا خط‌چین باشد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "8e035434",
+      "text": "La partie suivante du test sera très semblable à ce que vous venez de faire. La seule différence est que le carré peut être plein ou en pointillés.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "6dbc0be4",
+      "text": "Deen nächsten Deel vum Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt. Deen eenzegen Ënnerscheed ass, datt d'Quadrat duerchgezu oder gestrach ka sinn.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "58e88bac",
+      "text": "A parte seguinte do teste será muito semelhante ao que acabou de fazer. A única diferença é que o quadrado pode ser contínuo ou tracejado.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

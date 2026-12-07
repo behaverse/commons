@@ -1,0 +1,66 @@
+{
+  "id": "msg_grid_white_2_and_white_1_ringed",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "9296b240",
+      "image": "media/msg_grid_white_2_and_white_1_ringed/en.png",
+      "description": "A four-by-four grid of empty circles. In the third row, two of them hold buttons: a white button with the digit 2 and, to its right, a white button with the digit 1 inside a yellow ring."
+    },
+    "de": {
+      "version": 1,
+      "hash": "9296b240",
+      "image": "media/msg_grid_white_2_and_white_1_ringed/en.png",
+      "description": "Ein Raster aus vier mal vier leeren Kreisen. In der dritten Reihe enthalten zwei davon Schaltflächen: eine weiße Schaltfläche mit der Ziffer 2 und rechts davon eine weiße Schaltfläche mit der Ziffer 1 in einem gelben Ring.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "9296b240",
+      "image": "media/msg_grid_white_2_and_white_1_ringed/en.png",
+      "description": "Una cuadrícula de cuatro por cuatro círculos vacíos. En la tercera fila, dos de ellos contienen botones: un botón blanco con el dígito 2 y, a su derecha, un botón blanco con el dígito 1 dentro de un aro amarillo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "9296b240",
+      "image": "media/msg_grid_white_2_and_white_1_ringed/en.png",
+      "description": "شبکه‌ای چهار در چهار از دایره‌های خالی. در ردیف سوم، دو دایره دکمه دارند: یک دکمهٔ سفید با رقم 2 و، در سمت راست آن، یک دکمهٔ سفید با رقم 1 درون یک حلقهٔ زرد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "9296b240",
+      "image": "media/msg_grid_white_2_and_white_1_ringed/en.png",
+      "description": "Une grille de quatre sur quatre cercles vides. Sur la troisième ligne, deux d'entre eux contiennent des boutons : un bouton blanc portant le chiffre 2 et, à sa droite, un bouton blanc portant le chiffre 1 à l'intérieur d'un anneau jaune.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "9296b240",
+      "image": "media/msg_grid_white_2_and_white_1_ringed/en.png",
+      "description": "E Gitter vu véier mol véier eidele Kreeser. An der drëtter Rei hunn zwee dovun Knäppercher: e wäisst Knäppchen mat der Zëffer 2 an, riets dovun, e wäisst Knäppchen mat der Zëffer 1 an engem giele Rank.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "9296b240",
+      "image": "media/msg_grid_white_2_and_white_1_ringed/en.png",
+      "description": "Uma grelha de quatro por quatro círculos vazios. Na terceira linha, dois deles contêm botões: um botão branco com o algarismo 2 e, à sua direita, um botão branco com o algarismo 1 dentro de um anel amarelo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

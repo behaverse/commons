@@ -1,0 +1,59 @@
+{
+  "id": "msg_example_white_a_black_1",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "cae7bdf7",
+      "text": "Finally, in this example, because the first button is white with the letter “A” and the second button is black with the digit “1”, you need to click the buttons in this order:"
+    },
+    "de": {
+      "version": 1,
+      "hash": "8ee8dee4",
+      "text": "Da in diesem letzten Beispiel die erste Schaltfläche weiß mit dem Buchstaben „A“ und die zweite Schaltfläche schwarz mit der Ziffer „1“ ist, müssen Sie die Schaltflächen in dieser Reihenfolge anklicken:",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "fcf55c35",
+      "text": "Por último, en este ejemplo, como el primer botón es blanco con la letra “A” y el segundo botón es negro con el dígito “1”, debe hacer clic en los botones en este orden:",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "38493b80",
+      "text": "در پایان، در این مثال، چون دکمهٔ اول سفید با حرف «A» و دکمهٔ دوم سیاه با رقم «1» است، باید به این ترتیب بر دکمه‌ها کلیک کنید:",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ee7dd7c6",
+      "text": "Enfin, dans cet exemple, comme le premier bouton est blanc avec la lettre « A » et le deuxième bouton est noir avec le chiffre « 1 », vous devez cliquer sur les boutons dans cet ordre :",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "125d5f62",
+      "text": "Well an dësem leschte Beispill dat éischt Knäppchen wäiss ass mam Buschtaf „A“ an dat zweet Knäppchen schwaarz mat der Zëffer „1“, musst Dir d'Knäppercher an dëser Reihenfolleg unklicken:",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "80fcf00a",
+      "text": "Por fim, neste exemplo, como o primeiro botão é branco com a letra “A” e o segundo botão é preto com o dígito “1”, tem de clicar nos botões por esta ordem:",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

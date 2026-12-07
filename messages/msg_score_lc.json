@@ -1,0 +1,59 @@
+{
+  "id": "msg_score_lc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "e6bae8ea",
+      "text": "score: {score}"
+    },
+    "de": {
+      "version": 1,
+      "hash": "4c7a602e",
+      "text": "Punktzahl: {score}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "90dfaee8",
+      "text": "puntuación: {score}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "a556e3eb",
+      "text": "امتیاز: {score}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ad63c093",
+      "text": "score : {score}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "57c659dc",
+      "text": "Punkten: {score}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "16ebcf29",
+      "text": "pontuação: {score}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

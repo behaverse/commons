@@ -1,0 +1,57 @@
+{
+  "id": "msg_thank_you",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "8569efc4",
+      "text": "Thank you."
+    },
+    "de": {
+      "version": 1,
+      "hash": "f923f100",
+      "text": "Danke.",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "b600eea3",
+      "text": "Gracias.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "d8952e2f",
+      "text": "متشکرم.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "a99c2d78",
+      "text": "Merci.",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "a99c2d78",
+      "text": "Merci.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "7cc76ffb",
+      "text": "Obrigado/a.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

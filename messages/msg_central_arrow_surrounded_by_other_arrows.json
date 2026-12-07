@@ -1,0 +1,59 @@
+{
+  "id": "msg_central_arrow_surrounded_by_other_arrows",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "15f19814",
+      "text": "The central arrow will be surrounded by other arrows pointing either in the same or the opposite direction as the central arrow."
+    },
+    "de": {
+      "version": 1,
+      "hash": "df9c6dd6",
+      "text": "Der mittlere Pfeil ist von anderen Pfeilen umgeben, die entweder in dieselbe oder in die entgegengesetzte Richtung zeigen wie der mittlere Pfeil.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "4f0ca13f",
+      "text": "La flecha central estará rodeada de otras flechas que apuntan en la misma dirección que la flecha central o en la dirección contraria.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "ae73f2d6",
+      "text": "پیکان مرکزی را پیکان‌های دیگری احاطه کرده‌اند که یا هم‌جهت با پیکان مرکزی‌اند یا خلاف جهت آن.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "634774a6",
+      "text": "La flèche centrale sera entourée d'autres flèches, orientées soit dans la même direction que la flèche centrale, soit dans la direction opposée.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "fba956f2",
+      "text": "De mëttleren Pfeil ass vun anere Pfeiler ëmginn, déi entweder an déiselwecht Richtung oder an déi entgéint gesate Richtung weisen wéi de mëttleren Pfeil.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "21a7fe11",
+      "text": "A seta central estará rodeada de outras setas, que apontam na mesma direção da seta central ou na direção oposta.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_say_symbol_arrow_position_direction",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "df09d5ba",
+      "text": "Your job is to say which symbol was shown, and where and which direction the arrow was pointing."
+    },
+    "de": {
+      "version": 1,
+      "hash": "9e78dece",
+      "text": "Ihre Aufgabe ist es, anzugeben, welches Symbol gezeigt wurde und wo der Pfeil war und in welche Richtung er zeigte.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "9c776b22",
+      "text": "Su tarea es decir qué símbolo se mostró, y dónde estaba la flecha y hacia dónde apuntaba.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "bc18d97c",
+      "text": "کار شما این است که بگویید کدام نماد نمایش داده شد، و پیکان کجا بود و به کدام جهت اشاره می‌کرد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "67b24b0a",
+      "text": "Votre tâche est de dire quel symbole s'est affiché, ainsi que l'endroit où se trouvait la flèche et la direction dans laquelle elle pointait.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "5c314750",
+      "text": "Är Aufgab ass et, ze soen, wéi ee Symbol gewise gouf, a wou de Pfeil war a wéi eng Richtung e gewisen huet.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "b28eadcc",
+      "text": "A sua tarefa é dizer qual foi o símbolo mostrado e onde estava a seta e para onde apontava.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

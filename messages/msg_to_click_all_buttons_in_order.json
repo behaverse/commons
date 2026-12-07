@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_click_all_buttons_in_order",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "2a1330ab",
+      "text": "Your job is to click all the buttons in the correct order. The correct order is indicated by the first two buttons."
+    },
+    "de": {
+      "version": 1,
+      "hash": "1d4061c6",
+      "text": "Ihre Aufgabe ist es, alle Schaltflächen in der richtigen Reihenfolge anzuklicken. Die richtige Reihenfolge wird durch die ersten beiden Schaltflächen angezeigt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "9b0af4fb",
+      "text": "Su tarea es hacer clic en todos los botones en el orden correcto. El orden correcto lo indican los dos primeros botones.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "6b018196",
+      "text": "کار شما این است که بر همهٔ دکمه‌ها به ترتیب درست کلیک کنید. ترتیب درست را دو دکمهٔ اول نشان می‌دهند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "a9f368ee",
+      "text": "Votre tâche est de cliquer sur tous les boutons dans le bon ordre. Le bon ordre est indiqué par les deux premiers boutons.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "d1d4f16b",
+      "text": "Är Aufgab ass et, all Knäppercher an der richteger Reihenfolleg unzeklicken. D'richteg Reihenfolleg gëtt vun den éischte zwee Knäppercher ugewisen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "a5d9bf13",
+      "text": "A sua tarefa é clicar em todos os botões pela ordem correta. A ordem correta é indicada pelos dois primeiros botões.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

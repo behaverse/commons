@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_determine_if_two_images_same",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "cfdf56a9",
+      "text": "Your job is to determine if the two images are exactly the same or not."
+    },
+    "de": {
+      "version": 1,
+      "hash": "3e944d3c",
+      "text": "Ihre Aufgabe ist es, festzustellen, ob die beiden Bilder genau gleich sind oder nicht.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "051e14ca",
+      "text": "Su tarea es determinar si las dos imágenes son exactamente iguales o no.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "f9261c03",
+      "text": "کار شما این است که تشخیص دهید دو تصویر دقیقاً یکسان‌اند یا نه.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "54ac5a5b",
+      "text": "Votre tâche est de déterminer si les deux images sont exactement identiques ou non.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "7737dad7",
+      "text": "Är Aufgab ass et, festzestellen, ob déi zwee Biller genau dee selwechten sinn oder net.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "cd944587",
+      "text": "A sua tarefa é determinar se as duas imagens são exatamente iguais ou não.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

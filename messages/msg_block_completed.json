@@ -1,0 +1,59 @@
+{
+  "id": "msg_block_completed",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 2,
+      "hash": "1500d86e",
+      "text": "Block completed"
+    },
+    "de": {
+      "version": 2,
+      "hash": "316f2992",
+      "text": "Block abgeschlossen",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 2,
+      "hash": "6878cf7d",
+      "text": "Bloque completado",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 2,
+      "hash": "930c8f37",
+      "text": "بلوک تمام شد",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 2,
+      "hash": "3bd22b38",
+      "text": "Bloc terminé",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 2,
+      "hash": "67502274",
+      "text": "Block ofgeschloss",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 2,
+      "hash": "9703b33f",
+      "text": "Bloco concluído",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

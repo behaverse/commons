@@ -1,0 +1,59 @@
+{
+  "id": "msg_arrow_usually_right_sometimes_wrong",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "26330c8e",
+      "text": "You will see a star appear on the left or right side of the screen. Before the star appears, you will see on the center of the screen an arrow that points to the left and/or the right. Most of the time the star will appear where the arrow is pointing but sometimes the arrow will point in the wrong direction."
+    },
+    "de": {
+      "version": 1,
+      "hash": "a784f690",
+      "text": "Auf der linken oder rechten Seite des Bildschirms erscheint ein Stern. Bevor der Stern erscheint, sehen Sie in der Mitte des Bildschirms einen Pfeil, der nach links und/oder rechts zeigt. Meistens erscheint der Stern dort, wohin der Pfeil zeigt, manchmal zeigt der Pfeil jedoch in die falsche Richtung.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "5a217a3b",
+      "text": "Aparecerá una estrella en el lado izquierdo o derecho de la pantalla. Antes de que aparezca, verá en el centro de la pantalla una flecha que apunta hacia la izquierda y/o la derecha. La mayoría de las veces la estrella aparecerá donde apunta la flecha, pero a veces la flecha apuntará en la dirección equivocada.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "b59cb12e",
+      "text": "ستاره‌ای در سمت چپ یا راست صفحه ظاهر می‌شود. پیش از ظاهر شدن ستاره، در مرکز صفحه پیکانی می‌بینید که به چپ و/یا راست اشاره می‌کند. بیشتر اوقات ستاره همان‌جایی ظاهر می‌شود که پیکان اشاره می‌کند، اما گاهی پیکان به جهت اشتباه اشاره می‌کند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "884b5da1",
+      "text": "Une étoile apparaîtra à gauche ou à droite de l'écran. Avant son apparition, une flèche pointant vers la gauche et/ou vers la droite s'affichera au centre de l'écran. La plupart du temps, l'étoile apparaît là où la flèche pointe, mais parfois la flèche indique la mauvaise direction.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "551c866d",
+      "text": "Op der lénker oder rietser Säit vum Ecran erschéngt e Stär. Éier de Stär erschéngt, gesitt Dir an der Mëtt vum Ecran e Pfeil, dee no lénks an/oder no riets weist. Meeschtens erschéngt de Stär do, wou de Pfeil hinweist, mä heiansdo weist de Pfeil an déi falsch Richtung.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "08a7ccfa",
+      "text": "Vai aparecer uma estrela do lado esquerdo ou direito do ecrã. Antes de a estrela aparecer, verá no centro do ecrã uma seta que aponta para a esquerda e/ou para a direita. Na maioria das vezes, a estrela aparece no local para onde a seta aponta, mas por vezes a seta aponta na direção errada.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

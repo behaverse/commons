@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_remember_where_numbers_were",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "dbb4d636",
+      "text": "Your job is to remember where each of the numbers were before they disappeared."
+    },
+    "de": {
+      "version": 1,
+      "hash": "8983b9c0",
+      "text": "Ihre Aufgabe ist es, sich zu merken, wo die einzelnen Zahlen waren, bevor sie verschwunden sind.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "78773547",
+      "text": "Su tarea es recordar dónde estaba cada uno de los números antes de que desaparecieran.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "4b7b8171",
+      "text": "کار شما این است که به خاطر بسپارید هر یک از اعداد پیش از ناپدید شدن کجا بود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "3b118013",
+      "text": "Votre tâche est de retenir où se trouvait chacun des nombres avant leur disparition.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "2e6a5985",
+      "text": "Är Aufgab ass et, Iech ze merken, wou all eenzel Zuel war, ier se verschwonne sinn.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "dd1fb554",
+      "text": "A sua tarefa é memorizar onde estava cada um dos números antes de desaparecerem.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

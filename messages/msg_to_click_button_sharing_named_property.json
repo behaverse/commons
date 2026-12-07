@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_click_button_sharing_named_property",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "512353c2",
+      "text": "Your job is to click on the button that shares with the card the property that is named by the word on the screen."
+    },
+    "de": {
+      "version": 1,
+      "hash": "6508793a",
+      "text": "Ihre Aufgabe ist es, auf die Schaltfläche zu klicken, die mit der Karte die Eigenschaft gemeinsam hat, die das Wort auf dem Bildschirm nennt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "13023580",
+      "text": "Su tarea es hacer clic en el botón que comparte con la tarjeta la propiedad que nombra la palabra de la pantalla.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "f51e9f91",
+      "text": "کار شما این است که بر دکمه‌ای کلیک کنید که ویژگیِ نام‌برده‌شده با واژهٔ روی صفحه را با کارت مشترک دارد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "11f03e99",
+      "text": "Votre tâche est de cliquer sur le bouton qui partage avec la carte la propriété nommée par le mot affiché à l'écran.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "7e0f131f",
+      "text": "Är Aufgab ass et, op dat Knäppchen ze klicken, dat mat der Kaart d'Eegenschaft gemeinsam huet, déi vum Wuert um Ecran genannt gëtt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "8cc4cc42",
+      "text": "A sua tarefa é clicar no botão que partilha com o cartão a propriedade indicada pela palavra no ecrã.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

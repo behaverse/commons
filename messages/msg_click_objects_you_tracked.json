@@ -1,0 +1,59 @@
+{
+  "id": "msg_click_objects_you_tracked",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 2,
+      "hash": "2eb934e0",
+      "text": "Click on the objects you tracked."
+    },
+    "de": {
+      "version": 1,
+      "hash": "d906f571",
+      "text": "Klicken Sie die Objekte an, die Sie verfolgt haben.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "39ab89ca",
+      "text": "Haga clic en los objetos que ha seguido.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "45cf8abb",
+      "text": "بر شیءهایی که دنبال کردید کلیک کنید.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "264d54c0",
+      "text": "Cliquez sur les objets que vous avez suivis.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "554fae42",
+      "text": "Klickt d'Objete lass, déi Dir verfollegt hutt.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "99e36e92",
+      "text": "Clique nos objetos que acompanhou.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

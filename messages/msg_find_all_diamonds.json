@@ -1,0 +1,59 @@
+{
+  "id": "msg_find_all_diamonds",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "7a9bf0af",
+      "text": "Find all the diamonds."
+    },
+    "de": {
+      "version": 1,
+      "hash": "7122815b",
+      "text": "Finden Sie alle Rauten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "bec3b533",
+      "text": "Encuentre todos los rombos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "1b2b3986",
+      "text": "همهٔ لوزی‌ها را پیدا کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "b346740b",
+      "text": "Trouvez tous les losanges.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "9bacc25d",
+      "text": "Fannt all Rauten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "d67b7bbf",
+      "text": "Encontre todos os losangos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

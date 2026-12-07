@@ -1,0 +1,57 @@
+{
+  "id": "msg_hello_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "334d016f",
+      "text": "Hello!"
+    },
+    "de": {
+      "version": 1,
+      "hash": "357a57fe",
+      "text": "Hallo!",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "ffb94855",
+      "text": "¡Hola!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "903c0515",
+      "text": "سلام!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "bc744486",
+      "text": "Bonjour !",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "f4d63ac1",
+      "text": "Moien!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "c6c5876c",
+      "text": "Olá!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_after_symbol_and_arrow_click_both",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "11995123",
+      "text": "After the symbol and the arrow disappear, click on the button that corresponds to the symbol you saw and the button that matches the position and direction of the arrow you saw."
+    },
+    "de": {
+      "version": 1,
+      "hash": "afaa2f18",
+      "text": "Nachdem das Symbol und der Pfeil verschwunden sind, klicken Sie auf die Schaltfläche, die dem gesehenen Symbol entspricht, und auf die Schaltfläche, die der Position und der Richtung des gesehenen Pfeils entspricht.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "c80f0217",
+      "text": "Cuando el símbolo y la flecha desaparezcan, haga clic en el botón que corresponda al símbolo que vio y en el botón que corresponda a la posición y la dirección de la flecha que vio.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "bca9f582",
+      "text": "پس از ناپدید شدن نماد و پیکان، بر دکمه‌ای که با نمادِ دیده‌شده مطابقت دارد و بر دکمه‌ای که با جا و جهت پیکانِ دیده‌شده مطابقت دارد کلیک کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "16f10d22",
+      "text": "Une fois le symbole et la flèche disparus, cliquez sur le bouton qui correspond au symbole que vous avez vu, puis sur le bouton qui correspond à la position et à la direction de la flèche que vous avez vue.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "3ca854df",
+      "text": "Nodeems d'Symbol an de Pfeil verschwonne sinn, klickt op dat Knäppchen, dat dem Symbol entsprécht, dat Dir gesinn hutt, an op dat Knäppchen, dat der Positioun an der Richtung vum Pfeil entsprécht, dee Dir gesinn hutt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "44a0175e",
+      "text": "Depois de o símbolo e a seta desaparecerem, clique no botão que corresponde ao símbolo que viu e no botão que corresponde à posição e à direção da seta que viu.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_part_right_shape_may_be_turned",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "08783a76",
+      "text": "The next part of the test will be very similar to what you just experienced. The only difference now is that the shape on the right may be turned around."
+    },
+    "de": {
+      "version": 1,
+      "hash": "c47dc272",
+      "text": "Der nächste Teil des Tests ähnelt stark dem, was Sie gerade erlebt haben. Der einzige Unterschied ist, dass die Form auf der rechten Seite gedreht sein kann.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "5d87a686",
+      "text": "La siguiente parte de la prueba será muy parecida a lo que acaba de hacer. La única diferencia es que la forma de la derecha puede estar girada.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "29bd042f",
+      "text": "بخش بعدی آزمون بسیار شبیه چیزی است که همین الان تجربه کردید. تنها تفاوت این است که شکل سمت راست ممکن است چرخانده شده باشد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ca714a48",
+      "text": "La partie suivante du test sera très semblable à ce que vous venez de faire. La seule différence est que la forme de droite peut avoir été retournée.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ea7c3bcb",
+      "text": "Deen nächsten Deel vum Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt. Deen eenzegen Ënnerscheed ass, datt d'Form op der rietser Säit gedréit ka sinn.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "1cbd0d3a",
+      "text": "A parte seguinte do teste será muito semelhante ao que acabou de fazer. A única diferença é que a forma da direita pode estar rodada.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

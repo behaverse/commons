@@ -1,0 +1,59 @@
+{
+  "id": "msg_dots_hide_diamonds",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "296e1e84",
+      "text": "You will see white dots on the screen. Some contain a diamond, and some are empty. You will briefly be shown where the diamonds are hidden before all dots start moving across the screen."
+    },
+    "de": {
+      "version": 1,
+      "hash": "f6d9cbde",
+      "text": "Auf dem Bildschirm sehen Sie weiße Punkte. Einige enthalten eine Raute, andere sind leer. Es wird Ihnen kurz gezeigt, wo die Rauten versteckt sind, bevor sich alle Punkte über den Bildschirm zu bewegen beginnen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "127626ff",
+      "text": "Verá puntos blancos en la pantalla. Algunos contienen un rombo y otros están vacíos. Se le mostrará brevemente dónde están escondidos los rombos antes de que todos los puntos empiecen a moverse por la pantalla.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "d2815972",
+      "text": "روی صفحه نقطه‌های سفید می‌بینید. برخی لوزی دارند و برخی خالی‌اند. پیش از آنکه همهٔ نقطه‌ها روی صفحه به حرکت درآیند، جای لوزی‌ها برای مدتی کوتاه به شما نشان داده می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "d6a8e193",
+      "text": "Vous verrez des points blancs à l'écran. Certains contiennent un losange, d'autres sont vides. On vous montrera brièvement où les losanges sont cachés, avant que tous les points ne se mettent à se déplacer sur l'écran.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "281b3268",
+      "text": "Dir gesitt wäiss Punkten um Ecran. E puer enthalen eng Raut, anerer sinn eidel. Et gëtt Iech kuerz gewisen, wou d'Rauten verstoppt sinn, ier all Punkten ufänken, sech iwwer den Ecran ze beweegen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "08147dc9",
+      "text": "Verá pontos brancos no ecrã. Alguns contêm um losango e outros estão vazios. Ser-lhe-á mostrado brevemente onde os losangos estão escondidos, antes de todos os pontos começarem a mover-se pelo ecrã.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

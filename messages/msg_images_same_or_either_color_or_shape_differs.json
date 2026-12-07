@@ -1,0 +1,59 @@
+{
+  "id": "msg_images_same_or_either_color_or_shape_differs",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "19080a59",
+      "text": "The images are either exactly the same or there is only one symbol that has ***either a different color or a different shape*** across the two images."
+    },
+    "de": {
+      "version": 1,
+      "hash": "c31d7fb4",
+      "text": "Die Bilder sind entweder genau gleich, oder genau ein Symbol hat in den beiden Bildern ***entweder eine andere Farbe oder eine andere Form***.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "efc4629d",
+      "text": "Las imágenes son exactamente iguales o hay un solo símbolo con ***o bien un color diferente o bien una forma diferente*** en las dos imágenes.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "30517c52",
+      "text": "دو تصویر یا دقیقاً یکسان‌اند یا فقط یک نماد در آن‌ها ***یا رنگ متفاوت یا شکل متفاوت*** دارد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "b97f5ace",
+      "text": "Les images sont soit exactement identiques, soit différentes par un seul symbole dont ***la couleur ou la forme est différente*** d'une image à l'autre.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "367e1913",
+      "text": "D'Biller sinn entweder genau dee selwechten, oder just ee Symbol huet an deenen zwee Biller ***entweder eng aner Faarf oder eng aner Form***.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "52fd7308",
+      "text": "As imagens são exatamente iguais ou há apenas um símbolo com ***ou uma cor diferente ou uma forma diferente*** nas duas imagens.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

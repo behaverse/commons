@@ -1,0 +1,59 @@
+{
+  "id": "msg_sort_cards",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "30aace83",
+      "text": "Sort the cards."
+    },
+    "de": {
+      "version": 1,
+      "hash": "79eb14f7",
+      "text": "Sortieren Sie die Karten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "0722f413",
+      "text": "Ordene las tarjetas.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "3a7184fc",
+      "text": "کارت‌ها را دسته‌بندی کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "826bca27",
+      "text": "Triez les cartes.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "118d35c9",
+      "text": "Sortéiert d'Kaarten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "d8b7efe3",
+      "text": "Ordene os cartões.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

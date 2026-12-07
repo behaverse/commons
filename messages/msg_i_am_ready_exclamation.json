@@ -1,0 +1,57 @@
+{
+  "id": "msg_i_am_ready_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "9bf5c761",
+      "text": "I am ready!"
+    },
+    "de": {
+      "version": 1,
+      "hash": "0faa8eb9",
+      "text": "Ich bin bereit!",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "7a13803c",
+      "text": "¡Estoy listo/a!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "c6271acd",
+      "text": "آماده‌ام!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ba98c3ec",
+      "text": "Je suis prêt(e) !",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "49366f85",
+      "text": "Ech sinn prett!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "7a9fb5ce",
+      "text": "Estou pronto/a!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

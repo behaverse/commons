@@ -1,0 +1,59 @@
+{
+  "id": "msg_lets_do_a_few_examples_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "92c79b51",
+      "text": "Let’s do a few examples!"
+    },
+    "de": {
+      "version": 1,
+      "hash": "d5500002",
+      "text": "Machen wir ein paar Beispiele!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "76112d07",
+      "text": "¡Hagamos unos cuantos ejemplos!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "ab19223d",
+      "text": "چند مثال انجام دهیم!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "c39f0dcb",
+      "text": "Faisons quelques exemples !",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "61db132d",
+      "text": "Loosst eis e puer Beispiller maachen!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "a9ec66b6",
+      "text": "Vamos fazer alguns exemplos!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

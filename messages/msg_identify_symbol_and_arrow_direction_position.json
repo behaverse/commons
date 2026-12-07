@@ -1,0 +1,59 @@
+{
+  "id": "msg_identify_symbol_and_arrow_direction_position",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "546a543b",
+      "text": "Identify the symbol in the center and the direction and position of the arrow."
+    },
+    "de": {
+      "version": 1,
+      "hash": "8d7d55fc",
+      "text": "Erkennen Sie das Symbol in der Mitte sowie die Richtung und die Position des Pfeils.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "4b2c7b5a",
+      "text": "Identifique el símbolo del centro y la dirección y la posición de la flecha.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "2da3a990",
+      "text": "نماد مرکز و جهت و جای پیکان را تشخیص دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "c5c724e3",
+      "text": "Identifiez le symbole au centre, ainsi que la direction et la position de la flèche.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "9c02f628",
+      "text": "Erkennt d'Symbol an der Mëtt an d'Richtung an d'Positioun vum Pfeil.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "47c29e9b",
+      "text": "Identifique o símbolo no centro e a direção e a posição da seta.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

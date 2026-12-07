@@ -1,0 +1,59 @@
+{
+  "id": "msg_two_buttons_visible_one_highlighted",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "97c7e35a",
+      "text": "At first, only two buttons are visible and one of them is highlighted in yellow."
+    },
+    "de": {
+      "version": 1,
+      "hash": "e665ed0f",
+      "text": "Zu Beginn sind nur zwei Schaltflächen sichtbar, und eine davon ist gelb hervorgehoben.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "de59871c",
+      "text": "Al principio solo hay dos botones visibles y uno de ellos está resaltado en amarillo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "a2250318",
+      "text": "در آغاز فقط دو دکمه دیده می‌شود و یکی از آن‌ها با رنگ زرد پررنگ شده است.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "643b7fbc",
+      "text": "Au début, seuls deux boutons sont visibles, et l'un d'eux est surligné en jaune.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "4ef5f7cf",
+      "text": "Am Ufank si just zwee Knäppercher ze gesinn, an ee vun hinne ass giel markéiert.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "8f06f40e",
+      "text": "No início, só dois botões estão visíveis e um deles está realçado a amarelo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

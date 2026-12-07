@@ -1,0 +1,59 @@
+{
+  "id": "msg_same_symbol_despite_different_number",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "3cdfcd27",
+      "text": "For example, if the card shows two symbols and the word says \"symbol\", click on the button that displays the same symbol as the card even if the number of symbols on the card and the button are different."
+    },
+    "de": {
+      "version": 1,
+      "hash": "2a63f088",
+      "text": "Zeigt die Karte zum Beispiel zwei Symbole und das Wort lautet \"symbol\", klicken Sie auf die Schaltfläche, die dasselbe Symbol zeigt wie die Karte, auch wenn die Anzahl der Symbole auf der Karte und auf der Schaltfläche verschieden ist.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "b3021bc7",
+      "text": "Por ejemplo, si la tarjeta muestra dos símbolos y la palabra dice \"symbol\", haga clic en el botón que muestre el mismo símbolo que la tarjeta, aunque el número de símbolos de la tarjeta y del botón sea diferente.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "45608afd",
+      "text": "برای مثال، اگر کارت دو نماد نشان می‌دهد و واژه \"symbol\" است، بر دکمه‌ای کلیک کنید که همان نمادِ کارت را نشان می‌دهد، حتی اگر شمار نمادها روی کارت و روی دکمه فرق کند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "0464f133",
+      "text": "Par exemple, si la carte montre deux symboles et que le mot est \"symbol\", cliquez sur le bouton qui affiche le même symbole que la carte, même si le nombre de symboles sur la carte et sur le bouton est différent.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ff32529c",
+      "text": "Wann d'Kaart zum Beispill zwee Symboler weist an d'Wuert \"symbol\" ass, klickt op dat Knäppchen, dat dat selwecht Symbol weist wéi d'Kaart, och wann d'Zuel vun de Symboler op der Kaart an um Knäppchen anescht ass.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "c3d28f4f",
+      "text": "Por exemplo, se o cartão mostrar dois símbolos e a palavra disser \"symbol\", clique no botão que mostra o mesmo símbolo que o cartão, mesmo que o número de símbolos no cartão e no botão seja diferente.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

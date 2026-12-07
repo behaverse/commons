@@ -1,0 +1,59 @@
+{
+  "id": "msg_which_piece_completes_pattern_click_it",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "98de4735",
+      "text": "Which piece completes the pattern? Click it."
+    },
+    "de": {
+      "version": 1,
+      "hash": "9fc3d75f",
+      "text": "Welches Teil vervollständigt das Muster? Klicken Sie darauf.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "e20500b1",
+      "text": "¿Qué pieza completa el patrón? Haga clic en ella.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "21150f45",
+      "text": "کدام قطعه الگو را کامل می‌کند؟ بر آن کلیک کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "9f4a2106",
+      "text": "Quelle pièce complète le motif ? Cliquez dessus.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "829e9f2b",
+      "text": "Wéi ee Stéck vervollstänneg d'Muster? Klickt drop.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "946a1d48",
+      "text": "Qual é a peça que completa o padrão? Clique nela.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

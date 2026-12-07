@@ -1,0 +1,59 @@
+{
+  "id": "msg_lets_try_a_few_examples",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "a3dcb6cc",
+      "text": "Let's try a few examples."
+    },
+    "de": {
+      "version": 1,
+      "hash": "b6ebcca0",
+      "text": "Probieren wir ein paar Beispiele aus.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "fa74462f",
+      "text": "Probemos unos cuantos ejemplos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "78905f2c",
+      "text": "چند مثال را امتحان کنیم.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "5ed8d6d0",
+      "text": "Essayons quelques exemples.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "d7d9ac88",
+      "text": "Loosst eis e puer Beispiller ausprobéieren.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "401858ad",
+      "text": "Vamos experimentar alguns exemplos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

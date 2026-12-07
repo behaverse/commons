@@ -1,0 +1,59 @@
+{
+  "id": "msg_click_button_for_marked_dot",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "c26d1eed",
+      "text": "Click the button for what the marked dot contained."
+    },
+    "de": {
+      "version": 1,
+      "hash": "2c53f9d4",
+      "text": "Klicken Sie auf die Schaltfläche für den Inhalt des markierten Punkts.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "acd02271",
+      "text": "Haga clic en el botón que corresponda a lo que contenía el punto marcado.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "a4f347c0",
+      "text": "بر دکمه‌ای کلیک کنید که با محتوای نقطهٔ علامت‌دار مطابقت دارد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "e81c7334",
+      "text": "Cliquez sur le bouton correspondant au contenu du point marqué.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "abd83674",
+      "text": "Klickt op dat Knäppchen, dat dem entsprécht, wat de markéierte Punkt enthalen huet.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "76cc4e7b",
+      "text": "Clique no botão correspondente ao que o ponto marcado continha.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

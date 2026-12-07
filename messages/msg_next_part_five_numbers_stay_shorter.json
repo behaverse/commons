@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_part_five_numbers_stay_shorter",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "032a41fb",
+      "text": "The next part of the test will be very similar to what you just experienced. Now there will always be 5 numbers and the better you do, the shorter they stay on the screen."
+    },
+    "de": {
+      "version": 1,
+      "hash": "aa8f66ed",
+      "text": "Der nächste Teil des Tests ähnelt stark dem, was Sie gerade erlebt haben. Es erscheinen nun immer 5 Zahlen, und je besser Sie abschneiden, desto kürzer bleiben sie auf dem Bildschirm.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "b34785a8",
+      "text": "La siguiente parte de la prueba será muy parecida a lo que acaba de hacer. Ahora siempre habrá 5 números y, cuanto mejor lo haga, menos tiempo permanecerán en la pantalla.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "047c9675",
+      "text": "بخش بعدی آزمون بسیار شبیه چیزی است که همین الان تجربه کردید. حالا همیشه 5 عدد نمایش داده می‌شود و هر چه بهتر عمل کنید، اعداد مدت کمتری روی صفحه می‌مانند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "8c8c446c",
+      "text": "La partie suivante du test sera très semblable à ce que vous venez de faire. Il y aura désormais toujours 5 nombres, et plus vous réussirez, moins longtemps ils resteront à l'écran.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "c0728ba5",
+      "text": "Deen nächsten Deel vum Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt. Elo ginn ëmmer 5 Zuelen, a wat Dir besser ofschneit, wat se méi kuerz um Ecran bleiwen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "385f8e8a",
+      "text": "A parte seguinte do teste será muito semelhante ao que acabou de fazer. Agora haverá sempre 5 números e, quanto melhor responder, menos tempo permanecem no ecrã.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_click_buttons_in_correct_order",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "8ad1bc95",
+      "text": "Click on the buttons in the correct order."
+    },
+    "de": {
+      "version": 1,
+      "hash": "61d0931b",
+      "text": "Klicken Sie die Schaltflächen in der richtigen Reihenfolge an.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "4ca02c27",
+      "text": "Haga clic en los botones en el orden correcto.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "b649e664",
+      "text": "بر دکمه‌ها به ترتیب درست کلیک کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "b6075ea2",
+      "text": "Cliquez sur les boutons dans le bon ordre.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "53b62da7",
+      "text": "Klickt d'Knäppercher an der richteger Reihenfolleg un.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "81902f11",
+      "text": "Clique nos botões pela ordem correta.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

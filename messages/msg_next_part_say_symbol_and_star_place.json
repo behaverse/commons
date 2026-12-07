@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_part_say_symbol_and_star_place",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "2a33a61b",
+      "text": "The next part of the test will be very similar to what you just experienced. The only difference now is that you will say both which symbol was shown and where a star was shown."
+    },
+    "de": {
+      "version": 1,
+      "hash": "c10c3708",
+      "text": "Der nächste Teil des Tests ähnelt stark dem, was Sie gerade erlebt haben. Der einzige Unterschied ist, dass Sie sowohl angeben, welches Symbol gezeigt wurde, als auch, wo ein Stern gezeigt wurde.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "600dde12",
+      "text": "La siguiente parte de la prueba será muy parecida a lo que acaba de hacer. La única diferencia es que dirá tanto qué símbolo se mostró como dónde se mostró una estrella.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "d8600dc0",
+      "text": "بخش بعدی آزمون بسیار شبیه چیزی است که همین الان تجربه کردید. تنها تفاوت این است که باید هم بگویید کدام نماد نمایش داده شد و هم ستاره کجا نمایش داده شد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "79586066",
+      "text": "La partie suivante du test sera très semblable à ce que vous venez de faire. La seule différence est que vous direz à la fois quel symbole s'est affiché et où une étoile s'est affichée.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "4d0b5252",
+      "text": "Deen nächsten Deel vum Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt. Deen eenzegen Ënnerscheed ass, datt Dir souwuel sot, wéi ee Symbol gewise gouf, wéi och wou e Stär gewise gouf.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "f92aa3c2",
+      "text": "A parte seguinte do teste será muito semelhante ao que acabou de fazer. A única diferença é que dirá tanto qual foi o símbolo mostrado como onde foi mostrada uma estrela.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

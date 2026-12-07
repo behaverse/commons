@@ -1,0 +1,59 @@
+{
+  "id": "msg_circle_fainter_as_you_do_better",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "432a8e5d",
+      "text": "The circle will get fainter as you do better, and brighter when you make a mistake."
+    },
+    "de": {
+      "version": 1,
+      "hash": "6b7dc1cd",
+      "text": "Der Kreis wird blasser, wenn Sie besser werden, und heller, wenn Ihnen ein Fehler unterläuft.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "cf9eb783",
+      "text": "El círculo se volverá más tenue a medida que lo haga mejor, y más brillante cuando cometa un error.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "b1b54afa",
+      "text": "هر چه بهتر عمل کنید دایره کم‌رنگ‌تر می‌شود و هر وقت اشتباه کنید پررنگ‌تر.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "3f779bce",
+      "text": "Le cercle deviendra plus pâle quand vous réussirez mieux, et plus lumineux quand vous ferez une erreur.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "60c3c4b8",
+      "text": "De Krees gëtt méi bleech, wann Dir besser ofschneit, a méi hell, wann Iech e Feeler ënnerleeft.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "a0000c00",
+      "text": "O círculo ficará mais ténue à medida que melhorar e mais brilhante quando cometer um erro.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

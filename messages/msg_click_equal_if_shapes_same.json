@@ -1,0 +1,59 @@
+{
+  "id": "msg_click_equal_if_shapes_same",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "cbb4c6c1",
+      "text": "If the shapes are the same, click the button (=). If they are different, click the button (≠)."
+    },
+    "de": {
+      "version": 1,
+      "hash": "bfa442db",
+      "text": "Wenn die Formen gleich sind, klicken Sie auf die Schaltfläche (=). Wenn sie verschieden sind, klicken Sie auf die Schaltfläche (≠).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "f33ac53d",
+      "text": "Si las formas son iguales, haga clic en el botón (=). Si son diferentes, haga clic en el botón (≠).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "7c5b7450",
+      "text": "اگر شکل‌ها یکسان‌اند، بر دکمهٔ (=) کلیک کنید. اگر متفاوت‌اند، بر دکمهٔ (≠) کلیک کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "222f8fae",
+      "text": "Si les formes sont identiques, cliquez sur le bouton (=). Si elles sont différentes, cliquez sur le bouton (≠).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "333470e7",
+      "text": "Wann d'Forme gläich sinn, klickt op d'Knäppchen (=). Wa se anescht sinn, klickt op d'Knäppchen (≠).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "5cf6629c",
+      "text": "Se as formas forem iguais, clique no botão (=). Se forem diferentes, clique no botão (≠).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

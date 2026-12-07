@@ -1,0 +1,53 @@
+{
+  "id": "msg_yes_uc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "85a39ab3",
+      "text": "Yes"
+    },
+    "de": {
+      "version": 1,
+      "hash": "cde9e58a",
+      "text": "Ja",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "73921588",
+      "text": "Sí",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "13159f8c",
+      "text": "بله",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "0a904076",
+      "text": "Oui",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "78ae3ce3",
+      "text": "Jo",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "9313455e",
+      "text": "Sim",
+      "source_version": 1,
+      "status": "draft"
+    }
+  }
+}

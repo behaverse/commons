@@ -1,0 +1,59 @@
+{
+  "id": "msg_click_equal_if_images_same",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "a2f7439e",
+      "text": "If the two images are exactly the same click on the button (=). If there is a difference, click on the button (≠)."
+    },
+    "de": {
+      "version": 1,
+      "hash": "c5f100ef",
+      "text": "Wenn die beiden Bilder genau gleich sind, klicken Sie auf die Schaltfläche (=). Wenn es einen Unterschied gibt, klicken Sie auf die Schaltfläche (≠).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "589d1e6e",
+      "text": "Si las dos imágenes son exactamente iguales, haga clic en el botón (=). Si hay alguna diferencia, haga clic en el botón (≠).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "1b36589e",
+      "text": "اگر دو تصویر دقیقاً یکسان‌اند، بر دکمهٔ (=) کلیک کنید. اگر تفاوتی هست، بر دکمهٔ (≠) کلیک کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "0081a608",
+      "text": "Si les deux images sont exactement identiques, cliquez sur le bouton (=). S'il y a une différence, cliquez sur le bouton (≠).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ac954d58",
+      "text": "Wann déi zwee Biller genau dee selwechten sinn, klickt op d'Knäppchen (=). Wann et en Ënnerscheed gëtt, klickt op d'Knäppchen (≠).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "d1ecff95",
+      "text": "Se as duas imagens forem exatamente iguais, clique no botão (=). Se houver uma diferença, clique no botão (≠).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

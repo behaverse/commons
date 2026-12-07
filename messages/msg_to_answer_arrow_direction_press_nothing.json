@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_answer_arrow_direction_press_nothing",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "b1dfe38c",
+      "text": "Your job is to answer as fast as you can which way the arrow points, and to press nothing if a red circle appears."
+    },
+    "de": {
+      "version": 1,
+      "hash": "39896028",
+      "text": "Ihre Aufgabe ist es, so schnell wie möglich anzugeben, in welche Richtung der Pfeil zeigt, und nichts zu drücken, wenn ein roter Kreis erscheint.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "742d3098",
+      "text": "Su tarea es responder lo más rápido posible hacia dónde apunta la flecha y no pulsar nada si aparece un círculo rojo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "67306dbe",
+      "text": "کار شما این است که تا جای ممکن سریع بگویید پیکان به کدام جهت اشاره می‌کند، و اگر دایرهٔ قرمز ظاهر شد هیچ چیز را فشار ندهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "e34812d2",
+      "text": "Votre tâche est d'indiquer le plus vite possible dans quelle direction la flèche pointe, et de n'appuyer sur rien si un cercle rouge apparaît.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "198bafcf",
+      "text": "Är Aufgab ass et, sou séier wéi méiglech ze soen, an déi Richtung de Pfeil weist, a näischt ze drécken, wann e roude Krees erschéngt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "ef01361f",
+      "text": "A sua tarefa é responder o mais depressa possível para onde a seta aponta e não premir nada se aparecer um círculo vermelho.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

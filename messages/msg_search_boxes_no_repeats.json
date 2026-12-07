@@ -1,0 +1,59 @@
+{
+  "id": "msg_search_boxes_no_repeats",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "221bc0ff",
+      "text": "Search the boxes by clicking on them until you find the diamond. Do not search a box where a diamond was already found, or search the same box twice before you find a new diamond."
+    },
+    "de": {
+      "version": 1,
+      "hash": "33b165ba",
+      "text": "Durchsuchen Sie die Kästen, indem Sie sie anklicken, bis Sie die Raute finden. Durchsuchen Sie keinen Kasten, in dem schon eine Raute gefunden wurde, und durchsuchen Sie keinen Kasten zweimal, bevor Sie eine neue Raute gefunden haben.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "0ed9b43e",
+      "text": "Busque en las cajas haciendo clic en ellas hasta encontrar el rombo. No busque en una caja donde ya se haya encontrado un rombo, ni busque dos veces en la misma caja antes de encontrar un rombo nuevo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "1536119b",
+      "text": "با کلیک کردن بر جعبه‌ها در آن‌ها جست‌وجو کنید تا لوزی را پیدا کنید. در جعبه‌ای که پیش‌تر لوزی در آن پیدا شده جست‌وجو نکنید و پیش از پیدا کردن لوزی تازه، یک جعبه را دو بار جست‌وجو نکنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "c378063f",
+      "text": "Fouillez les boîtes en cliquant dessus jusqu'à trouver le losange. Ne fouillez pas une boîte où un losange a déjà été trouvé, et ne fouillez pas deux fois la même boîte avant d'avoir trouvé un nouveau losange.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "1b63ed97",
+      "text": "Sicht an de Këschten, andeems Dir drop klickt, bis Dir d'Raut fannt. Sicht net an enger Këscht, wou schonn eng Raut fonnt gouf, a sicht net zweemol an der selwechter Këscht, ier Dir eng nei Raut fonnt hutt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "c0f7f178",
+      "text": "Procure nas caixas clicando nelas até encontrar o losango. Não procure numa caixa onde já foi encontrado um losango, nem na mesma caixa duas vezes antes de encontrar um novo losango.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

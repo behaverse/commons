@@ -1,0 +1,66 @@
+{
+  "id": "msg_order_white_a_black_a_white_b_black_b",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "27568249",
+      "image": "media/msg_order_white_a_black_a_white_b_black_b/en.png",
+      "description": "A row of buttons joined by arrows: a white A in a yellow ring, a black A, a white B, a black B, a white C, a black C and three dots. A dashed frame surrounds the first two. White and black buttons are clicked in turn, letter by letter."
+    },
+    "de": {
+      "version": 1,
+      "hash": "27568249",
+      "image": "media/msg_order_white_a_black_a_white_b_black_b/en.png",
+      "description": "Eine Reihe von Schaltflächen, durch Pfeile verbunden: ein weißes A in einem gelben Ring, ein schwarzes A, ein weißes B, ein schwarzes B, ein weißes C, ein schwarzes C und drei Punkte. Ein gestrichelter Rahmen umgibt die ersten beiden. Weiße und schwarze Schaltflächen werden abwechselnd angeklickt, Buchstabe für Buchstabe.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "27568249",
+      "image": "media/msg_order_white_a_black_a_white_b_black_b/en.png",
+      "description": "Una fila de botones unidos por flechas: una A blanca dentro de un aro amarillo, una A negra, una B blanca, una B negra, una C blanca, una C negra y tres puntos. Un marco discontinuo rodea los dos primeros. Se hace clic alternativamente en los botones blancos y negros, letra por letra.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "27568249",
+      "image": "media/msg_order_white_a_black_a_white_b_black_b/en.png",
+      "description": "ردیفی از دکمه‌ها که با پیکان به هم وصل شده‌اند: یک A سفید در یک حلقهٔ زرد، یک A سیاه، یک B سفید، یک B سیاه، یک C سفید، یک C سیاه و سه نقطه. یک قاب خط‌چین دو دکمهٔ اول را دربر می‌گیرد. دکمه‌های سفید و سیاه به نوبت کلیک می‌شوند، حرف به حرف.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "27568249",
+      "image": "media/msg_order_white_a_black_a_white_b_black_b/en.png",
+      "description": "Une rangée de boutons reliés par des flèches : un A blanc dans un anneau jaune, un A noir, un B blanc, un B noir, un C blanc, un C noir et trois points. Un cadre en pointillés entoure les deux premiers. On clique tour à tour sur les boutons blancs et noirs, lettre par lettre.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "27568249",
+      "image": "media/msg_order_white_a_black_a_white_b_black_b/en.png",
+      "description": "Eng Rei Knäppercher, duerch Feiler verbonnen: e wäisst A an engem giele Rank, e schwaarzt A, e wäisst B, e schwaarzt B, e wäisst C, e schwaarzt C an dräi Punkten. Ee gestrichelte Rummen ëmgëtt déi éischt zwee. Déi wäiss a schwaarz Knäppercher ginn ofwiesselnd ugeklickt, Buschtaf fir Buschtaf.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "27568249",
+      "image": "media/msg_order_white_a_black_a_white_b_black_b/en.png",
+      "description": "Uma fila de botões ligados por setas: um A branco dentro de um anel amarelo, um A preto, um B branco, um B preto, um C branco, um C preto e três pontos. Uma moldura tracejada rodeia os dois primeiros. Clica-se alternadamente nos botões brancos e pretos, letra a letra.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_part_arrow_say_direction_and_place",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "1e1a527a",
+      "text": "The next part of the test will be very similar to what you just experienced. The only difference now is that what is shown on the circle is an arrow, and you will say which way it pointed as well as where it was."
+    },
+    "de": {
+      "version": 1,
+      "hash": "6338f75e",
+      "text": "Der nächste Teil des Tests ähnelt stark dem, was Sie gerade erlebt haben. Der einzige Unterschied ist, dass auf dem Kreis nun ein Pfeil gezeigt wird und Sie angeben, in welche Richtung er zeigte und wo er war.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "896425db",
+      "text": "La siguiente parte de la prueba será muy parecida a lo que acaba de hacer. La única diferencia es que lo que se muestra en el círculo es una flecha, y deberá decir hacia dónde apuntaba y dónde estaba.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "3622d7e2",
+      "text": "بخش بعدی آزمون بسیار شبیه چیزی است که همین الان تجربه کردید. تنها تفاوت این است که حالا آنچه روی دایره نمایش داده می‌شود پیکان است و باید بگویید به کدام جهت اشاره می‌کرد و کجا بود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "214ed51f",
+      "text": "La partie suivante du test sera très semblable à ce que vous venez de faire. La seule différence est que ce qui s'affiche sur le cercle est une flèche, et que vous devrez dire dans quelle direction elle pointait ainsi que l'endroit où elle se trouvait.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "582c5381",
+      "text": "Deen nächsten Deel vum Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt. Deen eenzegen Ënnerscheed ass, datt elo e Pfeil um Krees gewise gëtt an Dir sot, an déi Richtung e gewisen huet a wou e war.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "fd7df184",
+      "text": "A parte seguinte do teste será muito semelhante ao que acabou de fazer. A única diferença é que o que é mostrado no círculo é uma seta e terá de dizer para onde ela apontava e onde estava.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

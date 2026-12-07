@@ -1,0 +1,66 @@
+{
+  "id": "msg_order_white_a_black_1_white_b_black_2",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "84c1841f",
+      "image": "media/msg_order_white_a_black_1_white_b_black_2/en.png",
+      "description": "A row of buttons joined by arrows: a white A in a yellow ring, a black 1, a white B, a black 2, a white C, a black 3 and three dots. A dashed frame surrounds the first two. White letters and black digits are clicked in turn, each in its own order."
+    },
+    "de": {
+      "version": 1,
+      "hash": "84c1841f",
+      "image": "media/msg_order_white_a_black_1_white_b_black_2/en.png",
+      "description": "Eine Reihe von Schaltflächen, durch Pfeile verbunden: ein weißes A in einem gelben Ring, eine schwarze 1, ein weißes B, eine schwarze 2, ein weißes C, eine schwarze 3 und drei Punkte. Ein gestrichelter Rahmen umgibt die ersten beiden. Weiße Buchstaben und schwarze Ziffern werden abwechselnd angeklickt, jeweils in ihrer eigenen Reihenfolge.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "84c1841f",
+      "image": "media/msg_order_white_a_black_1_white_b_black_2/en.png",
+      "description": "Una fila de botones unidos por flechas: una A blanca dentro de un aro amarillo, un 1 negro, una B blanca, un 2 negro, una C blanca, un 3 negro y tres puntos. Un marco discontinuo rodea los dos primeros. Se hace clic alternativamente en las letras blancas y los dígitos negros, cada serie en su propio orden.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "84c1841f",
+      "image": "media/msg_order_white_a_black_1_white_b_black_2/en.png",
+      "description": "ردیفی از دکمه‌ها که با پیکان به هم وصل شده‌اند: یک A سفید در یک حلقهٔ زرد، یک 1 سیاه، یک B سفید، یک 2 سیاه، یک C سفید، یک 3 سیاه و سه نقطه. یک قاب خط‌چین دو دکمهٔ اول را دربر می‌گیرد. حروف سفید و رقم‌های سیاه به نوبت کلیک می‌شوند، هر کدام به ترتیب خودشان.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "84c1841f",
+      "image": "media/msg_order_white_a_black_1_white_b_black_2/en.png",
+      "description": "Une rangée de boutons reliés par des flèches : un A blanc dans un anneau jaune, un 1 noir, un B blanc, un 2 noir, un C blanc, un 3 noir et trois points. Un cadre en pointillés entoure les deux premiers. On clique tour à tour sur les lettres blanches et les chiffres noirs, chacun dans son propre ordre.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "84c1841f",
+      "image": "media/msg_order_white_a_black_1_white_b_black_2/en.png",
+      "description": "Eng Rei Knäppercher, duerch Feiler verbonnen: e wäisst A an engem giele Rank, eng schwaarz 1, e wäisst B, eng schwaarz 2, e wäisst C, eng schwaarz 3 an dräi Punkten. Ee gestrichelte Rummen ëmgëtt déi éischt zwee. Déi wäiss Buschtawen an déi schwaarz Zëffere ginn ofwiesselnd ugeklickt, jidderee a senger eegener Reihenfolleg.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "84c1841f",
+      "image": "media/msg_order_white_a_black_1_white_b_black_2/en.png",
+      "description": "Uma fila de botões ligados por setas: um A branco dentro de um anel amarelo, um 1 preto, um B branco, um 2 preto, um C branco, um 3 preto e três pontos. Uma moldura tracejada rodeia os dois primeiros. Clica-se alternadamente nas letras brancas e nos algarismos pretos, cada série na sua própria ordem.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

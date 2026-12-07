@@ -1,0 +1,59 @@
+{
+  "id": "msg_are_two_images_exactly_same",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "c4d83fd4",
+      "text": "Are the two images exactly the same?"
+    },
+    "de": {
+      "version": 1,
+      "hash": "3cc774ee",
+      "text": "Sind die beiden Bilder genau gleich?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "8d2de84f",
+      "text": "¿Son las dos imágenes exactamente iguales?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "911c7012",
+      "text": "آیا دو تصویر دقیقاً یکسان‌اند؟",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "11b79599",
+      "text": "Les deux images sont-elles exactement identiques ?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "327231e2",
+      "text": "Sinn déi zwee Biller genau dee selwechten?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "2fcbcfbe",
+      "text": "As duas imagens são exatamente iguais?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "msg_are_you_ready",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "ec5d2ded",
+      "text": "Are you ready?"
+    },
+    "de": {
+      "version": 1,
+      "hash": "2d4775c0",
+      "text": "Bist du bereit?",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "4d2a419f",
+      "text": "¿Está listo/a?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "dcd37d32",
+      "text": "آماده‌اید؟",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "7aea4bb2",
+      "text": "Prêt(e)?",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "47303e71",
+      "text": "Sidd Dir prett?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "8312bf35",
+      "text": "Está pronto/a?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

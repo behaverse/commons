@@ -1,0 +1,59 @@
+{
+  "id": "msg_each_button_lit_only_once",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "b15b60c5",
+      "text": "Each button can be lit only once."
+    },
+    "de": {
+      "version": 1,
+      "hash": "00f1419d",
+      "text": "Jede Schaltfläche leuchtet nur einmal auf.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "818f31b1",
+      "text": "Cada botón se ilumina una sola vez.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "4dea5d3f",
+      "text": "هر دکمه فقط یک بار روشن می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "c1851c6d",
+      "text": "Chaque bouton ne s'allume qu'une seule fois.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "da1a9e05",
+      "text": "All Knäppchen liicht just eemol op.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "bbd89955",
+      "text": "Cada botão acende-se apenas uma vez.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

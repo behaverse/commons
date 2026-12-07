@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_remember_order_buttons_light_up",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "2c588345",
+      "text": "Your job is to remember the order in which the buttons light up."
+    },
+    "de": {
+      "version": 1,
+      "hash": "9965cad8",
+      "text": "Ihre Aufgabe ist es, sich die Reihenfolge zu merken, in der die Schaltflächen aufleuchten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "7a2e0547",
+      "text": "Su tarea es recordar el orden en que se iluminan los botones.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "29bd71a5",
+      "text": "کار شما این است که ترتیب روشن شدن دکمه‌ها را به خاطر بسپارید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "b8dea32b",
+      "text": "Votre tâche est de retenir l'ordre dans lequel les boutons s'allument.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "0a0f937f",
+      "text": "Är Aufgab ass et, Iech d'Reihenfolleg ze merken, an där d'Knäppercher opliichten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "c7a6a29f",
+      "text": "A sua tarefa é memorizar a ordem em que os botões se acendem.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_take_a_break_press_ok_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "4dcb2049",
+      "text": "Take a break!\nPress the {ok_button_label} when you're ready to continue."
+    },
+    "de": {
+      "version": 1,
+      "hash": "99368f16",
+      "text": "Machen Sie eine Pause!\nDrücken Sie {ok_button_label}, wenn Sie bereit sind weiterzumachen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "63cee81b",
+      "text": "¡Haga una pausa!\nPulse {ok_button_label} cuando esté listo/a para continuar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "e2163865",
+      "text": "استراحت کنید!\nوقتی آمادهٔ ادامه بودید، {ok_button_label} را فشار دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "28725295",
+      "text": "Faites une pause !\nAppuyez sur {ok_button_label} lorsque vous êtes prêt(e) à continuer.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "a2da9583",
+      "text": "Maacht eng Paus!\nDréckt {ok_button_label}, wann Dir prett sidd, fir weiderzemaachen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "9f233154",
+      "text": "Faça uma pausa!\nPrima {ok_button_label} quando estiver pronto/a para continuar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

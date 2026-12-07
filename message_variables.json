@@ -1,0 +1,87 @@
+{
+  "accuracy": {
+    "definition": "the share of correct responses among the block's trials that expected one, from 0 to 1",
+    "type": "number",
+    "example": 0.85
+  },
+  "block_duration_in_minutes": {
+    "definition": "the block's duration, in whole minutes",
+    "type": "integer",
+    "example": 5
+  },
+  "drawn_item_count": {
+    "definition": "the number of dots the engine drew",
+    "type": "integer",
+    "example": 8
+  },
+  "evaluation_label": {
+    "definition": "the word that says whether the trial's error is acceptable, in the run's language",
+    "type": "string",
+    "example": "ok"
+  },
+  "expected_duration_in_minutes": {
+    "definition": "the sum of those instruments' expected durations, each declared in its instrument file",
+    "type": "integer",
+    "example": 36
+  },
+  "item_count": {
+    "definition": "the number of dots the instrument asks for",
+    "type": "integer",
+    "example": 10
+  },
+  "ok_button_label": {
+    "definition": "the label of the screen's OK button, in the run's language",
+    "type": "string",
+    "example": "OK"
+  },
+  "part_count": {
+    "definition": "how many instruments of the task the sitting runs in that sequence",
+    "type": "integer",
+    "example": 3
+  },
+  "part_index": {
+    "definition": "the instrument's place in the sequence of its task's instruments that the sitting runs, from 1",
+    "type": "integer",
+    "example": 2
+  },
+  "response_time_median": {
+    "definition": "the median response time of the block's trials that have one, in seconds",
+    "type": "number",
+    "example": 0.52
+  },
+  "rms_error_in_pixels": {
+    "definition": "the trial's root-mean-square tracking error, in pixels",
+    "type": "number",
+    "example": 4.2
+  },
+  "score": {
+    "definition": "the block's score, for an engine that computes one; none does yet",
+    "type": "number",
+    "example": 42
+  },
+  "test_block_count": {
+    "definition": "the number of test blocks in the instrument",
+    "type": "integer",
+    "example": 2
+  },
+  "trial_block_count": {
+    "definition": "the number of blocks that carry trials in the session",
+    "type": "integer",
+    "example": 3
+  },
+  "trial_block_index": {
+    "definition": "the current block's place among the blocks that carry trials, from 1",
+    "type": "integer",
+    "example": 2
+  },
+  "trial_count": {
+    "definition": "the number of trials the block plans",
+    "type": "integer",
+    "example": 50
+  },
+  "trial_index": {
+    "definition": "the current trial's place in the block, from 1",
+    "type": "integer",
+    "example": 12
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_last_lit_clicked_first",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "4b3d1793",
+      "text": "This means that the button that was lit up last should be clicked on first and the button that was lit up first should be clicked on last."
+    },
+    "de": {
+      "version": 1,
+      "hash": "f3f25594",
+      "text": "Das bedeutet: Die Schaltfläche, die zuletzt aufgeleuchtet hat, muss zuerst angeklickt werden, und die Schaltfläche, die zuerst aufgeleuchtet hat, zuletzt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "5371cb92",
+      "text": "Esto significa que el botón que se iluminó en último lugar debe pulsarse primero y el botón que se iluminó en primer lugar debe pulsarse en último lugar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "5c668ecb",
+      "text": "یعنی دکمه‌ای که آخر روشن شد باید اول کلیک شود و دکمه‌ای که اول روشن شد باید آخر کلیک شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "1eae4646",
+      "text": "Cela signifie que le bouton qui s'est allumé en dernier doit être cliqué en premier, et que le bouton qui s'est allumé en premier doit être cliqué en dernier.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "17cc1a95",
+      "text": "Dat bedeit, datt dat Knäppchen, dat als lescht opgeluecht huet, als éischt ugeklickt muss ginn, an dat Knäppchen, dat als éischt opgeluecht huet, als lescht.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "a9ce1535",
+      "text": "Isto significa que o botão que se acendeu em último lugar deve ser clicado primeiro e o botão que se acendeu em primeiro lugar deve ser clicado em último.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

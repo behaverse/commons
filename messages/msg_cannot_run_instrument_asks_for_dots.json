@@ -1,0 +1,59 @@
+{
+  "id": "msg_cannot_run_instrument_asks_for_dots",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "b32475e0",
+      "text": "Cannot run — this instrument asks for {item_count, plural, one {# dot} other {# dots}}, the engine drew {drawn_item_count}"
+    },
+    "de": {
+      "version": 1,
+      "hash": "f063f6a5",
+      "text": "Ausführung nicht möglich — dieses Instrument verlangt {item_count, plural, one {# Punkt} other {# Punkte}}, die Engine hat {drawn_item_count} gezeichnet",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "189c290d",
+      "text": "No se puede ejecutar — este instrumento pide {item_count, plural, one {# punto} other {# puntos}}, el motor dibujó {drawn_item_count}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "600e9756",
+      "text": "اجرا ممکن نیست — این ابزار {item_count, plural, one {# نقطه} other {# نقطه}} می‌خواهد، موتور {drawn_item_count} نقطه کشیده است",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "a4058280",
+      "text": "Exécution impossible — cet instrument demande {item_count, plural, one {# point} other {# points}}, le moteur en a dessiné {drawn_item_count}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "f5d1349a",
+      "text": "Ausféierung net méiglech — dëst Instrument freet {item_count, plural, one {# Punkt} other {# Punkten}}, de Moteur huet {drawn_item_count} gezeechent",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "86384a2a",
+      "text": "Não é possível executar — este instrumento pede {item_count, plural, one {# ponto} other {# pontos}}, o motor desenhou {drawn_item_count}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

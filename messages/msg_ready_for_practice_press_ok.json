@@ -1,0 +1,59 @@
+{
+  "id": "msg_ready_for_practice_press_ok",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "c49c8020",
+      "text": "You are now ready for practice. Press {ok_button_label} to start."
+    },
+    "de": {
+      "version": 1,
+      "hash": "db2306c2",
+      "text": "Sie sind jetzt bereit für die Übung. Drücken Sie {ok_button_label}, um zu beginnen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "12cb3e9f",
+      "text": "Ya está listo/a para la práctica. Pulse {ok_button_label} para comenzar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "c4e424f6",
+      "text": "اکنون برای تمرین آماده‌اید. برای شروع {ok_button_label} را فشار دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "8b7a8ba1",
+      "text": "Vous êtes maintenant prêt(e) pour l'entraînement. Appuyez sur {ok_button_label} pour commencer.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "1be888fe",
+      "text": "Dir sidd elo prett fir d'Übung. Dréckt {ok_button_label}, fir unzefänken.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "4c0b7795",
+      "text": "Está agora pronto/a para o treino. Prima {ok_button_label} para começar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

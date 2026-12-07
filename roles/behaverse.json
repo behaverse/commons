@@ -1,0 +1,296 @@
+{
+  "progression": {
+    "definition": "where the participant stands in the task: how many parts it has, and which part begins",
+    "messages": [
+      "msg_part_start",
+      "msg_task_parts"
+    ]
+  },
+  "introduction": {
+    "definition": "opens the task's instructions and says in general terms what is coming, for instance that this instrument continues an earlier one, and what differs",
+    "messages": [
+      "msg_next_part_arrow_say_direction_and_place",
+      "msg_next_part_dashed_square_star_opposite_arrow",
+      "msg_next_part_dashed_square_star_opposite_circle",
+      "msg_next_part_dots_do_not_move_select_diamonds",
+      "msg_next_part_five_numbers_stay_shorter",
+      "msg_next_part_other_items_on_circle",
+      "msg_next_part_respond_before_timer_runs_out",
+      "msg_next_part_right_shape_may_be_turned",
+      "msg_next_part_say_symbol_and_star_place",
+      "msg_next_part_say_where_star_was_shown",
+      "msg_next_part_select_all_dots_with_diamond",
+      "msg_next_part_square_complete_or_dashed",
+      "msg_next_part_very_similar",
+      "msg_next_part_word_under_card_names_property",
+      "msg_next_test_arrow_no_longer_useful",
+      "msg_very_similar_to_what_you_experienced"
+    ]
+  },
+  "lore": {
+    "definition": "the story in which the task is set, its setting and its characters, stating no rule of the task (\"You are a musician in a fantasy land.\")",
+    "messages": []
+  },
+  "job": {
+    "definition": "what the participant is asked to do, in one short sentence, which also serves as the task's title",
+    "messages": [
+      "msg_are_two_images_exactly_same",
+      "msg_are_two_shapes_exactly_same",
+      "msg_click_buttons_in_correct_order",
+      "msg_click_star_fast",
+      "msg_figure_out_rules",
+      "msg_find_all_diamonds",
+      "msg_focus_on_central_arrow",
+      "msg_get_to_know_the_instruction_screen",
+      "msg_identify_symbol_and_arrow_direction_position",
+      "msg_identify_symbol_and_locate_star",
+      "msg_identify_the_symbol",
+      "msg_locate_the_star",
+      "msg_press_space_every_digit_dash_except_3",
+      "msg_remember_order_buttons_light_up",
+      "msg_remember_order_of_buttons",
+      "msg_remember_where_diamonds_are",
+      "msg_respond_to_arrow_stop_at_red_circle",
+      "msg_sort_cards",
+      "msg_track_moving_diamonds",
+      "msg_which_card_does_not_belong",
+      "msg_which_piece_completes_pattern_click_it",
+      "msg_which_side_is_circle_on"
+    ]
+  },
+  "trial_start_condition": {
+    "definition": "the action a trial waits for before it proceeds, such as grabbing or holding an object; the trial is on hold until the participant fulfills it",
+    "messages": []
+  },
+  "stimulus": {
+    "definition": "what will appear",
+    "messages": [
+      "msg_after_highlighted_click_all_buttons_shown",
+      "msg_always_five_numbers_stay_shorter",
+      "msg_arrow_appears_on_screen_center",
+      "msg_arrow_left_or_right_red_circle_sometimes",
+      "msg_arrow_usually_right_sometimes_wrong",
+      "msg_box_left_box_right_with_shapes",
+      "msg_buttons_light_up_one_after_another",
+      "msg_card_buttons_new_card_each_click",
+      "msg_card_word_number_or_symbol",
+      "msg_card_word_number_symbol_background",
+      "msg_central_arrow_surrounded_by_other_arrows",
+      "msg_circle_plus_then_star_shown",
+      "msg_circle_plus_then_symbol_and_arrow",
+      "msg_circle_plus_then_symbol_and_star",
+      "msg_circle_plus_then_symbol_shown",
+      "msg_complete_or_dashed_square_then_arrow",
+      "msg_complete_or_dashed_square_then_circle",
+      "msg_dashed_square_means_star_opposite_arrow",
+      "msg_dashed_square_means_star_opposite_circle",
+      "msg_dots_diamonds_briefly_shown",
+      "msg_dots_hide_diamonds",
+      "msg_each_page_one_short_section",
+      "msg_eight_white_eight_black_buttons",
+      "msg_follow_arrow_ignore_white_circle",
+      "msg_grid_two_buttons_then_all_buttons",
+      "msg_grid_white_2_and_white_1_ringed",
+      "msg_next_test_arrow_no_longer_useful",
+      "msg_nine_cards_on_screen",
+      "msg_numbers_disappear_after_short_time",
+      "msg_numbers_hidden_after_clicking_1",
+      "msg_plus_then_faint_circle_appears",
+      "msg_round_boxes_one_hides_diamond",
+      "msg_shape_on_left_and_on_right",
+      "msg_square_means_star_where_arrow_points",
+      "msg_square_means_star_where_circle_is",
+      "msg_two_buttons_visible_one_highlighted",
+      "msg_two_images_each_with_one_symbol",
+      "msg_two_images_with_various_symbols",
+      "msg_very_similar_to_what_you_experienced"
+    ]
+  },
+  "generative_model": {
+    "definition": "the rule behind what appears",
+    "messages": [
+      "msg_all_cards_but_one_share_something",
+      "msg_diamond_never_in_same_box_twice",
+      "msg_each_button_lit_only_once",
+      "msg_images_same_or_color_differs",
+      "msg_images_same_or_color_or_shape_differs",
+      "msg_images_same_or_either_color_or_shape_differs",
+      "msg_images_same_or_shape_differs",
+      "msg_images_same_or_symbol_either_color_or_shape_differs",
+      "msg_only_two_different_symbols",
+      "msg_right_shape_matches_left_or_not",
+      "msg_shapes_same_rotated_or_slightly_different",
+      "msg_symbol_two_types_arrow_two_ways"
+    ]
+  },
+  "your_job": {
+    "definition": "what the participant must do",
+    "messages": [
+      "msg_to_answer_arrow_direction_press_nothing",
+      "msg_to_click_all_buttons_in_order",
+      "msg_to_click_button_sharing_named_property",
+      "msg_to_click_star_when_it_appears",
+      "msg_to_determine_if_rotated_shape_same",
+      "msg_to_determine_if_same_shape_in_both",
+      "msg_to_determine_if_two_images_same",
+      "msg_to_find_card_that_cannot_be_grouped",
+      "msg_to_find_diamonds_in_each_box",
+      "msg_to_keep_track_of_diamonds",
+      "msg_to_learn_button_for_each_card",
+      "msg_to_press_key_matching_central_arrow",
+      "msg_to_remember_order_buttons_light_up",
+      "msg_to_remember_where_all_diamonds_are",
+      "msg_to_remember_where_numbers_were",
+      "msg_to_say_symbol_and_star_position",
+      "msg_to_say_symbol_arrow_position_direction",
+      "msg_to_say_where_star_was_shown",
+      "msg_to_say_which_side_circle_appeared",
+      "msg_to_say_which_symbol_was_shown"
+    ]
+  },
+  "response": {
+    "definition": "how to answer",
+    "messages": [
+      "msg_after_short_delay_select_diamond_dots",
+      "msg_after_star_disappears_click_its_position",
+      "msg_after_symbol_and_arrow_click_both",
+      "msg_after_symbol_and_star_click_both",
+      "msg_after_symbol_disappears_click_its_button",
+      "msg_asked_if_dot_has_diamond_or_empty",
+      "msg_click_buttons_in_opposite_order_lit",
+      "msg_click_buttons_in_order_lit",
+      "msg_click_card_that_cannot_be_grouped",
+      "msg_click_equal_if_images_same",
+      "msg_click_equal_if_shapes_same",
+      "msg_click_numbers_in_order_from_1",
+      "msg_press_f_on_left_j_on_right",
+      "msg_press_f_points_left_j_points_right",
+      "msg_search_boxes_no_repeats",
+      "msg_select_dots_that_contain_diamond",
+      "msg_to_click_button_sharing_named_property",
+      "msg_to_click_star_when_it_appears",
+      "msg_to_learn_button_for_each_card",
+      "msg_white_first_then_black_or_alternate"
+    ]
+  },
+  "outcome": {
+    "definition": "what happens in the task after a response, such as the carpet flying off after the first choice of a two-step task, a new diamond being hidden, or the trial ending; not what the participant earns, which is `reward`, and not whether the response was right, which is `feedback`",
+    "messages": []
+  },
+  "example": {
+    "definition": "one case of what another message said in general, such as an example stimulus or an example response; a task may give several",
+    "messages": [
+      "msg_example_white_1_white_2",
+      "msg_example_white_a_black_1",
+      "msg_example_white_a_black_a",
+      "msg_grid_white_2_and_white_1_ringed",
+      "msg_last_lit_clicked_first",
+      "msg_order_white_1_2_3_then_black_1_2_3",
+      "msg_order_white_a_black_1_white_b_black_2",
+      "msg_order_white_a_black_a_white_b_black_b",
+      "msg_same_symbol_despite_different_number",
+      "msg_some_pages_show_a_picture"
+    ]
+  },
+  "purpose": {
+    "definition": "what the block is for",
+    "messages": [
+      "msg_lets_do_a_few_examples_exclamation",
+      "msg_lets_do_a_few_practice_trials"
+    ]
+  },
+  "objective": {
+    "definition": "what to aim for",
+    "messages": [
+      "msg_fast_without_too_many_errors",
+      "msg_few_errors",
+      "msg_quickly_and_accurately"
+    ]
+  },
+  "constraint": {
+    "definition": "a limit on responding",
+    "messages": [
+      "msg_keep_eyes_on_center_when_plus",
+      "msg_respond_before_timer_runs_out"
+    ]
+  },
+  "adaptation": {
+    "definition": "how the difficulty changes",
+    "messages": [
+      "msg_circle_fainter_as_you_do_better"
+    ]
+  },
+  "feedback": {
+    "definition": "what feedback to expect",
+    "messages": [
+      "msg_green_check_red_cross_hourglass",
+      "msg_told_after_each_response_if_correct"
+    ]
+  },
+  "reward": {
+    "definition": "what the participant earns for their performance, such as coins, points, or money, and what it is worth; how a score is computed is `scoring`",
+    "messages": []
+  },
+  "scoring": {
+    "definition": "how the score is computed",
+    "messages": []
+  },
+  "strategy": {
+    "definition": "advice",
+    "messages": [
+      "msg_do_not_wait_for_red_circle",
+      "msg_focus_only_on_central_arrow"
+    ]
+  },
+  "preparation": {
+    "definition": "how the participant gets ready for the test as a whole, such as how to focus; said before a block of trials or between the instructions and the trials, never at every trial",
+    "messages": []
+  },
+  "termination_rule": {
+    "definition": "how many trials, or how long",
+    "messages": [
+      "msg_test_contains_blocks",
+      "msg_test_contains_blocks_each_has_trials",
+      "msg_test_contains_blocks_each_lasts_minutes",
+      "msg_test_contains_trials",
+      "msg_test_lasts_minutes"
+    ]
+  },
+  "get_ready": {
+    "definition": "that the block starts when the participant presses OK",
+    "messages": [
+      "msg_press_ok_to_return_to_demo_menu",
+      "msg_ready_for_examples_press_ok",
+      "msg_ready_for_practice_press_ok",
+      "msg_ready_for_test_press_ok"
+    ]
+  },
+  "completion": {
+    "definition": "that the block is finished",
+    "messages": [
+      "msg_examples_complete_exclamation",
+      "msg_practice_complete_exclamation",
+      "msg_test_complete_exclamation"
+    ]
+  },
+  "score": {
+    "definition": "the participant's result",
+    "messages": [
+      "msg_accuracy_lc",
+      "msg_score_lc",
+      "msg_speed_lc"
+    ]
+  },
+  "pause": {
+    "definition": "that the participant may take a break",
+    "messages": [
+      "msg_take_a_break_press_ok_exclamation"
+    ]
+  },
+  "thank_you": {
+    "definition": "that the task is finished",
+    "messages": [
+      "msg_thank_you"
+    ]
+  }
+}

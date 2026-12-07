@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_part_dots_do_not_move_select_diamonds",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "28710903",
+      "text": "The next part of the test will be very similar to what you just experienced. The only difference now is that the dots do not move: after a short delay you will select all the dots that contain a diamond."
+    },
+    "de": {
+      "version": 1,
+      "hash": "13bf61b4",
+      "text": "Der nächste Teil des Tests ähnelt stark dem, was Sie gerade erlebt haben. Der einzige Unterschied ist, dass sich die Punkte nicht bewegen: Nach einer kurzen Pause wählen Sie alle Punkte aus, die eine Raute enthalten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "730a06f1",
+      "text": "La siguiente parte de la prueba será muy parecida a lo que acaba de hacer. La única diferencia es que los puntos no se mueven: tras una breve pausa, seleccionará todos los puntos que contengan un rombo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "16868117",
+      "text": "بخش بعدی آزمون بسیار شبیه چیزی است که همین الان تجربه کردید. تنها تفاوت این است که نقطه‌ها حرکت نمی‌کنند: پس از مکثی کوتاه، همهٔ نقطه‌هایی را که لوزی دارند انتخاب می‌کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "90ce7f05",
+      "text": "La partie suivante du test sera très semblable à ce que vous venez de faire. La seule différence est que les points ne bougent pas : après un court délai, vous sélectionnerez tous les points qui contiennent un losange.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ee924a21",
+      "text": "Deen nächsten Deel vum Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt. Deen eenzegen Ënnerscheed ass, datt d'Punkte sech net beweegen: No enger kuerzer Paus wielt Dir all Punkten, déi eng Raut enthalen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "8e66384b",
+      "text": "A parte seguinte do teste será muito semelhante ao que acabou de fazer. A única diferença é que os pontos não se movem: após uma breve pausa, selecionará todos os pontos que contêm um losango.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

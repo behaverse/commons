@@ -1,0 +1,59 @@
+{
+  "id": "msg_lets_do_a_few_practice_trials",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "761b302b",
+      "text": "Let’s do a few practice trials to warm up."
+    },
+    "de": {
+      "version": 1,
+      "hash": "ffb1b7ca",
+      "text": "Machen wir ein paar Übungsdurchgänge zum Aufwärmen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "e285fe58",
+      "text": "Hagamos unos cuantos ensayos de práctica para entrar en calor.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "62c3b6e7",
+      "text": "چند کوشش تمرینی انجام دهیم تا گرم شویم.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "2f20d894",
+      "text": "Faisons quelques essais d'entraînement pour nous échauffer.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "db7e6ab3",
+      "text": "Loosst eis e puer Übungsversich maachen, fir opzewiermen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "e4d3e4ea",
+      "text": "Vamos fazer alguns ensaios de treino para aquecer.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

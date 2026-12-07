@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_part_select_all_dots_with_diamond",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "e1d62aba",
+      "text": "The next part of the test will be very similar to what you just experienced. The only difference now is that, instead of being asked about one dot, you will select all the dots that contain a diamond."
+    },
+    "de": {
+      "version": 1,
+      "hash": "099a85df",
+      "text": "Der nächste Teil des Tests ähnelt stark dem, was Sie gerade erlebt haben. Der einzige Unterschied ist, dass Sie nicht nach einem einzelnen Punkt gefragt werden, sondern alle Punkte auswählen, die eine Raute enthalten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "4845715d",
+      "text": "La siguiente parte de la prueba será muy parecida a lo que acaba de hacer. La única diferencia es que, en lugar de preguntarle por un solo punto, seleccionará todos los puntos que contengan un rombo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "822b6817",
+      "text": "بخش بعدی آزمون بسیار شبیه چیزی است که همین الان تجربه کردید. تنها تفاوت این است که به‌جای اینکه دربارهٔ یک نقطه از شما پرسیده شود، همهٔ نقطه‌هایی را که لوزی دارند انتخاب می‌کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "0f5456ac",
+      "text": "La partie suivante du test sera très semblable à ce que vous venez de faire. La seule différence est qu'au lieu d'être interrogé(e) sur un seul point, vous sélectionnerez tous les points qui contiennent un losange.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ef571a2b",
+      "text": "Deen nächsten Deel vum Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt. Deen eenzegen Ënnerscheed ass, datt Dir net no engem eenzege Punkt gefrot gitt, mä all Punkten wielt, déi eng Raut enthalen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "59503c49",
+      "text": "A parte seguinte do teste será muito semelhante ao que acabou de fazer. A única diferença é que, em vez de lhe perguntarem por um só ponto, selecionará todos os pontos que contêm um losango.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

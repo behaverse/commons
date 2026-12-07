@@ -1,0 +1,59 @@
+{
+  "id": "msg_click_card_that_cannot_be_grouped",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "86308be6",
+      "text": "Click on the card that cannot be grouped with any other cards."
+    },
+    "de": {
+      "version": 1,
+      "hash": "bfdb49a1",
+      "text": "Klicken Sie auf die Karte, die sich mit keiner anderen Karte gruppieren lässt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "e99839ee",
+      "text": "Haga clic en la tarjeta que no se puede agrupar con ninguna otra.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "d6e909e6",
+      "text": "بر کارتی کلیک کنید که با هیچ کارت دیگری گروه‌بندی نمی‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ae3ef627",
+      "text": "Cliquez sur la carte qui ne peut être regroupée avec aucune autre.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "941e1593",
+      "text": "Klickt op d'Kaart, déi sech mat kenger anerer Kaart gruppéiere léisst.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "038e3ac7",
+      "text": "Clique no cartão que não pode ser agrupado com nenhum outro.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

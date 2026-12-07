@@ -1,0 +1,59 @@
+{
+  "id": "msg_remember_order_buttons_light_up",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "51eeab50",
+      "text": "Remember in which order the buttons light up."
+    },
+    "de": {
+      "version": 1,
+      "hash": "ff5d0a60",
+      "text": "Merken Sie sich die Reihenfolge, in der die Schaltflächen aufleuchten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "6baf0516",
+      "text": "Recuerde en qué orden se iluminan los botones.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "7d7b5c79",
+      "text": "ترتیب روشن شدن دکمه‌ها را به خاطر بسپارید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "d663c1f1",
+      "text": "Retenez l'ordre dans lequel les boutons s'allument.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "8d0aef41",
+      "text": "Mierkt Iech d'Reihenfolleg, an där d'Knäppercher opliichten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "7cf52dbc",
+      "text": "Memorize a ordem em que os botões se acendem.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

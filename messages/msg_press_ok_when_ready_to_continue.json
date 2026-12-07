@@ -1,0 +1,59 @@
+{
+  "id": "msg_press_ok_when_ready_to_continue",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "97fb5d35",
+      "text": "Press OK when you're ready to continue."
+    },
+    "de": {
+      "version": 1,
+      "hash": "2df8f2bc",
+      "text": "Drücken Sie OK, wenn Sie bereit sind weiterzumachen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "c4416a6c",
+      "text": "Pulse OK cuando esté listo/a para continuar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "d1f09d0f",
+      "text": "وقتی آمادهٔ ادامه بودید، OK را فشار دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "6c9d853b",
+      "text": "Appuyez sur OK lorsque vous êtes prêt(e) à continuer.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "62ce829c",
+      "text": "Dréckt OK, wann Dir prett sidd, fir weiderzemaachen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "66143f53",
+      "text": "Prima OK quando estiver pronto/a para continuar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

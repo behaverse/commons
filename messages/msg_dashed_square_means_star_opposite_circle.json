@@ -1,0 +1,59 @@
+{
+  "id": "msg_dashed_square_means_star_opposite_circle",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "0bfea668",
+      "text": "You will see a star appear on the left or right side of the screen. Before the star appears, you will see a dashed square on the center of the screen, followed by a white circle on one of the sides of the screen. The dashed square means that the star will appear on the opposite side of where the circle is."
+    },
+    "de": {
+      "version": 1,
+      "hash": "1aa6b61b",
+      "text": "Auf der linken oder rechten Seite des Bildschirms erscheint ein Stern. Bevor der Stern erscheint, sehen Sie in der Mitte des Bildschirms ein gestricheltes Quadrat, gefolgt von einem weißen Kreis auf einer der beiden Seiten des Bildschirms. Das gestrichelte Quadrat bedeutet, dass der Stern auf der gegenüberliegenden Seite des Kreises erscheint.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "8fa833cd",
+      "text": "Aparecerá una estrella en el lado izquierdo o derecho de la pantalla. Antes de que aparezca, verá un cuadrado discontinuo en el centro de la pantalla, seguido de un círculo blanco en uno de los lados de la pantalla. El cuadrado discontinuo significa que la estrella aparecerá en el lado opuesto al del círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "801661b6",
+      "text": "ستاره‌ای در سمت چپ یا راست صفحه ظاهر می‌شود. پیش از ظاهر شدن ستاره، در مرکز صفحه مربعی خط‌چین می‌بینید و پس از آن دایره‌ای سفید در یکی از دو سمت صفحه. مربع خط‌چین یعنی ستاره در سمت مخالفِ دایره ظاهر می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ac5a21b7",
+      "text": "Une étoile apparaîtra à gauche ou à droite de l'écran. Avant son apparition, un carré en pointillés s'affichera au centre de l'écran, suivi d'un cercle blanc sur l'un des côtés de l'écran. Le carré en pointillés signifie que l'étoile apparaîtra du côté opposé à celui du cercle.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "158392df",
+      "text": "Op der lénker oder rietser Säit vum Ecran erschéngt e Stär. Éier de Stär erschéngt, gesitt Dir an der Mëtt vum Ecran e gestrachent Quadrat, gefollegt vun engem wäisse Krees op enger vun den zwou Säiten vum Ecran. D'gestrachent Quadrat bedeit, datt de Stär op der entgéintgesater Säit vum Krees erschéngt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "8be1386e",
+      "text": "Vai aparecer uma estrela do lado esquerdo ou direito do ecrã. Antes de a estrela aparecer, verá um quadrado tracejado no centro do ecrã, seguido de um círculo branco num dos lados do ecrã. O quadrado tracejado significa que a estrela aparecerá no lado oposto àquele em que está o círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

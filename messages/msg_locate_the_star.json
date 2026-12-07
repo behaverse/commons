@@ -1,0 +1,59 @@
+{
+  "id": "msg_locate_the_star",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "bdd5f1ab",
+      "text": "Locate the star."
+    },
+    "de": {
+      "version": 1,
+      "hash": "230a00a7",
+      "text": "Finden Sie den Stern.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "0ba51258",
+      "text": "Localice la estrella.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "e6d73f47",
+      "text": "ستاره را پیدا کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "5868abf2",
+      "text": "Repérez l'étoile.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "822478e0",
+      "text": "Fannt de Stär.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "e5f11648",
+      "text": "Localize a estrela.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

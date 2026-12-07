@@ -1,0 +1,59 @@
+{
+  "id": "msg_examples_complete_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "e38145be",
+      "text": "Examples complete!"
+    },
+    "de": {
+      "version": 1,
+      "hash": "88f8ebf6",
+      "text": "Beispiele abgeschlossen!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "38412234",
+      "text": "¡Ejemplos completados!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "c06df186",
+      "text": "مثال‌ها کامل شد!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "0b5d3323",
+      "text": "Exemples terminés !",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "5a11b5a1",
+      "text": "Beispiller ofgeschloss!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "778edc60",
+      "text": "Exemplos concluídos!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

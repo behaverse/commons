@@ -1,0 +1,61 @@
+{
+  "id": "msg_few_errors",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "5c433547",
+      "text": "Try to make as few errors as possible."
+    },
+    "de": {
+      "version": 1,
+      "hash": "4c0e049a",
+      "text": "Versuchen Sie, so wenige Fehler wie möglich zu machen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "41f32a9a",
+      "text": "Intente cometer el menor número posible de errores.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "bc85f4b1",
+      "text": "بکوشید تا جای ممکن کمتر خطا کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "10e30c95",
+      "text": "Essayez de faire le moins d'erreurs possible.",
+      "source_version": 1,
+      "status": "validated",
+      "produced_by": "machine",
+      "reviewed_by": "Pedro Cardoso-Leite",
+      "date": "2026-12-07"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "5b691af2",
+      "text": "Probéiert, esou wéineg Feeler wéi méiglech ze maachen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "65058298",
+      "text": "Tente cometer o menor número de erros possível.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

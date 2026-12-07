@@ -1,0 +1,59 @@
+{
+  "id": "msg_examples_not_passed_session_ends",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "c443d59c",
+      "text": "The test is over.\n\nThe examples were not passed, so this session ends here. Thank you for taking part."
+    },
+    "de": {
+      "version": 1,
+      "hash": "45e96154",
+      "text": "Der Test ist zu Ende.\n\nDie Beispiele wurden nicht bestanden, deshalb endet die Sitzung hier. Vielen Dank für Ihre Teilnahme.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "b0527a55",
+      "text": "La prueba ha terminado.\n\nNo se superaron los ejemplos, por lo que la sesión termina aquí. Gracias por participar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "dd6c6d3d",
+      "text": "آزمون تمام شد.\n\nمثال‌ها با موفقیت پشت سر گذاشته نشد، بنابراین جلسه همین‌جا پایان می‌یابد. از مشارکت شما سپاسگزاریم.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ca425960",
+      "text": "Le test est terminé.\n\nLes exemples n'ont pas été réussis ; la séance s'arrête donc ici. Merci de votre participation.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "cdd2f814",
+      "text": "Den Test ass eriwwer.\n\nD'Beispiller goufe net geschafft, dofir endet d'Sëtzung hei. Merci fir Är Participatioun.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "fa5d005a",
+      "text": "O teste terminou.\n\nOs exemplos não foram superados, por isso esta sessão termina aqui. Obrigado pela sua participação.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

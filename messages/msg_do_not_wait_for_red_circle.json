@@ -1,0 +1,59 @@
+{
+  "id": "msg_do_not_wait_for_red_circle",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "6dd03c30",
+      "text": "Do not wait for the red circle: most of the time it does not appear."
+    },
+    "de": {
+      "version": 1,
+      "hash": "7cca3327",
+      "text": "Warten Sie nicht auf den roten Kreis: Meistens erscheint er nicht.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "accbdfc8",
+      "text": "No espere al círculo rojo: la mayoría de las veces no aparece.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "6ee0850c",
+      "text": "منتظر دایرهٔ قرمز نمانید: بیشتر اوقات ظاهر نمی‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "7b5dc731",
+      "text": "N'attendez pas le cercle rouge : la plupart du temps, il n'apparaît pas.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "8cf5ad81",
+      "text": "Waart net op de roude Krees: Meeschtens erschéngt e net.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "a0335ed8",
+      "text": "Não espere pelo círculo vermelho: na maioria das vezes, ele não aparece.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

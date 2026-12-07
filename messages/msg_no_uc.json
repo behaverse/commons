@@ -1,0 +1,53 @@
+{
+  "id": "msg_no_uc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "1ea442a1",
+      "text": "No"
+    },
+    "de": {
+      "version": 1,
+      "hash": "90ebc1bd",
+      "text": "Nein",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "1ea442a1",
+      "text": "No",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "5f5c4c72",
+      "text": "خیر",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "7f62496b",
+      "text": "Non",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "bec455af",
+      "text": "Nee",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "9bc947e5",
+      "text": "Não",
+      "source_version": 1,
+      "status": "draft"
+    }
+  }
+}

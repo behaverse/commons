@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_say_which_symbol_was_shown",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "d616973f",
+      "text": "Your job is to say which symbol was shown."
+    },
+    "de": {
+      "version": 1,
+      "hash": "3e1be776",
+      "text": "Ihre Aufgabe ist es, anzugeben, welches Symbol gezeigt wurde.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "a76e3f49",
+      "text": "Su tarea es decir qué símbolo se mostró.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "936d1546",
+      "text": "کار شما این است که بگویید کدام نماد نمایش داده شد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "e823f5c2",
+      "text": "Votre tâche est de dire quel symbole s'est affiché.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "79785e29",
+      "text": "Är Aufgab ass et, ze soen, wéi ee Symbol gewise gouf.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "88de21f7",
+      "text": "A sua tarefa é dizer qual foi o símbolo mostrado.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

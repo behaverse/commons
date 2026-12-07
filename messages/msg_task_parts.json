@@ -1,0 +1,59 @@
+{
+  "id": "msg_task_parts",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "9710763f",
+      "text": "This test has {part_count, plural, one {# part} other {# parts}} and should take about {expected_duration_in_minutes, plural, one {# minute} other {# minutes}} to complete. Each part will be clearly indicated and there will be several breaks along the way. Press {ok_button_label} to start part {part_index}/{part_count}."
+    },
+    "de": {
+      "version": 1,
+      "hash": "978cf2f4",
+      "text": "Dieser Test hat {part_count, plural, one {# Teil} other {# Teile}} und dauert etwa {expected_duration_in_minutes, plural, one {# Minute} other {# Minuten}}. Jeder Teil wird deutlich angezeigt, und es gibt unterwegs mehrere Pausen. Drücken Sie {ok_button_label}, um Teil {part_index}/{part_count} zu beginnen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "00378d4c",
+      "text": "Esta prueba tiene {part_count, plural, one {# parte} other {# partes}} y debería durar unos {expected_duration_in_minutes, plural, one {# minuto} other {# minutos}}. Cada parte se indicará con claridad y habrá varias pausas durante la prueba. Pulse {ok_button_label} para comenzar la parte {part_index}/{part_count}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "6e674dad",
+      "text": "این آزمون {part_count, plural, one {# بخش} other {# بخش}} دارد و حدود {expected_duration_in_minutes, plural, one {# دقیقه} other {# دقیقه}} طول می‌کشد. هر بخش به‌روشنی مشخص می‌شود و در میانهٔ کار چند استراحت وجود دارد. برای شروع بخش {part_index}/{part_count}، {ok_button_label} را فشار دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "fd17ebb1",
+      "text": "Ce test comporte {part_count, plural, one {# partie} other {# parties}} et devrait durer environ {expected_duration_in_minutes, plural, one {# minute} other {# minutes}}. Chaque partie sera clairement indiquée et vous aurez plusieurs pauses en cours de route. Appuyez sur {ok_button_label} pour commencer la partie {part_index}/{part_count}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "4d4a8513",
+      "text": "Dësen Test huet {part_count, plural, one {# Deel} other {# Deeler}} a dauert ongeféier {expected_duration_in_minutes, plural, one {# Minutt} other {# Minutten}}. All Deel gëtt kloer ugekënnegt, an et gëtt ënnerwee méi Pausen. Dréckt {ok_button_label}, fir den Deel {part_index}/{part_count} unzefänken.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "ca196430",
+      "text": "Este teste tem {part_count, plural, one {# parte} other {# partes}} e deverá demorar cerca de {expected_duration_in_minutes, plural, one {# minuto} other {# minutos}}. Cada parte será claramente indicada e haverá várias pausas pelo caminho. Prima {ok_button_label} para começar a parte {part_index}/{part_count}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

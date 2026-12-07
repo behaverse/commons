@@ -1,0 +1,59 @@
+{
+  "id": "msg_get_to_know_the_instruction_screen",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "50c8a996",
+      "text": "Get to know the instruction screen."
+    },
+    "de": {
+      "version": 1,
+      "hash": "da68a1de",
+      "text": "Machen Sie sich mit dem Anweisungsbildschirm vertraut.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "def85728",
+      "text": "Familiarícese con la pantalla de instrucciones.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "bdb392b4",
+      "text": "با صفحهٔ راهنما آشنا شوید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "d79970ef",
+      "text": "Familiarisez-vous avec l'écran des instructions.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ae49fe85",
+      "text": "Maacht Iech mam Ecran mat den Instruktiounen vertraut.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "f7b8bbe3",
+      "text": "Familiarize-se com o ecrã de instruções.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

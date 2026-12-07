@@ -1,0 +1,59 @@
+{
+  "id": "msg_buttons_light_up_one_after_another",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "73525440",
+      "text": "You will see buttons on the screen. Some of these buttons will light up, one after the other."
+    },
+    "de": {
+      "version": 1,
+      "hash": "6b33597a",
+      "text": "Auf dem Bildschirm sehen Sie Schaltflächen. Einige davon leuchten nacheinander auf.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "11b72812",
+      "text": "Verá botones en la pantalla. Algunos de ellos se iluminarán, uno tras otro.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "ba005def",
+      "text": "روی صفحه دکمه‌هایی می‌بینید. برخی از این دکمه‌ها یکی پس از دیگری روشن می‌شوند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "a635b6a8",
+      "text": "Des boutons s'afficheront à l'écran. Certains s'allumeront, l'un après l'autre.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "41e45c37",
+      "text": "Dir gesitt Knäppercher um Ecran. E puer vun dëse Knäppercher liichten eent nom aneren op.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "23955d58",
+      "text": "Verá botões no ecrã. Alguns deles vão acender-se, um após outro.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

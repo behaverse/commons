@@ -1,0 +1,59 @@
+{
+  "id": "msg_identify_symbol_and_locate_star",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "8ab7f787",
+      "text": "Identify the symbol and locate the star."
+    },
+    "de": {
+      "version": 1,
+      "hash": "6b81eb8c",
+      "text": "Erkennen Sie das Symbol und finden Sie den Stern.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "03b8806f",
+      "text": "Identifique el símbolo y localice la estrella.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "f95e7948",
+      "text": "نماد را تشخیص دهید و ستاره را پیدا کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "20857da2",
+      "text": "Identifiez le symbole et repérez l'étoile.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "a3caf0b6",
+      "text": "Erkennt d'Symbol a fannt de Stär.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "b1e13fc7",
+      "text": "Identifique o símbolo e localize a estrela.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

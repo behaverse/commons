@@ -1,0 +1,59 @@
+{
+  "id": "msg_speed_lc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "528a948a",
+      "text": "speed: {response_time_median, number, ::.00} s"
+    },
+    "de": {
+      "version": 1,
+      "hash": "f3aac054",
+      "text": "Tempo: {response_time_median, number, ::.00} s",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "d65a9798",
+      "text": "velocidad: {response_time_median, number, ::.00} s",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "d850ad1e",
+      "text": "سرعت: {response_time_median, number, ::.00} s",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "405abc6d",
+      "text": "vitesse : {response_time_median, number, ::.00} s",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "f3aac054",
+      "text": "Tempo: {response_time_median, number, ::.00} s",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "ee7c3e30",
+      "text": "velocidade: {response_time_median, number, ::.00} s",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

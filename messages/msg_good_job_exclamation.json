@@ -1,0 +1,57 @@
+{
+  "id": "msg_good_job_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "50bc133e",
+      "text": "Good job!"
+    },
+    "de": {
+      "version": 1,
+      "hash": "c3399894",
+      "text": "Gut gemacht!",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "ae869a15",
+      "text": "¡Buen trabajo!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "e17c5c9d",
+      "text": "آفرین!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "26c638b5",
+      "text": "Bon travail !",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ac0a47a5",
+      "text": "Gutt gemaach!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "8d70d974",
+      "text": "Bom trabalho!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_very_similar_to_what_you_experienced",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "fbabe2c2",
+      "text": "This test is very similar to what you just experienced."
+    },
+    "de": {
+      "version": 1,
+      "hash": "eb13e28c",
+      "text": "Dieser Test ähnelt stark dem, was Sie gerade erlebt haben.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "5aced8a1",
+      "text": "Esta prueba es muy parecida a lo que acaba de hacer.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "47be5247",
+      "text": "این آزمون بسیار شبیه چیزی است که همین الان تجربه کردید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "9f0e2072",
+      "text": "Ce test est très semblable à ce que vous venez de faire.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "15c8929a",
+      "text": "Dësen Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "891e82d4",
+      "text": "Este teste é muito semelhante ao que acabou de fazer.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

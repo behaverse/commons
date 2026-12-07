@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_determine_if_rotated_shape_same",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "3acd7394",
+      "text": "Your job is to determine if the rotated shape on the right is exactly the same or not as the shape on the left."
+    },
+    "de": {
+      "version": 1,
+      "hash": "ebc6705d",
+      "text": "Ihre Aufgabe ist es, festzustellen, ob die gedrehte Form rechts genau dieselbe ist wie die Form links.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "309f8bd7",
+      "text": "Su tarea es determinar si la forma girada de la derecha es exactamente igual o no a la forma de la izquierda.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "84548901",
+      "text": "کار شما این است که تشخیص دهید شکل چرخانده‌شدهٔ سمت راست دقیقاً همان شکل سمت چپ است یا نه.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "e20fe505",
+      "text": "Votre tâche est de déterminer si la forme tournée de droite est exactement la même que la forme de gauche.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "1f411eb5",
+      "text": "Är Aufgab ass et, festzestellen, ob déi gedréite Form op der rietser Säit genau déiselwecht ass wéi d'Form op der lénkser Säit.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "48f583c8",
+      "text": "A sua tarefa é determinar se a forma rodada da direita é exatamente igual, ou não, à forma da esquerda.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

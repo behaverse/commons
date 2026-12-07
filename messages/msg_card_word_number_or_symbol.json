@@ -1,0 +1,59 @@
+{
+  "id": "msg_card_word_number_or_symbol",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "df88acf8",
+      "text": "You will see a card and several buttons on the screen. You will also see the word \"number\" or \"symbol\" displayed below the card."
+    },
+    "de": {
+      "version": 1,
+      "hash": "07bfc4fa",
+      "text": "Auf dem Bildschirm sehen Sie eine Karte und mehrere Schaltflächen. Unter der Karte steht außerdem das Wort \"number\" oder \"symbol\".",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "22da6c3a",
+      "text": "Verá una tarjeta y varios botones en la pantalla. También verá debajo de la tarjeta la palabra \"number\" o \"symbol\".",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "d426c58b",
+      "text": "روی صفحه یک کارت و چند دکمه می‌بینید. همچنین زیر کارت واژهٔ \"number\" یا \"symbol\" را می‌بینید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "aff7e390",
+      "text": "Vous verrez une carte et plusieurs boutons à l'écran. Vous verrez aussi, sous la carte, le mot \"number\" ou \"symbol\".",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "b709c057",
+      "text": "Dir gesitt eng Kaart a méi Knäppercher um Ecran. Ënner der Kaart gesitt Dir och d'Wuert \"number\" oder \"symbol\".",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "4daa8001",
+      "text": "Verá um cartão e vários botões no ecrã. Verá também por baixo do cartão a palavra \"number\" ou \"symbol\".",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_remember_where_diamonds_are",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "977376e3",
+      "text": "Remember where the diamonds are."
+    },
+    "de": {
+      "version": 1,
+      "hash": "e0873cec",
+      "text": "Merken Sie sich, wo die Rauten sind.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "63269f09",
+      "text": "Recuerde dónde están los rombos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "0a4c9cef",
+      "text": "جای لوزی‌ها را به خاطر بسپارید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "7d8fec1d",
+      "text": "Retenez où se trouvent les losanges.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "99aebaca",
+      "text": "Mierkt Iech, wou d'Rauten sinn.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "224cd9fa",
+      "text": "Memorize onde estão os losangos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

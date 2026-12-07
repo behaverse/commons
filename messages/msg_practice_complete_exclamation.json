@@ -1,0 +1,59 @@
+{
+  "id": "msg_practice_complete_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "91fe02c7",
+      "text": "Practice complete!"
+    },
+    "de": {
+      "version": 1,
+      "hash": "66220595",
+      "text": "Übung abgeschlossen!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "8aab1a30",
+      "text": "¡Práctica completada!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "271c8049",
+      "text": "تمرین کامل شد!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "7c42a60e",
+      "text": "Entraînement terminé !",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "2bbcd186",
+      "text": "Übung ofgeschloss!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "809d47c4",
+      "text": "Treino concluído!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

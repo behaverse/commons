@@ -1,0 +1,59 @@
+{
+  "id": "msg_images_same_or_symbol_either_color_or_shape_differs",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "ab16c8a3",
+      "text": "The images are either exactly the same or the symbol has ***either a different color or a different shape*** across the two images."
+    },
+    "de": {
+      "version": 1,
+      "hash": "74eef451",
+      "text": "Die Bilder sind entweder genau gleich, oder das Symbol hat in den beiden Bildern ***entweder eine andere Farbe oder eine andere Form***.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "9c9f101d",
+      "text": "Las imágenes son exactamente iguales o el símbolo tiene ***o bien un color diferente o bien una forma diferente*** en las dos imágenes.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "916f7994",
+      "text": "دو تصویر یا دقیقاً یکسان‌اند یا نماد در آن‌ها ***یا رنگ متفاوت یا شکل متفاوت*** دارد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "46b49dab",
+      "text": "Les images sont soit exactement identiques, soit le symbole a ***une couleur ou une forme différente*** d'une image à l'autre.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "717e36c9",
+      "text": "D'Biller sinn entweder genau dee selwechten, oder d'Symbol huet an deenen zwee Biller ***entweder eng aner Faarf oder eng aner Form***.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "b75b8971",
+      "text": "As imagens são exatamente iguais ou o símbolo tem ***ou uma cor diferente ou uma forma diferente*** nas duas imagens.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

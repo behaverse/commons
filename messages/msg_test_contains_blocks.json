@@ -1,0 +1,59 @@
+{
+  "id": "msg_test_contains_blocks",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "90281df2",
+      "text": "This test contains {test_block_count, plural, one {# block} other {# blocks}}."
+    },
+    "de": {
+      "version": 1,
+      "hash": "62929f93",
+      "text": "Dieser Test enthält {test_block_count, plural, one {# Block} other {# Blöcke}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "24c82eda",
+      "text": "Esta prueba contiene {test_block_count, plural, one {# bloque} other {# bloques}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "ab46702f",
+      "text": "این آزمون {test_block_count, plural, one {# بلوک} other {# بلوک}} دارد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "340a3b92",
+      "text": "Ce test comporte {test_block_count, plural, one {# bloc} other {# blocs}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "b7a08fd9",
+      "text": "Dësen Test enthält {test_block_count, plural, one {# Block} other {# Bléck}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "159566a4",
+      "text": "Este teste contém {test_block_count, plural, one {# bloco} other {# blocos}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

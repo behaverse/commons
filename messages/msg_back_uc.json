@@ -1,0 +1,53 @@
+{
+  "id": "msg_back_uc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "76900f1b",
+      "text": "Back"
+    },
+    "de": {
+      "version": 1,
+      "hash": "548611ce",
+      "text": "Zurück",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "f9618693",
+      "text": "Atrás",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "28d94a27",
+      "text": "قبلی",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ef23a594",
+      "text": "Retour",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ed450e68",
+      "text": "Zréck",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "59dc9267",
+      "text": "Voltar",
+      "source_version": 1,
+      "status": "draft"
+    }
+  }
+}

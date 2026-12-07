@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_keep_track_of_diamonds",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "b77d3d83",
+      "text": "Your job is to keep track of where all the diamonds are."
+    },
+    "de": {
+      "version": 1,
+      "hash": "46b7ba64",
+      "text": "Ihre Aufgabe ist es, den Überblick darüber zu behalten, wo alle Rauten sind.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "dfd5b5dc",
+      "text": "Su tarea es llevar la cuenta de dónde están todos los rombos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "4d3e9121",
+      "text": "کار شما این است که جای همهٔ لوزی‌ها را دنبال کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "86f0756e",
+      "text": "Votre tâche est de suivre la position de tous les losanges.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "b0c71ec9",
+      "text": "Är Aufgab ass et, den Iwwerbléck driwwer ze behalen, wou all Rauten sinn.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "23c99bce",
+      "text": "A sua tarefa é acompanhar onde estão todos os losangos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

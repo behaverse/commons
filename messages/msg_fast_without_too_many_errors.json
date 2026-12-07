@@ -1,0 +1,59 @@
+{
+  "id": "msg_fast_without_too_many_errors",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "612cf861",
+      "text": "Respond as fast as you can without making too many errors."
+    },
+    "de": {
+      "version": 1,
+      "hash": "f7209fbf",
+      "text": "Antworten Sie so schnell wie möglich, ohne zu viele Fehler zu machen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "aae8a362",
+      "text": "Responda lo más rápido que pueda sin cometer demasiados errores.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "0716b7c3",
+      "text": "تا جای ممکن سریع پاسخ دهید، بی‌آنکه خطای زیادی بکنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "a5b04a27",
+      "text": "Répondez aussi vite que possible, sans faire trop d'erreurs.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "d721f351",
+      "text": "Beäntwert sou séier wéi méiglech, ouni ze vill Feeler ze maachen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "0924f878",
+      "text": "Responda o mais depressa que puder, sem cometer demasiados erros.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

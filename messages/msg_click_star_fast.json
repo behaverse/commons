@@ -1,0 +1,59 @@
+{
+  "id": "msg_click_star_fast",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "e6fa1e27",
+      "text": "Click on the star as fast as you can."
+    },
+    "de": {
+      "version": 1,
+      "hash": "64fa8ca9",
+      "text": "Klicken Sie so schnell wie möglich auf den Stern.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "797c3c7a",
+      "text": "Haga clic en la estrella lo más rápido posible.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "dbb29779",
+      "text": "تا جای ممکن سریع بر ستاره کلیک کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "4dd7e56a",
+      "text": "Cliquez sur l'étoile aussi vite que possible.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "a6962539",
+      "text": "Klickt sou séier wéi méiglech op de Stär.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "3ad8764d",
+      "text": "Clique na estrela o mais depressa possível.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

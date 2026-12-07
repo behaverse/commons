@@ -1,0 +1,59 @@
+{
+  "id": "msg_round_boxes_one_hides_diamond",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "0b59a647",
+      "text": "You will see several round boxes on the screen. A diamond is hidden in one of them. Once it is found, a new diamond will be hidden in a different box."
+    },
+    "de": {
+      "version": 1,
+      "hash": "7efb44a7",
+      "text": "Auf dem Bildschirm sehen Sie mehrere runde Kästen. In einem davon ist eine Raute versteckt. Sobald sie gefunden wurde, wird eine neue Raute in einem anderen Kasten versteckt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "f2bfb122",
+      "text": "Verá varias cajas redondas en la pantalla. En una de ellas hay un rombo escondido. Cuando se encuentra, se esconde un rombo nuevo en una caja distinta.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "d150140a",
+      "text": "روی صفحه چند جعبهٔ گرد می‌بینید. در یکی از آن‌ها لوزی پنهان است. وقتی پیدا شد، لوزی تازه‌ای در جعبه‌ای دیگر پنهان می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "bf7b212d",
+      "text": "Vous verrez plusieurs boîtes rondes à l'écran. Un losange est caché dans l'une d'elles. Dès qu'il est trouvé, un nouveau losange est caché dans une autre boîte.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "41de260a",
+      "text": "Dir gesitt méi ronn Këschten um Ecran. An enger vun hinne ass eng Raut verstoppt. Soubal se fonnt ass, gëtt eng nei Raut an enger anerer Këscht verstoppt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "38035588",
+      "text": "Verá várias caixas redondas no ecrã. Há um losango escondido numa delas. Quando for encontrado, será escondido um novo losango numa caixa diferente.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

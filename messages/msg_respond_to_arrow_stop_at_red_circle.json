@@ -1,0 +1,59 @@
+{
+  "id": "msg_respond_to_arrow_stop_at_red_circle",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "cb38ecbe",
+      "text": "Respond to the arrow, but stop if a red circle appears."
+    },
+    "de": {
+      "version": 1,
+      "hash": "c810b06a",
+      "text": "Reagieren Sie auf den Pfeil, aber halten Sie an, wenn ein roter Kreis erscheint.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "5d25213e",
+      "text": "Responda a la flecha, pero deténgase si aparece un círculo rojo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "1e3538ae",
+      "text": "به پیکان پاسخ دهید، ولی اگر دایرهٔ قرمز ظاهر شد متوقف شوید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "6435038f",
+      "text": "Répondez à la flèche, mais arrêtez-vous si un cercle rouge apparaît.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "1e29723e",
+      "text": "Reagéiert op de Pfeil, awer hält un, wann e roude Krees erschéngt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "c6a70744",
+      "text": "Responda à seta, mas pare se aparecer um círculo vermelho.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

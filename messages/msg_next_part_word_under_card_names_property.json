@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_part_word_under_card_names_property",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "4c4a97c6",
+      "text": "The next part of the test will be very similar to what you just experienced. The only difference now is that a word under the card tells you which property to match: number, symbol or background."
+    },
+    "de": {
+      "version": 1,
+      "hash": "dc998308",
+      "text": "Der nächste Teil des Tests ähnelt stark dem, was Sie gerade erlebt haben. Der einzige Unterschied ist, dass ein Wort unter der Karte angibt, welche Eigenschaft übereinstimmen soll: Zahl, Symbol oder Hintergrund.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "91694107",
+      "text": "La siguiente parte de la prueba será muy parecida a lo que acaba de hacer. La única diferencia es que una palabra debajo de la tarjeta indica qué propiedad debe coincidir: número, símbolo o fondo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "1566aa38",
+      "text": "بخش بعدی آزمون بسیار شبیه چیزی است که همین الان تجربه کردید. تنها تفاوت این است که واژه‌ای زیر کارت می‌گوید کدام ویژگی را باید مطابقت داد: عدد، نماد یا زمینه.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ff62870b",
+      "text": "La partie suivante du test sera très semblable à ce que vous venez de faire. La seule différence est qu'un mot sous la carte indique la propriété à faire correspondre : le nombre, le symbole ou l'arrière-plan.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "c7bc703c",
+      "text": "Deen nächsten Deel vum Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt. Deen eenzegen Ënnerscheed ass, datt e Wuert ënner der Kaart seet, wéi eng Eegenschaft iwwereneestëmme muss: Zuel, Symbol oder Hannergrond.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "f4bc3113",
+      "text": "A parte seguinte do teste será muito semelhante ao que acabou de fazer. A única diferença é que uma palavra por baixo do cartão indica qual a propriedade a fazer corresponder: número, símbolo ou fundo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_find_diamonds_in_each_box",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "c1592f69",
+      "text": "Your job is to find all the diamonds hidden in each box."
+    },
+    "de": {
+      "version": 1,
+      "hash": "92750d64",
+      "text": "Ihre Aufgabe ist es, alle Rauten zu finden, die in den einzelnen Kästen versteckt sind.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "8591a0da",
+      "text": "Su tarea es encontrar todos los rombos escondidos en cada caja.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "2680bee3",
+      "text": "کار شما این است که همهٔ لوزی‌های پنهان در هر جعبه را پیدا کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "7158c26f",
+      "text": "Votre tâche est de trouver tous les losanges cachés dans chaque boîte.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "0f5ef0ee",
+      "text": "Är Aufgab ass et, all Rauten ze fannen, déi an all Këscht verstoppt sinn.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "3a014900",
+      "text": "A sua tarefa é encontrar todos os losangos escondidos em cada caixa.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

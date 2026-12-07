@@ -1,0 +1,59 @@
+{
+  "id": "msg_click_numbers_in_order_from_1",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "b4ef7b42",
+      "text": "Click on the numbers in order, starting with the number 1."
+    },
+    "de": {
+      "version": 1,
+      "hash": "88d9821e",
+      "text": "Klicken Sie die Zahlen der Reihe nach an, beginnend mit der Zahl 1.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "65cb7296",
+      "text": "Haga clic en los números en orden, empezando por el número 1.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "f09cf2c0",
+      "text": "بر اعداد به ترتیب کلیک کنید، با عدد 1 شروع کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "698a132f",
+      "text": "Cliquez sur les nombres dans l'ordre, en commençant par le nombre 1.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "3abf0550",
+      "text": "Klickt d'Zuelen der Reih no un, an Dir fänkt mat der Zuel 1 un.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "ce407ba6",
+      "text": "Clique nos números por ordem, começando pelo número 1.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

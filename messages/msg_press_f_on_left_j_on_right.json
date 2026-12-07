@@ -1,0 +1,59 @@
+{
+  "id": "msg_press_f_on_left_j_on_right",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "22a10523",
+      "text": "Press F if it was on the left and J if it was on the right."
+    },
+    "de": {
+      "version": 1,
+      "hash": "416a6cc3",
+      "text": "Drücken Sie F, wenn er links war, und J, wenn er rechts war.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "130f44bc",
+      "text": "Pulse F si estaba a la izquierda y J si estaba a la derecha.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "348902e5",
+      "text": "اگر در سمت چپ بود F و اگر در سمت راست بود J را فشار دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "4a443cf2",
+      "text": "Appuyez sur F si c'était à gauche et sur J si c'était à droite.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "14b7cdb6",
+      "text": "Dréckt F, wann et lénks war, a J, wann et riets war.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "b5ae6556",
+      "text": "Prima F se estava à esquerda e J se estava à direita.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

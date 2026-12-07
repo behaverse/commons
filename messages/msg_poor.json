@@ -1,0 +1,59 @@
+{
+  "id": "msg_poor",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "4e3795d0",
+      "text": "poor"
+    },
+    "de": {
+      "version": 1,
+      "hash": "29ca7bad",
+      "text": "schwach",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "9883153c",
+      "text": "deficiente",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "b52843f5",
+      "text": "ضعیف",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "c5f2a15e",
+      "text": "faible",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "af3f912a",
+      "text": "schwaach",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "c511bce9",
+      "text": "fraco",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_trial_rms_error",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "db777fb2",
+      "text": "Trial RMS error {rms_error_in_pixels} px ({evaluation_label})."
+    },
+    "de": {
+      "version": 1,
+      "hash": "a9fe3162",
+      "text": "RMS-Fehler des Durchgangs: {rms_error_in_pixels} px ({evaluation_label}).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "987f8fdb",
+      "text": "Error RMS del ensayo: {rms_error_in_pixels} px ({evaluation_label}).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "3f81f965",
+      "text": "خطای RMS کوشش: {rms_error_in_pixels} px ({evaluation_label}).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "13eaa98d",
+      "text": "Erreur quadratique moyenne de l'essai : {rms_error_in_pixels} px ({evaluation_label}).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "8f6cc2f1",
+      "text": "RMS-Feeler vum Versuch: {rms_error_in_pixels} px ({evaluation_label}).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "09529b7c",
+      "text": "Erro RMS do ensaio: {rms_error_in_pixels} px ({evaluation_label}).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

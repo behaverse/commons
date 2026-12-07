@@ -1,0 +1,59 @@
+{
+  "id": "msg_numbers_hidden_after_clicking_1",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "0fc065ba",
+      "text": "You will see numbers displayed on the screen. Once you click on the number 1, all numbers will be hidden."
+    },
+    "de": {
+      "version": 1,
+      "hash": "91ff2a1f",
+      "text": "Auf dem Bildschirm sehen Sie Zahlen. Sobald Sie auf die Zahl 1 klicken, werden alle Zahlen ausgeblendet.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "12f46e24",
+      "text": "Verá números en la pantalla. En cuanto haga clic en el número 1, todos los números se ocultarán.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "ebd7d657",
+      "text": "روی صفحه چند عدد می‌بینید. به محض اینکه بر عدد 1 کلیک کنید، همهٔ اعداد پنهان می‌شوند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "f010fd59",
+      "text": "Des nombres s'afficheront à l'écran. Dès que vous cliquerez sur le nombre 1, tous les nombres seront masqués.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ca713320",
+      "text": "Dir gesitt Zuelen um Ecran. Soubal Dir op d'Zuel 1 klickt, ginn all Zuelen ausgeblend.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "b8ab187b",
+      "text": "Verá números no ecrã. Assim que clicar no número 1, todos os números ficam escondidos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}
