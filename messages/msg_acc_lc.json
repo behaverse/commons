@@ -1,0 +1,59 @@
+{
+  "id": "msg_acc_lc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "41e7ac4f",
+      "text": "acc {accuracy, number, percent}"
+    },
+    "de": {
+      "version": 1,
+      "hash": "a6460ad6",
+      "text": "Gen. {accuracy, number, percent}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "e1f18648",
+      "text": "prec. {accuracy, number, percent}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "68c4ad45",
+      "text": "دقت {accuracy, number, percent}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "9abfd6bd",
+      "text": "préc. {accuracy, number, percent}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "256aabaf",
+      "text": "Genau. {accuracy, number, percent}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "e1f18648",
+      "text": "prec. {accuracy, number, percent}",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

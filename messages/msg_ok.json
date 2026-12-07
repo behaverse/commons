@@ -1,0 +1,59 @@
+{
+  "id": "msg_ok",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "2689367b",
+      "text": "ok"
+    },
+    "de": {
+      "version": 1,
+      "hash": "77562953",
+      "text": "gut",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "48b3f839",
+      "text": "bien",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "056e4427",
+      "text": "خوب",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "72b90a0d",
+      "text": "bon",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "15323d7c",
+      "text": "gutt",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "23f3770b",
+      "text": "bom",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_part_start",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "98e72366",
+      "text": "Press {ok_button_label} to start part {part_index}/{part_count}."
+    },
+    "de": {
+      "version": 1,
+      "hash": "649905ba",
+      "text": "Drücken Sie {ok_button_label}, um Teil {part_index}/{part_count} zu beginnen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "096ee20a",
+      "text": "Pulse {ok_button_label} para comenzar la parte {part_index}/{part_count}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "8f805982",
+      "text": "برای شروع بخش {part_index}/{part_count}، {ok_button_label} را فشار دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "a6536985",
+      "text": "Appuyez sur {ok_button_label} pour commencer la partie {part_index}/{part_count}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "30a0a103",
+      "text": "Dréckt {ok_button_label}, fir den Deel {part_index}/{part_count} unzefänken.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "b9766b60",
+      "text": "Prima {ok_button_label} para começar a parte {part_index}/{part_count}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

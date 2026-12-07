@@ -1,0 +1,59 @@
+{
+  "id": "msg_press_f_points_left_j_points_right",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "999db9ad",
+      "text": "Press F if it points left and J if it points right."
+    },
+    "de": {
+      "version": 1,
+      "hash": "d0e15a07",
+      "text": "Drücken Sie F, wenn er nach links zeigt, und J, wenn er nach rechts zeigt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "3583814b",
+      "text": "Pulse F si apunta a la izquierda y J si apunta a la derecha.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "d196d3b7",
+      "text": "اگر به چپ اشاره می‌کند F و اگر به راست اشاره می‌کند J را فشار دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "f551cc16",
+      "text": "Appuyez sur F si elle pointe vers la gauche et sur J si elle pointe vers la droite.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "f983ddd0",
+      "text": "Dréckt F, wann e no lénks weist, a J, wann e no riets weist.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "83eab7b5",
+      "text": "Prima F se aponta para a esquerda e J se aponta para a direita.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

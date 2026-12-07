@@ -1,0 +1,59 @@
+{
+  "id": "msg_click_buttons_in_opposite_order_lit",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "b544c0f1",
+      "text": "Click on the buttons in the opposite order they were lit up."
+    },
+    "de": {
+      "version": 1,
+      "hash": "1e3fdbfa",
+      "text": "Klicken Sie die Schaltflächen in der umgekehrten Reihenfolge an, in der sie aufgeleuchtet haben.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "6266e40a",
+      "text": "Haga clic en los botones en el orden contrario a aquel en que se iluminaron.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "8e8f3598",
+      "text": "بر دکمه‌ها به ترتیب معکوسِ روشن شدنشان کلیک کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "c9373ea9",
+      "text": "Cliquez sur les boutons dans l'ordre inverse de celui dans lequel ils se sont allumés.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "97ed72c0",
+      "text": "Klickt d'Knäppercher an der ëmgekéierter Reihenfolleg un, an där se opgeluecht hunn.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "73fd355e",
+      "text": "Clique nos botões pela ordem inversa àquela em que se acenderam.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

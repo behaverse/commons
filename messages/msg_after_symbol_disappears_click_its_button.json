@@ -1,0 +1,59 @@
+{
+  "id": "msg_after_symbol_disappears_click_its_button",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "3d9b7737",
+      "text": "After the symbol disappears, click on the button that corresponds to the symbol you saw."
+    },
+    "de": {
+      "version": 1,
+      "hash": "d3bbb19a",
+      "text": "Nachdem das Symbol verschwunden ist, klicken Sie auf die Schaltfläche, die dem gesehenen Symbol entspricht.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "7cf0e7fa",
+      "text": "Cuando el símbolo desaparezca, haga clic en el botón que corresponda al símbolo que vio.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "7605760d",
+      "text": "پس از ناپدید شدن نماد، بر دکمه‌ای کلیک کنید که با نمادِ دیده‌شده مطابقت دارد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "bfbc113d",
+      "text": "Une fois le symbole disparu, cliquez sur le bouton qui correspond au symbole que vous avez vu.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "fc66be30",
+      "text": "Nodeems d'Symbol verschwonnen ass, klickt op dat Knäppchen, dat dem Symbol entsprécht, dat Dir gesinn hutt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "4b982b24",
+      "text": "Depois de o símbolo desaparecer, clique no botão que corresponde ao símbolo que viu.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

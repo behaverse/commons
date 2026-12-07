@@ -1,0 +1,59 @@
+{
+  "id": "msg_box_left_box_right_with_shapes",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "ddea7157",
+      "text": "You will see a box on the left side and a box on the right side of the screen. Each of these two boxes will show one or more shapes."
+    },
+    "de": {
+      "version": 1,
+      "hash": "7cc6049d",
+      "text": "Sie sehen links und rechts auf dem Bildschirm je einen Kasten. In jedem der beiden Kästen sind eine oder mehrere Formen zu sehen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "4bc88dee",
+      "text": "Verá una caja en el lado izquierdo y otra en el lado derecho de la pantalla. Cada una de estas dos cajas mostrará una o más formas.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "ab7f9523",
+      "text": "در سمت چپ و در سمت راست صفحه یک جعبه می‌بینید. در هر یک از این دو جعبه یک یا چند شکل نمایش داده می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "f9894991",
+      "text": "Vous verrez une boîte à gauche et une boîte à droite de l'écran. Chacune de ces deux boîtes contiendra une ou plusieurs formes.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "83c9ab60",
+      "text": "Dir gesitt op der lénker an op der rietser Säit vum Ecran eng Këscht. An all vun deenen zwou Këschte sinn eng oder méi Forme ze gesinn.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "65f0db35",
+      "text": "Verá uma caixa do lado esquerdo e outra do lado direito do ecrã. Cada uma destas duas caixas mostrará uma ou mais formas.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

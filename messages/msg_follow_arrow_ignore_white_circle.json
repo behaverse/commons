@@ -1,0 +1,59 @@
+{
+  "id": "msg_follow_arrow_ignore_white_circle",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "0cf7e5a6",
+      "text": "You will see a star appear on the left or right side of the screen. Before the star appears, you will see on the center of the screen an arrow that points to the left and/or the right. Pay attention to this arrow as it indicates where the star will appear. Before the star appears, you may see a white circle appear on one of the two sides. Ignore this white circle."
+    },
+    "de": {
+      "version": 1,
+      "hash": "b846d120",
+      "text": "Auf der linken oder rechten Seite des Bildschirms erscheint ein Stern. Bevor der Stern erscheint, sehen Sie in der Mitte des Bildschirms einen Pfeil, der nach links und/oder rechts zeigt. Achten Sie auf diesen Pfeil, denn er zeigt an, wo der Stern erscheint. Bevor der Stern erscheint, kann auf einer der beiden Seiten ein weißer Kreis auftauchen. Ignorieren Sie diesen weißen Kreis.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "e2ef95d7",
+      "text": "Aparecerá una estrella en el lado izquierdo o derecho de la pantalla. Antes de que aparezca, verá en el centro de la pantalla una flecha que apunta hacia la izquierda y/o la derecha. Preste atención a esta flecha, porque indica dónde aparecerá la estrella. Antes de que aparezca la estrella, puede que aparezca un círculo blanco en uno de los dos lados. Ignore ese círculo blanco.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "e33c0469",
+      "text": "ستاره‌ای در سمت چپ یا راست صفحه ظاهر می‌شود. پیش از ظاهر شدن ستاره، در مرکز صفحه پیکانی می‌بینید که به چپ و/یا راست اشاره می‌کند. به این پیکان توجه کنید، چون نشان می‌دهد ستاره کجا ظاهر می‌شود. پیش از ظاهر شدن ستاره ممکن است دایره‌ای سفید در یکی از دو سمت پدیدار شود. این دایرهٔ سفید را نادیده بگیرید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "3b13372f",
+      "text": "Une étoile apparaîtra à gauche ou à droite de l'écran. Avant son apparition, une flèche pointant vers la gauche et/ou vers la droite s'affichera au centre de l'écran. Portez attention à cette flèche : elle indique où l'étoile va apparaître. Avant l'étoile, un cercle blanc peut apparaître d'un des deux côtés. Ignorez ce cercle blanc.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "944d8c65",
+      "text": "Op der lénker oder rietser Säit vum Ecran erschéngt e Stär. Éier de Stär erschéngt, gesitt Dir an der Mëtt vum Ecran e Pfeil, dee no lénks an/oder no riets weist. Passt op dëse Pfeil op, well e weist un, wou de Stär erschéngt. Éier de Stär erschéngt, kann et sinn, datt e wäisse Krees op enger vun den zwou Säiten opdaucht. Ignoréiert dëse wäissene Krees.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "f168afb7",
+      "text": "Vai aparecer uma estrela do lado esquerdo ou direito do ecrã. Antes de a estrela aparecer, verá no centro do ecrã uma seta que aponta para a esquerda e/ou para a direita. Preste atenção a esta seta, porque ela indica onde a estrela vai aparecer. Antes de a estrela aparecer, pode surgir um círculo branco num dos dois lados. Ignore esse círculo branco.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

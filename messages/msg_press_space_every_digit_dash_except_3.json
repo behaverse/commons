@@ -1,0 +1,59 @@
+{
+  "id": "msg_press_space_every_digit_dash_except_3",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "4fa49167",
+      "text": "Press SPACE for every digit — EXCEPT 3."
+    },
+    "de": {
+      "version": 1,
+      "hash": "eb7ab3ba",
+      "text": "Drücken Sie die LEERTASTE bei jeder Ziffer — AUSSER bei der 3.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "de505ef9",
+      "text": "Pulse la BARRA ESPACIADORA con cada dígito — EXCEPTO con el 3.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "d3f3fb92",
+      "text": "برای هر رقم SPACE را فشار دهید — به جز 3.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "0fb4ff1d",
+      "text": "Appuyez sur ESPACE pour chaque chiffre — SAUF le 3.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "054d546e",
+      "text": "Dréckt d'LEESCHTEN bei all Zëffer — AUSSER bei der 3.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "186b6da9",
+      "text": "Prima a BARRA DE ESPAÇOS para cada dígito — EXCETO o 3.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

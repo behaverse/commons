@@ -1,0 +1,53 @@
+{
+  "id": "msg_restart_uc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "6b983a81",
+      "text": "Restart"
+    },
+    "de": {
+      "version": 1,
+      "hash": "3611a239",
+      "text": "Neu starten",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "4d1e6cae",
+      "text": "Reiniciar",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "61cf4e03",
+      "text": "تکرار",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "696ad859",
+      "text": "Recommencer",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "9b19ad18",
+      "text": "Neistart",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "4d1e6cae",
+      "text": "Reiniciar",
+      "source_version": 1,
+      "status": "draft"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_part_very_similar",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "31da4157",
+      "text": "The next part of the test will be very similar to what you just experienced."
+    },
+    "de": {
+      "version": 1,
+      "hash": "e58d57ca",
+      "text": "Der nächste Teil des Tests ähnelt stark dem, was Sie gerade erlebt haben.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "0a37ecfa",
+      "text": "La siguiente parte de la prueba será muy parecida a lo que acaba de hacer.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "3a77d03b",
+      "text": "بخش بعدی آزمون بسیار شبیه چیزی است که همین الان تجربه کردید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "d69f5198",
+      "text": "La partie suivante du test sera très semblable à ce que vous venez de faire.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "d41c0be1",
+      "text": "Deen nächsten Deel vum Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "4a2b4a9b",
+      "text": "A parte seguinte do teste será muito semelhante ao que acabou de fazer.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_symbol_two_types_arrow_two_ways",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "b2f751d5",
+      "text": "The symbol can be one of two types, and the arrow can point one of two ways."
+    },
+    "de": {
+      "version": 1,
+      "hash": "076a720f",
+      "text": "Das Symbol kann von zwei Arten sein, und der Pfeil kann in zwei Richtungen zeigen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "97c696ba",
+      "text": "El símbolo puede ser de dos tipos y la flecha puede apuntar en dos direcciones.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "9ead676c",
+      "text": "نماد می‌تواند از دو نوع باشد و پیکان می‌تواند به دو جهت اشاره کند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "51f62ce7",
+      "text": "Le symbole peut être de deux types, et la flèche peut pointer dans deux directions.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "3efdd6d2",
+      "text": "D'Symbol ka vun zwou Zorte sinn, an de Pfeil ka mat zwou Richtunge weisen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "a433e7da",
+      "text": "O símbolo pode ser de dois tipos e a seta pode apontar em duas direções.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

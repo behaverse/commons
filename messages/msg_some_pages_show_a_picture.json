@@ -1,0 +1,59 @@
+{
+  "id": "msg_some_pages_show_a_picture",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "d0c2b32d",
+      "text": "Some pages also show a picture, sized to fit the page, like the example below."
+    },
+    "de": {
+      "version": 1,
+      "hash": "31522098",
+      "text": "Einige Seiten zeigen auch ein Bild, das an die Seite angepasst ist, wie im Beispiel unten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "e6d124dc",
+      "text": "Algunas páginas muestran también una imagen, ajustada a la página, como el ejemplo de abajo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "3459e552",
+      "text": "برخی صفحه‌ها تصویری هم نشان می‌دهند که اندازه‌اش با صفحه تنظیم شده است، مانند مثال زیر.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "3bc8e824",
+      "text": "Certaines pages montrent aussi une image, ajustée à la taille de la page, comme l'exemple ci-dessous.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ceeb825f",
+      "text": "E puer Säite weisen och e Bild, un d'Säit ugepasst, wéi am Beispill hei ënnendrënner.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "82b59a0d",
+      "text": "Algumas páginas mostram também uma imagem, ajustada à página, como o exemplo abaixo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

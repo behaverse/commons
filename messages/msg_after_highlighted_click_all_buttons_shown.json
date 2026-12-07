@@ -1,0 +1,59 @@
+{
+  "id": "msg_after_highlighted_click_all_buttons_shown",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "95b10b27",
+      "text": "After you click on the highlighted button, all buttons are shown, and the test begins."
+    },
+    "de": {
+      "version": 1,
+      "hash": "9b92098f",
+      "text": "Nachdem Sie auf die hervorgehobene Schaltfläche geklickt haben, werden alle Schaltflächen angezeigt, und der Test beginnt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "e1313fb0",
+      "text": "Después de hacer clic en el botón resaltado, se muestran todos los botones y comienza la prueba.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "82ddc6f2",
+      "text": "پس از کلیک بر دکمهٔ پررنگ‌شده، همهٔ دکمه‌ها نمایش داده می‌شوند و آزمون آغاز می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "707d8bd0",
+      "text": "Après avoir cliqué sur le bouton en surbrillance, tous les boutons s'affichent et le test commence.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "4c7cd808",
+      "text": "Nodeems Dir op dat markéiert Knäppchen geklickt hutt, ginn all Knäppercher gewisen an den Test fänkt un.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "6835fefe",
+      "text": "Depois de clicar no botão realçado, são mostrados todos os botões e o teste começa.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

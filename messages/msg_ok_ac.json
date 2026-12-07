@@ -1,0 +1,53 @@
+{
+  "id": "msg_ok_ac",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "565339bc",
+      "text": "OK"
+    },
+    "de": {
+      "version": 1,
+      "hash": "843ac011",
+      "text": "Ok",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "843ac011",
+      "text": "Ok",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "9703ff57",
+      "text": "قبول",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "565339bc",
+      "text": "OK",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "843ac011",
+      "text": "Ok",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "843ac011",
+      "text": "Ok",
+      "source_version": 1,
+      "status": "draft"
+    }
+  }
+}

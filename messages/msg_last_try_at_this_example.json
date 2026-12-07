@@ -1,0 +1,59 @@
+{
+  "id": "msg_last_try_at_this_example",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "59657eda",
+      "text": "This is your last try at this example. If you get it wrong, the test will end here."
+    },
+    "de": {
+      "version": 1,
+      "hash": "8001b21d",
+      "text": "Das ist Ihr letzter Versuch bei diesem Beispiel. Wenn Sie ihn falsch beantworten, endet der Test hier.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "671d38d2",
+      "text": "Este es su último intento con este ejemplo. Si falla, la prueba terminará aquí.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "fa49e06d",
+      "text": "این آخرین فرصت شما برای این مثال است. اگر اشتباه کنید، آزمون همین‌جا پایان می‌یابد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ebd94250",
+      "text": "C'est votre dernier essai pour cet exemple. Si vous vous trompez, le test s'arrêtera ici.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "3de83c04",
+      "text": "Dat ass Äre leschte Versuch bei dësem Beispill. Wann Dir et falsch maacht, endet den Test hei.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "8429c05d",
+      "text": "Esta é a sua última tentativa neste exemplo. Se errar, o teste termina aqui.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

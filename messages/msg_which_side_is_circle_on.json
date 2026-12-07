@@ -1,0 +1,59 @@
+{
+  "id": "msg_which_side_is_circle_on",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "5234ab3e",
+      "text": "Which side is the circle on?"
+    },
+    "de": {
+      "version": 1,
+      "hash": "d7fee775",
+      "text": "Auf welcher Seite ist der Kreis?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "c258ec46",
+      "text": "¿En qué lado está el círculo?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "2cbeaadf",
+      "text": "دایره در کدام سمت است؟",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "103fb6a4",
+      "text": "De quel côté se trouve le cercle ?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "3e042019",
+      "text": "Op wéi enger Säit ass de Krees?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "52a60a0d",
+      "text": "Em que lado está o círculo?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

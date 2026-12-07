@@ -1,0 +1,59 @@
+{
+  "id": "msg_quickly_and_accurately",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "ef6fd82e",
+      "text": "Respond as quickly and accurately as possible."
+    },
+    "de": {
+      "version": 1,
+      "hash": "a6b80c2e",
+      "text": "Antworten Sie so schnell und genau wie möglich.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "c6e8226b",
+      "text": "Responda lo más rápido y con la mayor precisión posible.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "fc9e0f65",
+      "text": "تا جای ممکن سریع و دقیق پاسخ دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "24ec2c13",
+      "text": "Répondez aussi vite et aussi précisément que possible.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "d8d8eaab",
+      "text": "Beäntwert sou séier a genau wéi méiglech.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "401dc3ba",
+      "text": "Responda o mais depressa e o mais corretamente possível.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

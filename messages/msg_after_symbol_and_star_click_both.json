@@ -1,0 +1,59 @@
+{
+  "id": "msg_after_symbol_and_star_click_both",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "3976f68b",
+      "text": "After the symbol and the star disappear, click on the button that corresponds to the symbol you saw and the button that matches where you saw the star."
+    },
+    "de": {
+      "version": 1,
+      "hash": "117c984b",
+      "text": "Nachdem das Symbol und der Stern verschwunden sind, klicken Sie auf die Schaltfläche, die dem gesehenen Symbol entspricht, und auf die Schaltfläche, die der Stelle entspricht, an der Sie den Stern gesehen haben.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "e7d59001",
+      "text": "Cuando el símbolo y la estrella desaparezcan, haga clic en el botón que corresponda al símbolo que vio y en el botón que corresponda al lugar donde vio la estrella.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "859efcbf",
+      "text": "پس از ناپدید شدن نماد و ستاره، بر دکمه‌ای که با نمادِ دیده‌شده مطابقت دارد و بر دکمه‌ای که با جایی که ستاره را دیدید مطابقت دارد کلیک کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "06f59a2f",
+      "text": "Une fois le symbole et l'étoile disparus, cliquez sur le bouton qui correspond au symbole que vous avez vu, puis sur le bouton qui correspond à l'endroit où vous avez vu l'étoile.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "64fb84b6",
+      "text": "Nodeems d'Symbol an de Stär verschwonne sinn, klickt op dat Knäppchen, dat dem Symbol entsprécht, dat Dir gesinn hutt, an op dat Knäppchen, dat der Plaz entsprécht, wou Dir de Stär gesinn hutt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "7b0499b4",
+      "text": "Depois de o símbolo e a estrela desaparecerem, clique no botão que corresponde ao símbolo que viu e no botão que corresponde ao local onde viu a estrela.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

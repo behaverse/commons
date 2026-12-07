@@ -1,0 +1,59 @@
+{
+  "id": "msg_diamond_never_in_same_box_twice",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "8aeae334",
+      "text": "A diamond is never hidden in the same box twice and once a diamond has been found in each box, a new trial starts."
+    },
+    "de": {
+      "version": 1,
+      "hash": "5f2d4c79",
+      "text": "Eine Raute wird nie zweimal im selben Kasten versteckt, und sobald in jedem Kasten eine Raute gefunden wurde, beginnt ein neuer Durchgang.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "0f3718c4",
+      "text": "Un rombo nunca se esconde dos veces en la misma caja y, cuando se ha encontrado un rombo en cada caja, comienza un nuevo ensayo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "e85ce03a",
+      "text": "لوزی هرگز دو بار در یک جعبه پنهان نمی‌شود و وقتی در هر جعبه یک لوزی پیدا شد، کوششی تازه آغاز می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "9e65c079",
+      "text": "Un losange n'est jamais caché deux fois dans la même boîte, et dès qu'un losange a été trouvé dans chaque boîte, un nouvel essai commence.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "262cb305",
+      "text": "Eng Raut gëtt ni zweemol an der selwechter Këscht verstoppt, a soubal an all Këscht eng Raut fonnt gouf, fänkt en neie Versuch un.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "66d9c987",
+      "text": "Nunca se esconde um losango duas vezes na mesma caixa e, quando se encontrou um losango em cada caixa, começa um novo ensaio.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

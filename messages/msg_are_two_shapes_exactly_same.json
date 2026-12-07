@@ -1,0 +1,59 @@
+{
+  "id": "msg_are_two_shapes_exactly_same",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "21e0c932",
+      "text": "Are two of the shapes exactly the same?"
+    },
+    "de": {
+      "version": 1,
+      "hash": "728ffbc9",
+      "text": "Sind zwei der Formen genau gleich?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "64e8d001",
+      "text": "¿Hay dos formas exactamente iguales?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "8f96435b",
+      "text": "آیا دو تا از شکل‌ها دقیقاً یکسان‌اند؟",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "1f90b0c9",
+      "text": "Deux des formes sont-elles exactement identiques ?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "d1de43b0",
+      "text": "Sinn zwou vun de Forme genau déiselwecht?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "ba81d1cc",
+      "text": "Há duas formas exatamente iguais?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

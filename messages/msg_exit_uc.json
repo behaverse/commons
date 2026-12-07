@@ -1,0 +1,57 @@
+{
+  "id": "msg_exit_uc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "d17d84a6",
+      "text": "Exit"
+    },
+    "de": {
+      "version": 1,
+      "hash": "a22c31f6",
+      "text": "Verlassen",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "93fffbf7",
+      "text": "Salir",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "39db927c",
+      "text": "خروج",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "4974161d",
+      "text": "Quitter",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "f0ee4c6c",
+      "text": "Verloossen",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "2d023dea",
+      "text": "Sair",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

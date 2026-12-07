@@ -1,0 +1,59 @@
+{
+  "id": "msg_dont_wait_for_red_circle_succeed_half_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "b1b92854",
+      "text": "Don't wait for the red circle to appear! Try to hit the star as fast as you can and try stop your movement when the red circle appears. It's OK if you succeed only half of the time."
+    },
+    "de": {
+      "version": 1,
+      "hash": "5abd8437",
+      "text": "Warten Sie nicht darauf, dass der rote Kreis erscheint! Versuchen Sie, den Stern so schnell wie möglich zu treffen, und Ihre Bewegung zu stoppen, sobald der rote Kreis erscheint. Es ist in Ordnung, wenn Ihnen das nur in der Hälfte der Fälle gelingt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "3fedcb50",
+      "text": "¡No espere a que aparezca el círculo rojo! Intente alcanzar la estrella lo más rápido posible y detener el movimiento cuando aparezca el círculo rojo. No pasa nada si lo consigue solo la mitad de las veces.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "36e815ac",
+      "text": "منتظر ظاهر شدن دایرهٔ قرمز نمانید! بکوشید تا جای ممکن سریع به ستاره برسید و وقتی دایرهٔ قرمز ظاهر شد حرکتتان را متوقف کنید. اشکالی ندارد اگر فقط در نیمی از موارد موفق شوید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "4b7801f0",
+      "text": "N'attendez pas que le cercle rouge apparaisse ! Essayez de toucher l'étoile aussi vite que possible et d'arrêter votre mouvement quand le cercle rouge apparaît. Ce n'est pas grave si vous ne réussissez qu'une fois sur deux.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "f6937928",
+      "text": "Waart net drop, datt de roude Krees erschéngt! Probéiert, de Stär sou séier wéi méiglech ze treffen an Är Beweegung ze stoppen, wann de roude Krees erschéngt. Et ass net schlëmm, wann Dir et nëmmen an der Hallschent vun de Fäll packt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "85a0c445",
+      "text": "Não espere que o círculo vermelho apareça! Tente acertar na estrela o mais depressa possível e parar o movimento quando o círculo vermelho aparecer. Não faz mal se só conseguir metade das vezes.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

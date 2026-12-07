@@ -1,0 +1,59 @@
+{
+  "id": "msg_square_means_star_where_circle_is",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "c9abc6c2",
+      "text": "You will see a star appear on the left or right side of the screen. Before the star appears, you will see a square on the center of the screen, followed by a white circle on one of the sides of the screen. The square means that the star will appear where the circle is."
+    },
+    "de": {
+      "version": 1,
+      "hash": "17d21143",
+      "text": "Auf der linken oder rechten Seite des Bildschirms erscheint ein Stern. Bevor der Stern erscheint, sehen Sie in der Mitte des Bildschirms ein Quadrat, gefolgt von einem weißen Kreis auf einer der beiden Seiten des Bildschirms. Das Quadrat bedeutet, dass der Stern dort erscheint, wo der Kreis ist.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "fc1ddda5",
+      "text": "Aparecerá una estrella en el lado izquierdo o derecho de la pantalla. Antes de que aparezca, verá un cuadrado en el centro de la pantalla, seguido de un círculo blanco en uno de los lados de la pantalla. El cuadrado significa que la estrella aparecerá donde esté el círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "635fae44",
+      "text": "ستاره‌ای در سمت چپ یا راست صفحه ظاهر می‌شود. پیش از ظاهر شدن ستاره، در مرکز صفحه مربعی می‌بینید و پس از آن دایره‌ای سفید در یکی از دو سمت صفحه. مربع یعنی ستاره همان‌جایی ظاهر می‌شود که دایره است.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "c79000ab",
+      "text": "Une étoile apparaîtra à gauche ou à droite de l'écran. Avant son apparition, un carré s'affichera au centre de l'écran, suivi d'un cercle blanc sur l'un des côtés de l'écran. Le carré signifie que l'étoile apparaîtra là où se trouve le cercle.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "9935a52b",
+      "text": "Op der lénker oder rietser Säit vum Ecran erschéngt e Stär. Éier de Stär erschéngt, gesitt Dir an der Mëtt vum Ecran e Quadrat, gefollegt vun engem wäisse Krees op enger vun den zwou Säiten vum Ecran. D'Quadrat bedeit, datt de Stär do erschéngt, wou de Krees ass.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "b7c0c77b",
+      "text": "Vai aparecer uma estrela do lado esquerdo ou direito do ecrã. Antes de a estrela aparecer, verá um quadrado no centro do ecrã, seguido de um círculo branco num dos lados do ecrã. O quadrado significa que a estrela aparecerá onde está o círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

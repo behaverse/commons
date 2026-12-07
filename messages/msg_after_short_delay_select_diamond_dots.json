@@ -1,0 +1,59 @@
+{
+  "id": "msg_after_short_delay_select_diamond_dots",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "41f711e6",
+      "text": "After a short delay, you will be asked to select all the dots that contain a diamond by clicking on them."
+    },
+    "de": {
+      "version": 1,
+      "hash": "c86b05dd",
+      "text": "Nach einer kurzen Pause werden Sie aufgefordert, alle Punkte auszuwählen, die eine Raute enthalten, indem Sie sie anklicken.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "dd265e57",
+      "text": "Tras una breve pausa, se le pedirá que seleccione, haciendo clic en ellos, todos los puntos que contengan un rombo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "90a81fa1",
+      "text": "پس از مکثی کوتاه، از شما خواسته می‌شود با کلیک کردن، همهٔ نقطه‌هایی را که لوزی دارند انتخاب کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "33cad355",
+      "text": "Après un court délai, on vous demandera de sélectionner, en cliquant dessus, tous les points qui contiennent un losange.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "4e73d011",
+      "text": "No enger kuerzer Paus gitt Dir opgefuerdert, all Punkten ze wielen, déi eng Raut enthalen, andeems Dir drop klickt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "01b21232",
+      "text": "Após uma breve pausa, ser-lhe-á pedido que selecione, clicando neles, todos os pontos que contêm um losango.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_nine_cards_on_screen",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "b0bc361b",
+      "text": "You will see nine cards on the screen."
+    },
+    "de": {
+      "version": 1,
+      "hash": "ddebecd3",
+      "text": "Auf dem Bildschirm sehen Sie neun Karten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "ac5db08a",
+      "text": "Verá nueve tarjetas en la pantalla.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "82a38564",
+      "text": "روی صفحه نُه کارت می‌بینید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "c5ff84b6",
+      "text": "Vous verrez neuf cartes à l'écran.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ff57db4d",
+      "text": "Dir gesitt néng Kaarten um Ecran.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "082c9d11",
+      "text": "Verá nove cartões no ecrã.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

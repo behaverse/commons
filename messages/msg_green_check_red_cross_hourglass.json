@@ -1,0 +1,59 @@
+{
+  "id": "msg_green_check_red_cross_hourglass",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "31e0669c",
+      "text": "After each answer, a green check means you were right, a red cross that you were wrong, and an hourglass that you were too slow."
+    },
+    "de": {
+      "version": 1,
+      "hash": "eb9f0d1c",
+      "text": "Nach jeder Antwort bedeutet ein grüner Haken, dass Sie richtig lagen, ein rotes Kreuz, dass Sie falsch lagen, und eine Sanduhr, dass Sie zu langsam waren.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "ef0e6e16",
+      "text": "Después de cada respuesta, una marca verde significa que acertó, una cruz roja que se equivocó y un reloj de arena que fue demasiado lento.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "83d1b1ad",
+      "text": "پس از هر پاسخ، علامت تیک سبز یعنی پاسخ شما درست بود، ضربدر قرمز یعنی نادرست بود و ساعت شنی یعنی بیش از حد کند بودید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "af8c1a37",
+      "text": "Après chaque réponse, une coche verte signifie que vous avez eu raison, une croix rouge que vous vous êtes trompé(e), et un sablier que vous avez été trop lent(e).",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "9d38af17",
+      "text": "Nom all Äntwert bedeit e gréngen Hoken, datt Dir richteg louch, e rouden Kräiz, datt Dir falsch louch, an en Sandauer, datt Dir ze lues waart.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "42fae716",
+      "text": "Depois de cada resposta, um visto verde significa que acertou, uma cruz vermelha que errou e uma ampulheta que foi demasiado lento/a.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

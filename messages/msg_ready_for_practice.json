@@ -1,0 +1,57 @@
+{
+  "id": "msg_ready_for_practice",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "16c9fbb3",
+      "text": "Ready for practice?"
+    },
+    "de": {
+      "version": 1,
+      "hash": "6465fc46",
+      "text": "Bereit zum Üben?",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "01bb62d8",
+      "text": "¿Listo/a para practicar?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "fd126b91",
+      "text": "آمادهٔ تمرین هستید؟",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "d83d5ef7",
+      "text": "Prêt(e) pour l'entraînement ?",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "c5c567a0",
+      "text": "Prett fir ze üben?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "54b530ab",
+      "text": "Pronto/a para treinar?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

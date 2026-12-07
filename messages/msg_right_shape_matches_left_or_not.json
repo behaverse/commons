@@ -1,0 +1,59 @@
+{
+  "id": "msg_right_shape_matches_left_or_not",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "355136c9",
+      "text": "The shape that is in the box on the right side is either exactly the same as one of the shapes in the left box or not."
+    },
+    "de": {
+      "version": 1,
+      "hash": "51b9969f",
+      "text": "Die Form im rechten Kasten ist entweder genau dieselbe wie eine der Formen im linken Kasten oder nicht.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "80ecbb22",
+      "text": "La forma de la caja de la derecha es exactamente igual a una de las formas de la caja de la izquierda, o no lo es.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "9554d1d0",
+      "text": "شکلی که در جعبهٔ سمت راست است یا دقیقاً با یکی از شکل‌های جعبهٔ سمت چپ یکسان است یا نیست.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "1254906d",
+      "text": "La forme de la boîte de droite est soit exactement la même que l'une des formes de la boîte de gauche, soit différente.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "042fafe5",
+      "text": "D'Form an der rietser Këscht ass entweder genau déiselwecht wéi eng vun de Forme vun der lénkser Këscht, oder net.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "071540a0",
+      "text": "A forma que está na caixa da direita é exatamente igual a uma das formas da caixa da esquerda, ou não.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

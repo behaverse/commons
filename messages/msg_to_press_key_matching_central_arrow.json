@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_press_key_matching_central_arrow",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "7d3ee029",
+      "text": "Your job is to press the key that matches the direction of the arrow shown on the screen center."
+    },
+    "de": {
+      "version": 1,
+      "hash": "3d7affba",
+      "text": "Ihre Aufgabe ist es, die Taste zu drücken, die der Richtung des Pfeils in der Mitte des Bildschirms entspricht.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "688a19e8",
+      "text": "Su tarea es pulsar la tecla que coincide con la dirección de la flecha mostrada en el centro de la pantalla.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "5eca1b7f",
+      "text": "کار شما این است که کلیدی را فشار دهید که با جهت پیکان نمایش‌داده‌شده در مرکز صفحه مطابقت دارد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "eaf57ebf",
+      "text": "Votre tâche est d'appuyer sur la touche qui correspond à la direction de la flèche affichée au centre de l'écran.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "9f61a07d",
+      "text": "Är Aufgab ass et, déi Tast ze drécken, déi der Richtung vum Pfeil an der Mëtt vum Ecran entsprécht.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "21c6baef",
+      "text": "A sua tarefa é premir a tecla que corresponde à direção da seta mostrada no centro do ecrã.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

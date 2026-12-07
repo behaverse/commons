@@ -1,0 +1,59 @@
+{
+  "id": "msg_press_ok_to_return_to_demo_menu",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "aaa67ff9",
+      "text": "That's the whole flow. Press {ok_button_label} to return to the demo menu."
+    },
+    "de": {
+      "version": 1,
+      "hash": "668cd96c",
+      "text": "Das war der gesamte Ablauf. Drücken Sie {ok_button_label}, um zum Demo-Menü zurückzukehren.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "135f7b5d",
+      "text": "Ese es todo el recorrido. Pulse {ok_button_label} para volver al menú de demostración.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "4bfd09cd",
+      "text": "این بود کل مراحل. برای بازگشت به منوی نمایشی {ok_button_label} را فشار دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "cca2ca73",
+      "text": "C'est tout le déroulement. Appuyez sur {ok_button_label} pour revenir au menu de démonstration.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "43e18aa3",
+      "text": "Dat war de ganzen Oflaf. Dréckt {ok_button_label}, fir zréck an den Demo-Menü ze kommen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "3b030d2b",
+      "text": "Este foi todo o percurso. Prima {ok_button_label} para voltar ao menu de demonstração.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

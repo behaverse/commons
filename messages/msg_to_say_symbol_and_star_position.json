@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_say_symbol_and_star_position",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "62dacf41",
+      "text": "Your job is to say both which symbol was shown and where the star was."
+    },
+    "de": {
+      "version": 1,
+      "hash": "90b913af",
+      "text": "Ihre Aufgabe ist es, sowohl anzugeben, welches Symbol gezeigt wurde, als auch, wo der Stern war.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "ec9bf84c",
+      "text": "Su tarea es decir tanto qué símbolo se mostró como dónde estaba la estrella.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "6e7b4c2e",
+      "text": "کار شما این است که هم بگویید کدام نماد نمایش داده شد و هم ستاره کجا بود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "9eb2a474",
+      "text": "Votre tâche est de dire à la fois quel symbole s'est affiché et où se trouvait l'étoile.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "40199a3c",
+      "text": "Är Aufgab ass et, souwuel ze soen, wéi ee Symbol gewise gouf, wéi och wou de Stär war.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "b366e771",
+      "text": "A sua tarefa é dizer tanto qual foi o símbolo mostrado como onde estava a estrela.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

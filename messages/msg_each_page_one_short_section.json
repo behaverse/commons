@@ -1,0 +1,59 @@
+{
+  "id": "msg_each_page_one_short_section",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "fee6cba4",
+      "text": "Each page shows one short section of text. Use Back and Next, or press SPACE, to move between pages."
+    },
+    "de": {
+      "version": 1,
+      "hash": "8f44f018",
+      "text": "Jede Seite zeigt einen kurzen Textabschnitt. Mit Zurück und Weiter oder mit der LEERTASTE wechseln Sie zwischen den Seiten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "75645e73",
+      "text": "Cada página muestra un fragmento breve de texto. Use Atrás y Siguiente, o pulse la BARRA ESPACIADORA, para pasar de una página a otra.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "3c58ad59",
+      "text": "هر صفحه یک بخش کوتاه از متن را نشان می‌دهد. برای رفتن میان صفحه‌ها از «قبلی» و «بعدی» یا از کلید SPACE استفاده کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ae31933a",
+      "text": "Chaque page présente un court passage de texte. Utilisez Retour et Suivant, ou appuyez sur ESPACE, pour passer d'une page à l'autre.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "36bc2134",
+      "text": "All Säit weist e kuerzen Textabschnitt. Benotzt Zréck a Weider oder dréckt d'LEESCHTEN, fir tëscht de Säiten ze wiesselen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "6a54166d",
+      "text": "Cada página mostra uma secção curta de texto. Utilize Voltar e Seguinte, ou prima a BARRA DE ESPAÇOS, para passar de uma página para outra.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_find_card_that_cannot_be_grouped",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "6fa28bf0",
+      "text": "Your job is to find the card that cannot be grouped with the other cards."
+    },
+    "de": {
+      "version": 1,
+      "hash": "891d67cf",
+      "text": "Ihre Aufgabe ist es, die Karte zu finden, die sich nicht mit den anderen Karten gruppieren lässt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "30b23523",
+      "text": "Su tarea es encontrar la tarjeta que no se puede agrupar con las demás.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "0f195222",
+      "text": "کار شما این است که کارتی را پیدا کنید که با کارت‌های دیگر گروه‌بندی نمی‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ff9328a1",
+      "text": "Votre tâche est de trouver la carte qui ne peut pas être regroupée avec les autres.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "24951507",
+      "text": "Är Aufgab ass et, d'Kaart ze fannen, déi sech net mat deenen anere Kaarte gruppéiere léisst.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "aa1d1669",
+      "text": "A sua tarefa é encontrar o cartão que não pode ser agrupado com os outros.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

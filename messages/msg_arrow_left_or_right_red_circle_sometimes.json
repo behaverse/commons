@@ -1,0 +1,59 @@
+{
+  "id": "msg_arrow_left_or_right_red_circle_sometimes",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "7a24ae5d",
+      "text": "You will see an arrow in the middle of the screen, pointing left or right. Sometimes a red circle appears behind the arrow shortly after it."
+    },
+    "de": {
+      "version": 1,
+      "hash": "277ec189",
+      "text": "Sie sehen in der Mitte des Bildschirms einen Pfeil, der nach links oder nach rechts zeigt. Manchmal erscheint kurz danach ein roter Kreis hinter dem Pfeil.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "fb02f810",
+      "text": "Verá una flecha en el centro de la pantalla que apunta a la izquierda o a la derecha. A veces aparece un círculo rojo detrás de la flecha poco después de ella.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "b10e18e4",
+      "text": "در میانهٔ صفحه پیکانی می‌بینید که به چپ یا راست اشاره می‌کند. گاهی اندکی پس از آن، دایره‌ای قرمز پشت پیکان ظاهر می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "66269fb4",
+      "text": "Vous verrez une flèche au milieu de l'écran, pointant vers la gauche ou vers la droite. Parfois, un cercle rouge apparaît derrière la flèche, peu après elle.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "8b6109d4",
+      "text": "Dir gesitt an der Mëtt vum Ecran e Pfeil, dee no lénks oder no riets weist. Heiansdo erschéngt kuerz duerno e roude Krees hannert dem Pfeil.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "ae3116d1",
+      "text": "Verá uma seta no meio do ecrã, a apontar para a esquerda ou para a direita. Por vezes, aparece um círculo vermelho atrás da seta, pouco depois dela.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

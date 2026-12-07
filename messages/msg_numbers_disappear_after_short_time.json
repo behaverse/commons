@@ -1,0 +1,59 @@
+{
+  "id": "msg_numbers_disappear_after_short_time",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "c4e80324",
+      "text": "You will see numbers displayed on the screen. After a short time, the numbers will disappear."
+    },
+    "de": {
+      "version": 1,
+      "hash": "84d502ee",
+      "text": "Auf dem Bildschirm sehen Sie Zahlen. Nach kurzer Zeit verschwinden die Zahlen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "d04b81c2",
+      "text": "Verá números en la pantalla. Al cabo de un momento, los números desaparecerán.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "74cdce6b",
+      "text": "روی صفحه چند عدد می‌بینید. پس از زمانی کوتاه، اعداد ناپدید می‌شوند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "f316f179",
+      "text": "Des nombres s'afficheront à l'écran. Après un court instant, ils disparaîtront.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "81ba8f53",
+      "text": "Dir gesitt Zuelen um Ecran. No enger kuerzer Zäit verschwannen d'Zuelen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "0c810052",
+      "text": "Verá números no ecrã. Passado um breve instante, os números desaparecem.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

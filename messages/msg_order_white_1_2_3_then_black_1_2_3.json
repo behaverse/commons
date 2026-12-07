@@ -1,0 +1,66 @@
+{
+  "id": "msg_order_white_1_2_3_then_black_1_2_3",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "8fb19044",
+      "image": "media/msg_order_white_1_2_3_then_black_1_2_3/en.png",
+      "description": "A row of buttons joined by arrows: a white 1 in a yellow ring, a white 2, a white 3, three dots, then a black 1, a black 2, a black 3 and three dots. A dashed frame surrounds the first two. The white buttons are clicked in order, then the black ones."
+    },
+    "de": {
+      "version": 1,
+      "hash": "8fb19044",
+      "image": "media/msg_order_white_1_2_3_then_black_1_2_3/en.png",
+      "description": "Eine Reihe von Schaltflächen, durch Pfeile verbunden: eine weiße 1 in einem gelben Ring, eine weiße 2, eine weiße 3, drei Punkte, dann eine schwarze 1, eine schwarze 2, eine schwarze 3 und drei Punkte. Ein gestrichelter Rahmen umgibt die ersten beiden. Zuerst werden die weißen Schaltflächen der Reihe nach angeklickt, dann die schwarzen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "8fb19044",
+      "image": "media/msg_order_white_1_2_3_then_black_1_2_3/en.png",
+      "description": "Una fila de botones unidos por flechas: un 1 blanco dentro de un aro amarillo, un 2 blanco, un 3 blanco, tres puntos, luego un 1 negro, un 2 negro, un 3 negro y tres puntos. Un marco discontinuo rodea los dos primeros. Se hace clic en los botones blancos por orden y después en los negros.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "8fb19044",
+      "image": "media/msg_order_white_1_2_3_then_black_1_2_3/en.png",
+      "description": "ردیفی از دکمه‌ها که با پیکان به هم وصل شده‌اند: یک 1 سفید در یک حلقهٔ زرد، یک 2 سفید، یک 3 سفید، سه نقطه، سپس یک 1 سیاه، یک 2 سیاه، یک 3 سیاه و سه نقطه. یک قاب خط‌چین دو دکمهٔ اول را دربر می‌گیرد. ابتدا دکمه‌های سفید به ترتیب کلیک می‌شوند و سپس دکمه‌های سیاه.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "8fb19044",
+      "image": "media/msg_order_white_1_2_3_then_black_1_2_3/en.png",
+      "description": "Une rangée de boutons reliés par des flèches : un 1 blanc dans un anneau jaune, un 2 blanc, un 3 blanc, trois points, puis un 1 noir, un 2 noir, un 3 noir et trois points. Un cadre en pointillés entoure les deux premiers. On clique d'abord sur les boutons blancs dans l'ordre, puis sur les noirs.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "8fb19044",
+      "image": "media/msg_order_white_1_2_3_then_black_1_2_3/en.png",
+      "description": "Eng Rei Knäppercher, duerch Feiler verbonnen: eng wäiss 1 an engem giele Rank, eng wäiss 2, eng wäiss 3, dräi Punkten, duerno eng schwaarz 1, eng schwaarz 2, eng schwaarz 3 an dräi Punkten. Ee gestrichelte Rummen ëmgëtt déi éischt zwee. D'wäiss Knäppercher ginn der Reih no ugeklickt, duerno déi schwaarz.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "8fb19044",
+      "image": "media/msg_order_white_1_2_3_then_black_1_2_3/en.png",
+      "description": "Uma fila de botões ligados por setas: um 1 branco dentro de um anel amarelo, um 2 branco, um 3 branco, três pontos, depois um 1 preto, um 2 preto, um 3 preto e três pontos. Uma moldura tracejada rodeia os dois primeiros. Clica-se nos botões brancos por ordem e depois nos pretos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

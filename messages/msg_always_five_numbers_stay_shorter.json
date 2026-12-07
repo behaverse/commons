@@ -1,0 +1,59 @@
+{
+  "id": "msg_always_five_numbers_stay_shorter",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "5453e29c",
+      "text": "There will always be 5 numbers and the better you do, the shorter they stay on the screen."
+    },
+    "de": {
+      "version": 1,
+      "hash": "3674dfa0",
+      "text": "Es erscheinen immer 5 Zahlen, und je besser Sie abschneiden, desto kürzer bleiben sie auf dem Bildschirm.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "d5204f44",
+      "text": "Siempre habrá 5 números y, cuanto mejor lo haga, menos tiempo permanecerán en la pantalla.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "60252e13",
+      "text": "همیشه 5 عدد نمایش داده می‌شود و هر چه بهتر عمل کنید، اعداد مدت کمتری روی صفحه می‌مانند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "06c00aa6",
+      "text": "Il y aura toujours 5 nombres, et plus vous réussirez, moins longtemps ils resteront à l'écran.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "aa252cb1",
+      "text": "Et ginn ëmmer 5 Zuelen, a wat Dir besser ofschneit, wat se méi kuerz um Ecran bleiwen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "fca9747a",
+      "text": "Haverá sempre 5 números e, quanto melhor responder, menos tempo permanecem no ecrã.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

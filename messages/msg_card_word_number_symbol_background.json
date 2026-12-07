@@ -1,0 +1,59 @@
+{
+  "id": "msg_card_word_number_symbol_background",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "66534774",
+      "text": "You will see a card and several buttons on the screen. You will also see the word \"number\", \"symbol\" or \"background\" displayed below the card."
+    },
+    "de": {
+      "version": 1,
+      "hash": "e58f0190",
+      "text": "Auf dem Bildschirm sehen Sie eine Karte und mehrere Schaltflächen. Unter der Karte steht außerdem das Wort \"number\", \"symbol\" oder \"background\".",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "7b775ea0",
+      "text": "Verá una tarjeta y varios botones en la pantalla. También verá debajo de la tarjeta la palabra \"number\", \"symbol\" o \"background\".",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "c2e8d9c2",
+      "text": "روی صفحه یک کارت و چند دکمه می‌بینید. همچنین زیر کارت واژهٔ \"number\"، \"symbol\" یا \"background\" را می‌بینید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "fc5652c5",
+      "text": "Vous verrez une carte et plusieurs boutons à l'écran. Vous verrez aussi, sous la carte, le mot \"number\", \"symbol\" ou \"background\".",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "495b5e49",
+      "text": "Dir gesitt eng Kaart a méi Knäppercher um Ecran. Ënner der Kaart gesitt Dir och d'Wuert \"number\", \"symbol\" oder \"background\".",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "121ed1be",
+      "text": "Verá um cartão e vários botões no ecrã. Verá também por baixo do cartão a palavra \"number\", \"symbol\" ou \"background\".",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

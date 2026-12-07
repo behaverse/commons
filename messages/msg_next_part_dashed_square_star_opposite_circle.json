@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_part_dashed_square_star_opposite_circle",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "63f3f9df",
+      "text": "The next part of the test will be very similar to what you just experienced. The only difference now is that a dashed square means the star will appear on the opposite side of where the circle is."
+    },
+    "de": {
+      "version": 1,
+      "hash": "96d2995e",
+      "text": "Der nächste Teil des Tests ähnelt stark dem, was Sie gerade erlebt haben. Der einzige Unterschied ist, dass ein gestricheltes Quadrat bedeutet, dass der Stern auf der gegenüberliegenden Seite des Kreises erscheint.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "f9ecebef",
+      "text": "La siguiente parte de la prueba será muy parecida a lo que acaba de hacer. La única diferencia es que un cuadrado discontinuo significa que la estrella aparecerá en el lado opuesto al del círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "292c3139",
+      "text": "بخش بعدی آزمون بسیار شبیه چیزی است که همین الان تجربه کردید. تنها تفاوت این است که مربع خط‌چین یعنی ستاره در سمت مخالفِ دایره ظاهر می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ce325291",
+      "text": "La partie suivante du test sera très semblable à ce que vous venez de faire. La seule différence est qu'un carré en pointillés signifie que l'étoile apparaîtra du côté opposé à celui du cercle.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "482d7630",
+      "text": "Deen nächsten Deel vum Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt. Deen eenzegen Ënnerscheed ass, datt e gestrachent Quadrat bedeit, datt de Stär op der entgéintgesater Säit vum Krees erschéngt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "218ef190",
+      "text": "A parte seguinte do teste será muito semelhante ao que acabou de fazer. A única diferença é que um quadrado tracejado significa que a estrela aparecerá no lado oposto àquele em que está o círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

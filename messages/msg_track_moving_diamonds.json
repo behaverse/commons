@@ -1,0 +1,59 @@
+{
+  "id": "msg_track_moving_diamonds",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "77cfeeae",
+      "text": "Track the moving diamonds."
+    },
+    "de": {
+      "version": 1,
+      "hash": "1d293c6a",
+      "text": "Verfolgen Sie die sich bewegenden Rauten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "58b0ec7d",
+      "text": "Siga los rombos en movimiento.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "228879b5",
+      "text": "لوزی‌های در حال حرکت را دنبال کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "1a6b8526",
+      "text": "Suivez les losanges en mouvement.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "bf3a4af0",
+      "text": "Verfollegt déi bewegt Rauten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "ac3be990",
+      "text": "Acompanhe os losangos em movimento.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

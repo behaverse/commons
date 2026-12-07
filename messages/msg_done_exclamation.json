@@ -1,0 +1,59 @@
+{
+  "id": "msg_done_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "b4e19ee2",
+      "text": "Done!"
+    },
+    "de": {
+      "version": 1,
+      "hash": "88473f28",
+      "text": "Fertig!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "164d1550",
+      "text": "¡Listo!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "2598cfd3",
+      "text": "تمام شد!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "7555e79c",
+      "text": "Terminé !",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "4e5b7342",
+      "text": "Fäerdeg!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "5e93f4f0",
+      "text": "Concluído!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

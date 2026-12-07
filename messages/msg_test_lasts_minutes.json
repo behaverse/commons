@@ -1,0 +1,59 @@
+{
+  "id": "msg_test_lasts_minutes",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "cb1c32e4",
+      "text": "This test lasts {block_duration_in_minutes, plural, one {# minute} other {# minutes}}."
+    },
+    "de": {
+      "version": 1,
+      "hash": "70a47dda",
+      "text": "Dieser Test dauert {block_duration_in_minutes, plural, one {# Minute} other {# Minuten}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "d8b4b45b",
+      "text": "Esta prueba dura {block_duration_in_minutes, plural, one {# minuto} other {# minutos}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "e68b63d2",
+      "text": "این آزمون {block_duration_in_minutes, plural, one {# دقیقه} other {# دقیقه}} طول می‌کشد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "02956173",
+      "text": "Ce test dure {block_duration_in_minutes, plural, one {# minute} other {# minutes}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "fe312412",
+      "text": "Dësen Test dauert {block_duration_in_minutes, plural, one {# Minutt} other {# Minutten}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "76d34ed0",
+      "text": "Este teste dura {block_duration_in_minutes, plural, one {# minuto} other {# minutos}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

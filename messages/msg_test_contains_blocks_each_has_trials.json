@@ -1,0 +1,59 @@
+{
+  "id": "msg_test_contains_blocks_each_has_trials",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "916ef699",
+      "text": "This test contains {test_block_count, plural, one {# block} other {# blocks}} and each block contains {trial_count, plural, one {# trial} other {# trials}}."
+    },
+    "de": {
+      "version": 1,
+      "hash": "bd9c7831",
+      "text": "Dieser Test enthält {test_block_count, plural, one {# Block} other {# Blöcke}}, und jeder Block enthält {trial_count, plural, one {# Durchgang} other {# Durchgänge}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "43f16508",
+      "text": "Esta prueba contiene {test_block_count, plural, one {# bloque} other {# bloques}} y cada bloque contiene {trial_count, plural, one {# ensayo} other {# ensayos}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "f8012973",
+      "text": "این آزمون {test_block_count, plural, one {# بلوک} other {# بلوک}} دارد و هر بلوک {trial_count, plural, one {# کوشش} other {# کوشش}} دارد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "a57f2aa1",
+      "text": "Ce test comporte {test_block_count, plural, one {# bloc} other {# blocs}}, et chaque bloc comporte {trial_count, plural, one {# essai} other {# essais}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "f9877067",
+      "text": "Dësen Test enthält {test_block_count, plural, one {# Block} other {# Bléck}}, an all Block enthält {trial_count, plural, one {# Versuch} other {# Versich}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "b72c61a9",
+      "text": "Este teste contém {test_block_count, plural, one {# bloco} other {# blocos}} e cada bloco contém {trial_count, plural, one {# ensaio} other {# ensaios}}.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

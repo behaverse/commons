@@ -1,0 +1,53 @@
+{
+  "id": "msg_next_uc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "1ff57a29",
+      "text": "Next"
+    },
+    "de": {
+      "version": 1,
+      "hash": "1e14bdf3",
+      "text": "Weiter",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "49683b71",
+      "text": "Siguiente",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "a381bb5c",
+      "text": "بعدی",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "df2df3bc",
+      "text": "Suivant",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "1f2d7e00",
+      "text": "Weider",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "ae53628a",
+      "text": "Seguinte",
+      "source_version": 1,
+      "status": "draft"
+    }
+  }
+}

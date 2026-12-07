@@ -1,0 +1,59 @@
+{
+  "id": "msg_click_buttons_in_order_lit",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "296d370f",
+      "text": "Click on the buttons in the same order they were lit up."
+    },
+    "de": {
+      "version": 1,
+      "hash": "ab039ddd",
+      "text": "Klicken Sie die Schaltflächen in derselben Reihenfolge an, in der sie aufgeleuchtet haben.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "ccf60d5f",
+      "text": "Haga clic en los botones en el mismo orden en que se iluminaron.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "77cf9ec0",
+      "text": "بر دکمه‌ها به همان ترتیبی که روشن شدند کلیک کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "282c6cae",
+      "text": "Cliquez sur les boutons dans le même ordre que celui dans lequel ils se sont allumés.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "5fcafe14",
+      "text": "Klickt d'Knäppercher an der selwechter Reihenfolleg un, an där se opgeluecht hunn.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "a9f02d29",
+      "text": "Clique nos botões pela mesma ordem em que se acenderam.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

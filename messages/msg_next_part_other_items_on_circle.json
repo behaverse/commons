@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_part_other_items_on_circle",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "104ed729",
+      "text": "The next part of the test will be very similar to what you just experienced. The only difference now is that other items will also be shown on the circle, besides the star."
+    },
+    "de": {
+      "version": 1,
+      "hash": "53f2c87b",
+      "text": "Der nächste Teil des Tests ähnelt stark dem, was Sie gerade erlebt haben. Der einzige Unterschied ist, dass auf dem Kreis neben dem Stern auch andere Elemente gezeigt werden.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "ba8f46b1",
+      "text": "La siguiente parte de la prueba será muy parecida a lo que acaba de hacer. La única diferencia es que en el círculo también se mostrarán otros elementos, además de la estrella.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "88d1ded6",
+      "text": "بخش بعدی آزمون بسیار شبیه چیزی است که همین الان تجربه کردید. تنها تفاوت این است که علاوه بر ستاره، چیزهای دیگری هم روی دایره نمایش داده می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "1f9a4d86",
+      "text": "La partie suivante du test sera très semblable à ce que vous venez de faire. La seule différence est que d'autres éléments s'afficheront aussi sur le cercle, en plus de l'étoile.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "1f25d771",
+      "text": "Deen nächsten Deel vum Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt. Deen eenzegen Ënnerscheed ass, datt nieft dem Stär och aner Elementer um Krees gewise ginn.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "c613c2c7",
+      "text": "A parte seguinte do teste será muito semelhante ao que acabou de fazer. A única diferença é que também serão mostrados outros elementos no círculo, além da estrela.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

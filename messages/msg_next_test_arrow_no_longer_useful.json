@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_test_arrow_no_longer_useful",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "ace91941",
+      "text": "The next test will be very similar to what you just experienced. The only difference now is that the arrow is no longer useful. Ignore the arrow and click on the star as soon as it appears."
+    },
+    "de": {
+      "version": 1,
+      "hash": "215928e3",
+      "text": "Der nächste Test ähnelt stark dem, was Sie gerade erlebt haben. Der einzige Unterschied ist, dass der Pfeil nicht mehr hilfreich ist. Ignorieren Sie den Pfeil und klicken Sie auf den Stern, sobald er erscheint.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "ef4a82ef",
+      "text": "La siguiente prueba será muy parecida a lo que acaba de hacer. La única diferencia es que la flecha ya no sirve de nada. Ignore la flecha y haga clic en la estrella en cuanto aparezca.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "a2413026",
+      "text": "آزمون بعدی بسیار شبیه چیزی است که همین الان تجربه کردید. تنها تفاوت این است که پیکان دیگر به کار نمی‌آید. پیکان را نادیده بگیرید و به محض ظاهر شدن ستاره بر آن کلیک کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "25567e5d",
+      "text": "Le test suivant sera très semblable à ce que vous venez de faire. La seule différence est que la flèche n'est plus utile. Ignorez la flèche et cliquez sur l'étoile dès qu'elle apparaît.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "94b76b03",
+      "text": "Deen nächsten Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt. Deen eenzegen Ënnerscheed ass, datt de Pfeil net méi nëtzlech ass. Ignoréiert de Pfeil a klickt op de Stär, soubal e erschéngt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "5ba23b82",
+      "text": "O teste seguinte será muito semelhante ao que acabou de fazer. A única diferença é que a seta deixa de ser útil. Ignore a seta e clique na estrela assim que ela aparecer.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

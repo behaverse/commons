@@ -1,0 +1,59 @@
+{
+  "id": "msg_circle_plus_then_symbol_and_star",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "931e8e8f",
+      "text": "You will see a circle on the screen with a + in the center. After a brief time, a symbol will be shown and hidden in the center of the circle, and at the same time a star will be shown and hidden somewhere on that circle."
+    },
+    "de": {
+      "version": 1,
+      "hash": "bbd67ba6",
+      "text": "Auf dem Bildschirm sehen Sie einen Kreis mit einem + in der Mitte. Nach kurzer Zeit wird in der Mitte des Kreises ein Symbol eingeblendet und wieder ausgeblendet, und gleichzeitig wird irgendwo auf diesem Kreis ein Stern eingeblendet und wieder ausgeblendet.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "1872db2b",
+      "text": "Verá en la pantalla un círculo con un + en el centro. Al cabo de un momento, se mostrará y se ocultará un símbolo en el centro del círculo y, al mismo tiempo, se mostrará y se ocultará una estrella en algún punto de ese círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "8ba40661",
+      "text": "روی صفحه دایره‌ای می‌بینید که در مرکزش علامت + است. پس از زمانی کوتاه، نمادی در مرکز دایره نمایش داده می‌شود و پنهان می‌شود و هم‌زمان ستاره‌ای جایی روی این دایره نمایش داده می‌شود و پنهان می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ddc5ae04",
+      "text": "Vous verrez à l'écran un cercle avec un + au centre. Peu après, un symbole s'affichera puis disparaîtra au centre du cercle et, en même temps, une étoile s'affichera puis disparaîtra quelque part sur ce cercle.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "fff3703a",
+      "text": "Dir gesitt um Ecran e Krees mat engem + an der Mëtt. No enger kuerzer Zäit gëtt e Symbol an der Mëtt vum Krees gewisen an erëm verstoppt, an zur selwechter Zäit gëtt e Stär iergendwou op dësem Krees gewisen an erëm verstoppt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "7be3ffe5",
+      "text": "Verá no ecrã um círculo com um + ao centro. Passado um breve instante, um símbolo será mostrado e escondido no centro do círculo e, ao mesmo tempo, uma estrela será mostrada e escondida nalgum ponto desse círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

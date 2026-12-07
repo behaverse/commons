@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_part_respond_before_timer_runs_out",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "3ba75e8a",
+      "text": "The next part of the test will be very similar to what you just experienced. The only difference now is that you must respond before the timer runs out."
+    },
+    "de": {
+      "version": 1,
+      "hash": "d5941848",
+      "text": "Der nächste Teil des Tests ähnelt stark dem, was Sie gerade erlebt haben. Der einzige Unterschied ist, dass Sie antworten müssen, bevor der Zeitgeber abläuft.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "f2fa632b",
+      "text": "La siguiente parte de la prueba será muy parecida a lo que acaba de hacer. La única diferencia es que deberá responder antes de que termine el temporizador.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "15772028",
+      "text": "بخش بعدی آزمون بسیار شبیه چیزی است که همین الان تجربه کردید. تنها تفاوت این است که باید پیش از پایان زمان‌سنج پاسخ دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "87bb1355",
+      "text": "La partie suivante du test sera très semblable à ce que vous venez de faire. La seule différence est que vous devrez répondre avant la fin du minuteur.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "0879a310",
+      "text": "Deen nächsten Deel vum Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt. Deen eenzegen Ënnerscheed ass, datt Dir äntwere musst, ier den Timer ofleeft.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "12957a51",
+      "text": "A parte seguinte do teste será muito semelhante ao que acabou de fazer. A única diferença é que terá de responder antes de o temporizador terminar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

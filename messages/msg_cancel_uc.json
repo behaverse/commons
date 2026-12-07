@@ -1,0 +1,53 @@
+{
+  "id": "msg_cancel_uc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "19766ed6",
+      "text": "Cancel"
+    },
+    "de": {
+      "version": 1,
+      "hash": "f7ff1178",
+      "text": "Abbrechen",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "030a5cd7",
+      "text": "Anular",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "66ebd16c",
+      "text": "کنسل",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "46ad3916",
+      "text": "Annuler",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "27a1e60b",
+      "text": "Annuléieren",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "bb9dbb40",
+      "text": "Cancelar",
+      "source_version": 1,
+      "status": "draft"
+    }
+  }
+}

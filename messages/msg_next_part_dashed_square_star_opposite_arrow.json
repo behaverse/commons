@@ -1,0 +1,59 @@
+{
+  "id": "msg_next_part_dashed_square_star_opposite_arrow",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "9ee2d07b",
+      "text": "The next part of the test will be very similar to what you just experienced. The only difference now is that a dashed square means the star will appear in the opposite of where the arrow is pointing."
+    },
+    "de": {
+      "version": 1,
+      "hash": "9fc0e927",
+      "text": "Der nächste Teil des Tests ähnelt stark dem, was Sie gerade erlebt haben. Der einzige Unterschied ist, dass ein gestricheltes Quadrat bedeutet, dass der Stern auf der entgegengesetzten Seite von dem erscheint, wohin der Pfeil zeigt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "edebacb8",
+      "text": "La siguiente parte de la prueba será muy parecida a lo que acaba de hacer. La única diferencia es que un cuadrado discontinuo significa que la estrella aparecerá en el lado opuesto a donde apunta la flecha.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "4780465e",
+      "text": "بخش بعدی آزمون بسیار شبیه چیزی است که همین الان تجربه کردید. تنها تفاوت این است که مربع خط‌چین یعنی ستاره در سمت مخالفِ جایی ظاهر می‌شود که پیکان اشاره می‌کند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "f6163bcb",
+      "text": "La partie suivante du test sera très semblable à ce que vous venez de faire. La seule différence est qu'un carré en pointillés signifie que l'étoile apparaîtra à l'opposé de l'endroit où la flèche pointe.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "95cde501",
+      "text": "Deen nächsten Deel vum Test ass ganz ähnlech wéi dat, wat Dir grad erlieft hutt. Deen eenzegen Ënnerscheed ass, datt e gestrachent Quadrat bedeit, datt de Stär op der entgéintgesater Säit vun deem erschéngt, wou de Pfeil hinweist.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "a282687b",
+      "text": "A parte seguinte do teste será muito semelhante ao que acabou de fazer. A única diferença é que um quadrado tracejado significa que a estrela aparecerá no lado oposto àquele para onde a seta aponta.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

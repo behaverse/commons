@@ -1,0 +1,59 @@
+{
+  "id": "msg_figure_out_rules",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "ffedbe5f",
+      "text": "Figure out the rules."
+    },
+    "de": {
+      "version": 1,
+      "hash": "6109de09",
+      "text": "Finden Sie die Regeln heraus.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "e343f398",
+      "text": "Descubra las reglas.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "194c2db5",
+      "text": "قاعده‌ها را کشف کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "6837cc17",
+      "text": "Découvrez les règles.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ba0bfd1c",
+      "text": "Fannt d'Reegelen eraus.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "eeb9ec8a",
+      "text": "Descubra as regras.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

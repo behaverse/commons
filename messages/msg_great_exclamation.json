@@ -1,0 +1,59 @@
+{
+  "id": "msg_great_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "3765ea16",
+      "text": "Great!"
+    },
+    "de": {
+      "version": 1,
+      "hash": "8147f90c",
+      "text": "Prima!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "154e1e86",
+      "text": "¡Muy bien!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "acb0b1df",
+      "text": "عالی!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "fc0247a0",
+      "text": "Très bien !",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "e5931b84",
+      "text": "Super!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "53b514b2",
+      "text": "Muito bem!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

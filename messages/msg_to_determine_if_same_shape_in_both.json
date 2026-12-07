@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_determine_if_same_shape_in_both",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "11fd4ef6",
+      "text": "Your job is to determine if the exact same shape is shown in both boxes or if they are slightly different."
+    },
+    "de": {
+      "version": 1,
+      "hash": "ca49a4d2",
+      "text": "Ihre Aufgabe ist es, festzustellen, ob in beiden Kästen genau dieselbe Form gezeigt wird oder ob sie sich leicht unterscheiden.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "3f050376",
+      "text": "Su tarea es determinar si se muestra exactamente la misma forma en las dos cajas o si son ligeramente distintas.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "b0a203db",
+      "text": "کار شما این است که تشخیص دهید دقیقاً یک شکل در هر دو جعبه نمایش داده شده یا اندکی با هم تفاوت دارند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "52b11fb3",
+      "text": "Votre tâche est de déterminer si exactement la même forme est présentée dans les deux boîtes, ou si elles sont légèrement différentes.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "dee9aed1",
+      "text": "Är Aufgab ass et, festzestellen, ob a béide Këschte genau déiselwecht Form gewise gëtt oder ob se liicht ënnerschiddlech sinn.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "3360c258",
+      "text": "A sua tarefa é determinar se a mesma forma exata é mostrada nas duas caixas ou se são ligeiramente diferentes.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_circle_plus_then_star_shown",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "ef0cad6d",
+      "text": "You will see a circle on the screen with a + in the center. After a brief time, a star will be shown and hidden somewhere on that circle."
+    },
+    "de": {
+      "version": 1,
+      "hash": "72473c9f",
+      "text": "Auf dem Bildschirm sehen Sie einen Kreis mit einem + in der Mitte. Nach kurzer Zeit wird irgendwo auf diesem Kreis ein Stern eingeblendet und wieder ausgeblendet.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "79a4cf96",
+      "text": "Verá en la pantalla un círculo con un + en el centro. Al cabo de un momento, se mostrará y se ocultará una estrella en algún punto de ese círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "ebbb8217",
+      "text": "روی صفحه دایره‌ای می‌بینید که در مرکزش علامت + است. پس از زمانی کوتاه، ستاره‌ای جایی روی این دایره نمایش داده می‌شود و دوباره پنهان می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "9ca12eaf",
+      "text": "Vous verrez à l'écran un cercle avec un + au centre. Peu après, une étoile s'affichera puis disparaîtra quelque part sur ce cercle.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "7fc59eba",
+      "text": "Dir gesitt um Ecran e Krees mat engem + an der Mëtt. No enger kuerzer Zäit gëtt e Stär iergendwou op dësem Krees gewisen an erëm verstoppt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "751b32e7",
+      "text": "Verá no ecrã um círculo com um + ao centro. Passado um breve instante, uma estrela será mostrada e escondida nalgum ponto desse círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

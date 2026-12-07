@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use these texts, please cite this collection."
+title: "Behaverse Commons"
+type: dataset
+authors:
+  - name: "xcit-lab"
+license: CC0-1.0
+repository-code: "https://github.com/behaverse/commons"

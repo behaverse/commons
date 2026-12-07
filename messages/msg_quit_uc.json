@@ -1,0 +1,53 @@
+{
+  "id": "msg_quit_uc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "b3eb37ac",
+      "text": "Quit"
+    },
+    "de": {
+      "version": 1,
+      "hash": "a22c31f6",
+      "text": "Verlassen",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "d06f11c3",
+      "text": "Dejar",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "39db927c",
+      "text": "خروج",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "4974161d",
+      "text": "Quitter",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "168812e1",
+      "text": "Ophalen",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "2d023dea",
+      "text": "Sair",
+      "source_version": 1,
+      "status": "draft"
+    }
+  }
+}

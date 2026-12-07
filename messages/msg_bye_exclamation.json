@@ -1,0 +1,57 @@
+{
+  "id": "msg_bye_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "c330978d",
+      "text": "Bye!"
+    },
+    "de": {
+      "version": 1,
+      "hash": "43f69222",
+      "text": "Tschüss!",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "ed13ff93",
+      "text": "¡Adiós!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "7e62dd25",
+      "text": "خداحافظ!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "43291023",
+      "text": "Au revoir !",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "b50bd2d7",
+      "text": "Äddi!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "9e8b2d62",
+      "text": "Até logo!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

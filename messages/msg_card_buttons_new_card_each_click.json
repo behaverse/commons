@@ -1,0 +1,59 @@
+{
+  "id": "msg_card_buttons_new_card_each_click",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "b7cc662b",
+      "text": "You will see a card and several buttons on the screen. Each time you click on a button, a new card will be shown."
+    },
+    "de": {
+      "version": 1,
+      "hash": "130df7a7",
+      "text": "Auf dem Bildschirm sehen Sie eine Karte und mehrere Schaltflächen. Jedes Mal, wenn Sie auf eine Schaltfläche klicken, wird eine neue Karte angezeigt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "be82cc91",
+      "text": "Verá una tarjeta y varios botones en la pantalla. Cada vez que haga clic en un botón, se mostrará una tarjeta nueva.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "70681323",
+      "text": "روی صفحه یک کارت و چند دکمه می‌بینید. هر بار که بر یک دکمه کلیک کنید، کارت تازه‌ای نمایش داده می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "cc72987d",
+      "text": "Vous verrez une carte et plusieurs boutons à l'écran. Chaque fois que vous cliquez sur un bouton, une nouvelle carte s'affiche.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "67a36859",
+      "text": "Dir gesitt eng Kaart a méi Knäppercher um Ecran. All Kéier wann Dir op e Knäppchen klickt, gëtt eng nei Kaart gewisen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "643b87cf",
+      "text": "Verá um cartão e vários botões no ecrã. Sempre que clicar num botão, será mostrado um novo cartão.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

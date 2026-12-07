@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_say_which_side_circle_appeared",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "ac03c7ee",
+      "text": "Your job is to say on which side the circle appeared."
+    },
+    "de": {
+      "version": 1,
+      "hash": "6b522ccd",
+      "text": "Ihre Aufgabe ist es, anzugeben, auf welcher Seite der Kreis erschienen ist.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "cb61f8b8",
+      "text": "Su tarea es decir en qué lado apareció el círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "995c57e4",
+      "text": "کار شما این است که بگویید دایره در کدام سمت ظاهر شد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "6db990ae",
+      "text": "Votre tâche est de dire de quel côté le cercle est apparu.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "4b68e16a",
+      "text": "Är Aufgab ass et, ze soen, op wéi enger Säit de Krees erschéngen ass.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "8ee300ff",
+      "text": "A sua tarefa é dizer em que lado apareceu o círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

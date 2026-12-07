@@ -1,0 +1,59 @@
+{
+  "id": "msg_dashed_square_means_star_opposite_arrow",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "70542618",
+      "text": "You will see a star appear on the left or right side of the screen. Before the star appears, you will see on the center of the screen a dashed square, followed by an arrow. The dashed square means that the star will appear in the opposite of where the arrow is pointing."
+    },
+    "de": {
+      "version": 1,
+      "hash": "6ebbe441",
+      "text": "Auf der linken oder rechten Seite des Bildschirms erscheint ein Stern. Bevor der Stern erscheint, sehen Sie in der Mitte des Bildschirms ein gestricheltes Quadrat, gefolgt von einem Pfeil. Das gestrichelte Quadrat bedeutet, dass der Stern auf der entgegengesetzten Seite von dem erscheint, wohin der Pfeil zeigt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "f2cd20cf",
+      "text": "Aparecerá una estrella en el lado izquierdo o derecho de la pantalla. Antes de que aparezca, verá en el centro de la pantalla un cuadrado discontinuo, seguido de una flecha. El cuadrado discontinuo significa que la estrella aparecerá en el lado opuesto a donde apunta la flecha.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "b6012d52",
+      "text": "ستاره‌ای در سمت چپ یا راست صفحه ظاهر می‌شود. پیش از ظاهر شدن ستاره، در مرکز صفحه مربعی خط‌چین می‌بینید و پس از آن پیکانی. مربع خط‌چین یعنی ستاره در سمت مخالفِ جایی ظاهر می‌شود که پیکان اشاره می‌کند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ea8f6b20",
+      "text": "Une étoile apparaîtra à gauche ou à droite de l'écran. Avant son apparition, un carré en pointillés s'affichera au centre de l'écran, suivi d'une flèche. Le carré en pointillés signifie que l'étoile apparaîtra à l'opposé de l'endroit où la flèche pointe.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "aff668c0",
+      "text": "Op der lénker oder rietser Säit vum Ecran erschéngt e Stär. Éier de Stär erschéngt, gesitt Dir an der Mëtt vum Ecran e gestrachent Quadrat, gefollegt vun engem Pfeil. D'gestrachent Quadrat bedeit, datt de Stär op der entgéintgesater Säit vun deem erschéngt, wou de Pfeil hinweist.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "53fc4c67",
+      "text": "Vai aparecer uma estrela do lado esquerdo ou direito do ecrã. Antes de a estrela aparecer, verá no centro do ecrã um quadrado tracejado, seguido de uma seta. O quadrado tracejado significa que a estrela aparecerá no lado oposto àquele para onde a seta aponta.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

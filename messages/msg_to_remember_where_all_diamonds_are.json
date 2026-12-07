@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_remember_where_all_diamonds_are",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "07748330",
+      "text": "Your job is to remember where all the diamonds are."
+    },
+    "de": {
+      "version": 1,
+      "hash": "9a6375a1",
+      "text": "Ihre Aufgabe ist es, sich zu merken, wo alle Rauten sind.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "f4c5bf19",
+      "text": "Su tarea es recordar dónde están todos los rombos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "6f6f3a74",
+      "text": "کار شما این است که جای همهٔ لوزی‌ها را به خاطر بسپارید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "59e5f3cd",
+      "text": "Votre tâche est de retenir où se trouvent tous les losanges.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "6de34ae3",
+      "text": "Är Aufgab ass et, Iech ze merken, wou all Rauten sinn.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "356864b2",
+      "text": "A sua tarefa é memorizar onde estão todos os losangos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

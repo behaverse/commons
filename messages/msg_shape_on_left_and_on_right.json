@@ -1,0 +1,59 @@
+{
+  "id": "msg_shape_on_left_and_on_right",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "8790a67b",
+      "text": "You will see a shape on the left and on the right side of the screen."
+    },
+    "de": {
+      "version": 1,
+      "hash": "6f3a6436",
+      "text": "Auf der linken und auf der rechten Seite des Bildschirms sehen Sie je eine Form.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "4d8e5622",
+      "text": "Verá una forma en el lado izquierdo y otra en el lado derecho de la pantalla.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "af1017d6",
+      "text": "در سمت چپ و در سمت راست صفحه یک شکل می‌بینید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "22eae999",
+      "text": "Vous verrez une forme à gauche et une forme à droite de l'écran.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "cae39d63",
+      "text": "Dir gesitt eng Form op der lénker an eng op der rietser Säit vum Ecran.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "82e4309f",
+      "text": "Verá uma forma do lado esquerdo e outra do lado direito do ecrã.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

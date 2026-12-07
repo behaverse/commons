@@ -1,0 +1,59 @@
+{
+  "id": "msg_example_white_1_white_2",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "f1b98963",
+      "text": "In this example, because the first button is white with the digit “1” and the second button is white with the digit “2”, you need to click the buttons in this order:"
+    },
+    "de": {
+      "version": 1,
+      "hash": "e0ce02f3",
+      "text": "Da in diesem Beispiel die erste Schaltfläche weiß mit der Ziffer „1“ und die zweite Schaltfläche weiß mit der Ziffer „2“ ist, müssen Sie die Schaltflächen in dieser Reihenfolge anklicken:",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "b73699f9",
+      "text": "En este ejemplo, como el primer botón es blanco con el dígito “1” y el segundo botón es blanco con el dígito “2”, debe hacer clic en los botones en este orden:",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "6017b21a",
+      "text": "در این مثال، چون دکمهٔ اول سفید با رقم «1» و دکمهٔ دوم سفید با رقم «2» است، باید به این ترتیب بر دکمه‌ها کلیک کنید:",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "d618d4a6",
+      "text": "Dans cet exemple, comme le premier bouton est blanc avec le chiffre « 1 » et le deuxième bouton est blanc avec le chiffre « 2 », vous devez cliquer sur les boutons dans cet ordre :",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "a868daef",
+      "text": "Well an dësem Beispill dat éischt Knäppchen wäiss ass mat der Zëffer „1“ an dat zweet Knäppchen wäiss mat der Zëffer „2“, musst Dir d'Knäppercher an dëser Reihenfolleg unklicken:",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "b8b3d112",
+      "text": "Neste exemplo, como o primeiro botão é branco com o dígito “1” e o segundo botão é branco com o dígito “2”, tem de clicar nos botões por esta ordem:",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

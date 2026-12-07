@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_click_star_when_it_appears",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "a880e869",
+      "text": "Your job is to click on the star as soon as it appears."
+    },
+    "de": {
+      "version": 1,
+      "hash": "4e0dc11e",
+      "text": "Ihre Aufgabe ist es, auf den Stern zu klicken, sobald er erscheint.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "d3427fda",
+      "text": "Su tarea es hacer clic en la estrella en cuanto aparezca.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "b3a8eec7",
+      "text": "کار شما این است که به محض ظاهر شدن ستاره بر آن کلیک کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "484455c1",
+      "text": "Votre tâche est de cliquer sur l'étoile dès qu'elle apparaît.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "7364d603",
+      "text": "Är Aufgab ass et, op de Stär ze klicken, soubal e erschéngt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "2a8bba00",
+      "text": "A sua tarefa é clicar na estrela assim que ela aparecer.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

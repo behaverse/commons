@@ -1,0 +1,59 @@
+{
+  "id": "msg_ready_for_test_press_ok",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "5b433d8e",
+      "text": "You are now ready for the test. Press {ok_button_label} to start."
+    },
+    "de": {
+      "version": 1,
+      "hash": "9149b685",
+      "text": "Sie sind jetzt bereit für den Test. Drücken Sie {ok_button_label}, um zu beginnen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "37fdfc8b",
+      "text": "Ya está listo/a para la prueba. Pulse {ok_button_label} para comenzar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "877b8833",
+      "text": "اکنون برای آزمون آماده‌اید. برای شروع {ok_button_label} را فشار دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "18e6f409",
+      "text": "Vous êtes maintenant prêt(e) pour le test. Appuyez sur {ok_button_label} pour commencer.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "2ad6c7a2",
+      "text": "Dir sidd elo prett fir den Test. Dréckt {ok_button_label}, fir unzefänken.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "595d5d28",
+      "text": "Está agora pronto/a para o teste. Prima {ok_button_label} para começar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

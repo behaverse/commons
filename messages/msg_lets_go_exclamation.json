@@ -1,0 +1,57 @@
+{
+  "id": "msg_lets_go_exclamation",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "4455be73",
+      "text": "Let's go!"
+    },
+    "de": {
+      "version": 1,
+      "hash": "cc73a3ff",
+      "text": "Los geht's!",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "b767767b",
+      "text": "¡Comencemos!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "004cf488",
+      "text": "شروع کنیم!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "a4af68ac",
+      "text": "Allons-y !",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "d8bd57db",
+      "text": "Lass geet's!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "86eb488f",
+      "text": "Vamos!",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

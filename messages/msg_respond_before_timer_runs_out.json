@@ -1,0 +1,59 @@
+{
+  "id": "msg_respond_before_timer_runs_out",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "46309153",
+      "text": "You must respond before the timer runs out."
+    },
+    "de": {
+      "version": 1,
+      "hash": "0e77bc45",
+      "text": "Sie müssen antworten, bevor der Zeitgeber abläuft.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "3a4530f2",
+      "text": "Debe responder antes de que termine el temporizador.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "ae98e49c",
+      "text": "باید پیش از پایان زمان‌سنج پاسخ دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "c363b306",
+      "text": "Vous devez répondre avant la fin du minuteur.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "183c192c",
+      "text": "Dir musst äntwere, ier den Timer ofleeft.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "76b14ade",
+      "text": "Tem de responder antes de o temporizador terminar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

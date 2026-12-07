@@ -1,0 +1,59 @@
+{
+  "id": "msg_all_cards_but_one_share_something",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "34bc99bf",
+      "text": "All the cards except one can be grouped together because they share one or more things, for example they have the same shape and color."
+    },
+    "de": {
+      "version": 1,
+      "hash": "6487216d",
+      "text": "Alle Karten bis auf eine lassen sich zu einer Gruppe zusammenfassen, weil sie eine oder mehrere Eigenschaften gemeinsam haben, zum Beispiel dieselbe Form und dieselbe Farbe.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "fcba7320",
+      "text": "Todas las tarjetas menos una se pueden agrupar porque comparten una o más características, por ejemplo, tienen la misma forma y el mismo color.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "18781466",
+      "text": "همهٔ کارت‌ها به جز یکی را می‌توان با هم گروه‌بندی کرد، چون یک یا چند ویژگی مشترک دارند؛ برای مثال شکل و رنگ یکسان.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "e29febf7",
+      "text": "Toutes les cartes sauf une peuvent être regroupées, car elles ont en commun une ou plusieurs caractéristiques, par exemple la même forme et la même couleur.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "94508ed2",
+      "text": "All Kaarten ausser eng kënne gruppéiert ginn, well se eng oder méi Eegenschafte gemeinsam hunn, zum Beispill déiselwecht Form an déiselwecht Faarf.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "1809fb2d",
+      "text": "Todos os cartões menos um podem ser agrupados, porque partilham uma ou mais características, por exemplo, têm a mesma forma e a mesma cor.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

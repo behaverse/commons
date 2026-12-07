@@ -1,0 +1,59 @@
+{
+  "id": "msg_arrow_appears_on_screen_center",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "ea3eeefc",
+      "text": "You will see an arrow appear on the screen center."
+    },
+    "de": {
+      "version": 1,
+      "hash": "8c85cebf",
+      "text": "In der Mitte des Bildschirms erscheint ein Pfeil.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "814e2ecf",
+      "text": "Aparecerá una flecha en el centro de la pantalla.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "8558de6d",
+      "text": "پیکانی در مرکز صفحه ظاهر می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "b9439612",
+      "text": "Une flèche apparaîtra au centre de l'écran.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ad607ca0",
+      "text": "An der Mëtt vum Ecran erschéngt e Pfeil.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "10b17684",
+      "text": "Vai aparecer uma seta no centro do ecrã.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

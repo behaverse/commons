@@ -1,0 +1,59 @@
+{
+  "id": "msg_asked_if_dot_has_diamond_or_empty",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "4e298bd1",
+      "text": "After all the dots have stopped moving, you will be asked whether a particular dot contains a diamond or is empty. Click on the corresponding button to give your response."
+    },
+    "de": {
+      "version": 1,
+      "hash": "f778c29e",
+      "text": "Wenn sich alle Punkte nicht mehr bewegen, werden Sie gefragt, ob ein bestimmter Punkt eine Raute enthält oder leer ist. Klicken Sie zur Antwort auf die entsprechende Schaltfläche.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "12179686",
+      "text": "Cuando todos los puntos se hayan detenido, se le preguntará si un punto concreto contiene un rombo o está vacío. Haga clic en el botón correspondiente para responder.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "d15d08b1",
+      "text": "وقتی همهٔ نقطه‌ها از حرکت ایستادند، از شما پرسیده می‌شود که نقطه‌ای مشخص لوزی دارد یا خالی است. برای پاسخ دادن بر دکمهٔ مربوط کلیک کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "1b7db09c",
+      "text": "Quand tous les points se seront arrêtés, on vous demandera si un point précis contient un losange ou s'il est vide. Cliquez sur le bouton correspondant pour répondre.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "71e99fc9",
+      "text": "Wann all Punkte opgehalen hunn, sech ze beweegen, gitt Dir gefrot, ob e bestëmmte Punkt eng Raut enthält oder eidel ass. Klickt op dat entspriechend Knäppchen, fir ze äntweren.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "2400c4b1",
+      "text": "Quando todos os pontos pararem de se mover, ser-lhe-á perguntado se um determinado ponto contém um losango ou está vazio. Clique no botão correspondente para responder.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

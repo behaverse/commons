@@ -1,0 +1,59 @@
+{
+  "id": "msg_complete_or_dashed_square_then_arrow",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "46508fcf",
+      "text": "You will see a star appear on the left or right side of the screen. Before the star appears, you will see on the center of the screen a square, followed by an arrow. If the square is complete, the star will appear where the arrow is pointing. If the square is dashed, the star will appear in the opposite of where the arrow is pointing."
+    },
+    "de": {
+      "version": 1,
+      "hash": "d08183b9",
+      "text": "Auf der linken oder rechten Seite des Bildschirms erscheint ein Stern. Bevor der Stern erscheint, sehen Sie in der Mitte des Bildschirms ein Quadrat, gefolgt von einem Pfeil. Ist das Quadrat durchgezogen, erscheint der Stern dort, wohin der Pfeil zeigt. Ist das Quadrat gestrichelt, erscheint der Stern auf der entgegengesetzten Seite von dem, wohin der Pfeil zeigt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "b979c873",
+      "text": "Aparecerá una estrella en el lado izquierdo o derecho de la pantalla. Antes de que aparezca, verá en el centro de la pantalla un cuadrado, seguido de una flecha. Si el cuadrado es continuo, la estrella aparecerá donde apunta la flecha. Si el cuadrado es discontinuo, la estrella aparecerá en el lado opuesto a donde apunta la flecha.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "5ff8b90b",
+      "text": "ستاره‌ای در سمت چپ یا راست صفحه ظاهر می‌شود. پیش از ظاهر شدن ستاره، در مرکز صفحه مربعی می‌بینید و پس از آن پیکانی. اگر مربع پیوسته باشد، ستاره همان‌جایی ظاهر می‌شود که پیکان اشاره می‌کند. اگر مربع خط‌چین باشد، ستاره در سمت مخالفِ جایی ظاهر می‌شود که پیکان اشاره می‌کند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ca3276ef",
+      "text": "Une étoile apparaîtra à gauche ou à droite de l'écran. Avant son apparition, un carré s'affichera au centre de l'écran, suivi d'une flèche. Si le carré est plein, l'étoile apparaîtra là où la flèche pointe. Si le carré est en pointillés, l'étoile apparaîtra à l'opposé de l'endroit où la flèche pointe.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "a6f0cf38",
+      "text": "Op der lénker oder rietser Säit vum Ecran erschéngt e Stär. Éier de Stär erschéngt, gesitt Dir an der Mëtt vum Ecran e Quadrat, gefollegt vun engem Pfeil. Wann d'Quadrat duerchgezu ass, erschéngt de Stär do, wou de Pfeil hinweist. Wann d'Quadrat gestrach ass, erschéngt de Stär op der entgéintgesater Säit vun deem, wou de Pfeil hinweist.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "97d5187b",
+      "text": "Vai aparecer uma estrela do lado esquerdo ou direito do ecrã. Antes de a estrela aparecer, verá no centro do ecrã um quadrado, seguido de uma seta. Se o quadrado for contínuo, a estrela aparecerá no local para onde a seta aponta. Se o quadrado for tracejado, a estrela aparecerá no lado oposto àquele para onde a seta aponta.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

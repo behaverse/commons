@@ -1,0 +1,59 @@
+{
+  "id": "msg_type_digits_you_remember_in_order",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 2,
+      "hash": "95dcd210",
+      "text": "Type the digits you remember, in the same order they were shown."
+    },
+    "de": {
+      "version": 2,
+      "hash": "a68e4ec4",
+      "text": "Geben Sie die Ziffern, an die Sie sich erinnern, in derselben Reihenfolge ein, in der sie gezeigt wurden.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 2,
+      "hash": "c52b17e1",
+      "text": "Escriba los dígitos que recuerde, en el mismo orden en que se mostraron.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 2,
+      "hash": "497d22c7",
+      "text": "رقم‌هایی را که به یاد دارید، به همان ترتیبی که نشان داده شدند تایپ کنید.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 2,
+      "hash": "dfd4aa30",
+      "text": "Tapez les chiffres dont vous vous souvenez, dans le même ordre que celui dans lequel ils ont été montrés.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 2,
+      "hash": "5f2c0634",
+      "text": "Tippt d'Zëfferen, un déi Dir Iech erënnert, an der selwechter Reihenfolleg an, an där se gewise goufen.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 2,
+      "hash": "e2c6ddc6",
+      "text": "Escreva os dígitos de que se lembra, pela mesma ordem em que foram mostrados.",
+      "source_version": 2,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

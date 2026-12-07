@@ -1,0 +1,59 @@
+{
+  "id": "msg_which_card_does_not_belong",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "0c1e0d41",
+      "text": "Which card doesn't belong there?"
+    },
+    "de": {
+      "version": 1,
+      "hash": "9738f9fe",
+      "text": "Welche Karte passt nicht dazu?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "0405b3b3",
+      "text": "¿Qué tarjeta no pertenece al grupo?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "87dd851a",
+      "text": "کدام کارت به این جمع تعلق ندارد؟",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "4ff5c986",
+      "text": "Quelle carte n'a pas sa place ici ?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ef1d7447",
+      "text": "Wéi eng Kaart gehéiert net dobäi?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "1871c54b",
+      "text": "Qual é o cartão que não pertence ao grupo?",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

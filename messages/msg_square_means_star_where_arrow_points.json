@@ -1,0 +1,59 @@
+{
+  "id": "msg_square_means_star_where_arrow_points",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "7509a9b6",
+      "text": "You will see a star appear on the left or right side of the screen. Before the star appears, you will see on the center of the screen a square, followed by an arrow. The square means that the star will appear where the arrow is pointing."
+    },
+    "de": {
+      "version": 1,
+      "hash": "96302c6e",
+      "text": "Auf der linken oder rechten Seite des Bildschirms erscheint ein Stern. Bevor der Stern erscheint, sehen Sie in der Mitte des Bildschirms ein Quadrat, gefolgt von einem Pfeil. Das Quadrat bedeutet, dass der Stern dort erscheint, wohin der Pfeil zeigt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "dd57b2b1",
+      "text": "Aparecerá una estrella en el lado izquierdo o derecho de la pantalla. Antes de que aparezca, verá en el centro de la pantalla un cuadrado, seguido de una flecha. El cuadrado significa que la estrella aparecerá donde apunta la flecha.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "715a62bb",
+      "text": "ستاره‌ای در سمت چپ یا راست صفحه ظاهر می‌شود. پیش از ظاهر شدن ستاره، در مرکز صفحه مربعی می‌بینید و پس از آن پیکانی. مربع یعنی ستاره همان‌جایی ظاهر می‌شود که پیکان اشاره می‌کند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "c4d9d66d",
+      "text": "Une étoile apparaîtra à gauche ou à droite de l'écran. Avant son apparition, un carré s'affichera au centre de l'écran, suivi d'une flèche. Le carré signifie que l'étoile apparaîtra là où la flèche pointe.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "6c1f45a9",
+      "text": "Op der lénker oder rietser Säit vum Ecran erschéngt e Stär. Éier de Stär erschéngt, gesitt Dir an der Mëtt vum Ecran e Quadrat, gefollegt vun engem Pfeil. D'Quadrat bedeit, datt de Stär do erschéngt, wou de Pfeil hinweist.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "66665c32",
+      "text": "Vai aparecer uma estrela do lado esquerdo ou direito do ecrã. Antes de a estrela aparecer, verá no centro do ecrã um quadrado, seguido de uma seta. O quadrado significa que a estrela aparecerá no local para onde a seta aponta.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

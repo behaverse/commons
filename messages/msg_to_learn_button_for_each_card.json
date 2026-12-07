@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_learn_button_for_each_card",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "f5e85bae",
+      "text": "Your job is to learn which button to click for each card."
+    },
+    "de": {
+      "version": 1,
+      "hash": "2f19d785",
+      "text": "Ihre Aufgabe ist es, zu lernen, welche Schaltfläche Sie für jede Karte anklicken müssen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "d1fc1c21",
+      "text": "Su tarea es aprender en qué botón debe hacer clic para cada tarjeta.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "77095a9d",
+      "text": "کار شما این است که یاد بگیرید برای هر کارت بر کدام دکمه کلیک کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "4f5d9efc",
+      "text": "Votre tâche est d'apprendre sur quel bouton cliquer pour chaque carte.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "46eb90d9",
+      "text": "Är Aufgab ass et, ze léieren, op wéi ee Knäppchen Dir fir all Kaart musst klicken.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "eeb6aa62",
+      "text": "A sua tarefa é aprender em que botão deve clicar para cada cartão.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

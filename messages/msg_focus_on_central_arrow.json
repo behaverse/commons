@@ -1,0 +1,59 @@
+{
+  "id": "msg_focus_on_central_arrow",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "67f0fd50",
+      "text": "Focus on the central arrow."
+    },
+    "de": {
+      "version": 1,
+      "hash": "863e66d5",
+      "text": "Konzentrieren Sie sich auf den mittleren Pfeil.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "cb9d5f38",
+      "text": "Concéntrese en la flecha central.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "befe05eb",
+      "text": "روی پیکان مرکزی تمرکز کنید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "5eb4626b",
+      "text": "Concentrez-vous sur la flèche centrale.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "cdabbdc4",
+      "text": "Konzentréiert Iech op de mëttleren Pfeil.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "7a668200",
+      "text": "Concentre-se na seta central.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

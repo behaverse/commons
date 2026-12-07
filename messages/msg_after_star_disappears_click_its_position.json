@@ -1,0 +1,59 @@
+{
+  "id": "msg_after_star_disappears_click_its_position",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "5134d53e",
+      "text": "After the star disappears, click on the button that matches the position of where you saw the star."
+    },
+    "de": {
+      "version": 1,
+      "hash": "44e12065",
+      "text": "Nachdem der Stern verschwunden ist, klicken Sie auf die Schaltfläche, die der Stelle entspricht, an der Sie den Stern gesehen haben.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "89e50459",
+      "text": "Cuando la estrella desaparezca, haga clic en el botón que corresponda al lugar donde la vio.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "40ed257a",
+      "text": "پس از ناپدید شدن ستاره، بر دکمه‌ای کلیک کنید که با جایی که ستاره را دیدید مطابقت دارد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "cabd083d",
+      "text": "Une fois l'étoile disparue, cliquez sur le bouton qui correspond à l'endroit où vous l'avez vue.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "e1ceb7a1",
+      "text": "Nodeems de Stär verschwonnen ass, klickt op dat Knäppchen, dat der Plaz entsprécht, wou Dir de Stär gesinn hutt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "6c041278",
+      "text": "Depois de a estrela desaparecer, clique no botão que corresponde ao local onde a viu.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

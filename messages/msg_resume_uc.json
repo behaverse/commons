@@ -1,0 +1,53 @@
+{
+  "id": "msg_resume_uc",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "d640c742",
+      "text": "Resume"
+    },
+    "de": {
+      "version": 1,
+      "hash": "76f6db6d",
+      "text": "Fortsetzen",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "63e2bbaf",
+      "text": "Continuar",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "4c1f73ed",
+      "text": "ادامه",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "ddd91320",
+      "text": "Reprendre",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "942d69e1",
+      "text": "Weiderfueren",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "63e2bbaf",
+      "text": "Continuar",
+      "source_version": 1,
+      "status": "draft"
+    }
+  }
+}

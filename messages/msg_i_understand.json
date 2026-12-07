@@ -1,0 +1,57 @@
+{
+  "id": "msg_i_understand",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "86029644",
+      "text": "I understand"
+    },
+    "de": {
+      "version": 1,
+      "hash": "bf4a10e8",
+      "text": "verstanden",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "es": {
+      "version": 1,
+      "hash": "759119c9",
+      "text": "Entiendo",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "b90ffe17",
+      "text": "متوجه شدم",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "a68f7711",
+      "text": "Je comprends.",
+      "source_version": 1,
+      "status": "draft"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "6a462d2a",
+      "text": "Ech verstinn",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "6a8545e9",
+      "text": "Compreendo",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

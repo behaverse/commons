@@ -1,0 +1,59 @@
+{
+  "id": "msg_two_images_with_various_symbols",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "d3bb0d6e",
+      "text": "You will see two images on the screen that contain various symbols."
+    },
+    "de": {
+      "version": 1,
+      "hash": "3348c7ff",
+      "text": "Auf dem Bildschirm sehen Sie zwei Bilder, die verschiedene Symbole enthalten.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "5716dc74",
+      "text": "Verá en la pantalla dos imágenes que contienen varios símbolos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "d99dbf7b",
+      "text": "روی صفحه دو تصویر می‌بینید که نمادهای گوناگون دارند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "6fe7bd66",
+      "text": "Vous verrez à l'écran deux images qui contiennent divers symboles.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "70bc2e0d",
+      "text": "Dir gesitt um Ecran zwee Biller, déi verschidde Symboler enthalen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "499921a4",
+      "text": "Verá no ecrã duas imagens que contêm vários símbolos.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

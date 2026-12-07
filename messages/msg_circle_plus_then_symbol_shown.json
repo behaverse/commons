@@ -1,0 +1,59 @@
+{
+  "id": "msg_circle_plus_then_symbol_shown",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "7eb18bc7",
+      "text": "You will see a circle on the screen with a + in the center. After a brief time, a symbol will be shown and hidden in the center of the circle."
+    },
+    "de": {
+      "version": 1,
+      "hash": "e3974781",
+      "text": "Auf dem Bildschirm sehen Sie einen Kreis mit einem + in der Mitte. Nach kurzer Zeit wird in der Mitte des Kreises ein Symbol eingeblendet und wieder ausgeblendet.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "e6c63eeb",
+      "text": "Verá en la pantalla un círculo con un + en el centro. Al cabo de un momento, se mostrará y se ocultará un símbolo en el centro del círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "c2a939d4",
+      "text": "روی صفحه دایره‌ای می‌بینید که در مرکزش علامت + است. پس از زمانی کوتاه، نمادی در مرکز دایره نمایش داده می‌شود و پنهان می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "393b5b89",
+      "text": "Vous verrez à l'écran un cercle avec un + au centre. Peu après, un symbole s'affichera puis disparaîtra au centre du cercle.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "2522fcd9",
+      "text": "Dir gesitt um Ecran e Krees mat engem + an der Mëtt. No enger kuerzer Zäit gëtt e Symbol an der Mëtt vum Krees gewisen an erëm verstoppt.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "ace10967",
+      "text": "Verá no ecrã um círculo com um + ao centro. Passado um breve instante, um símbolo será mostrado e escondido no centro do círculo.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

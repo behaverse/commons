@@ -1,0 +1,59 @@
+{
+  "id": "msg_only_two_different_symbols",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "86e919cc",
+      "text": "There are only two different symbols."
+    },
+    "de": {
+      "version": 1,
+      "hash": "ed335934",
+      "text": "Es gibt nur zwei verschiedene Symbole.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "2f4af769",
+      "text": "Solo hay dos símbolos diferentes.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "65b1f61e",
+      "text": "فقط دو نماد متفاوت وجود دارد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "abc9b82f",
+      "text": "Il n'y a que deux symboles différents.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "ab27e722",
+      "text": "Et gëtt nëmmen zwee verschidde Symboler.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "9684c3a7",
+      "text": "Só há dois símbolos diferentes.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

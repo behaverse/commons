@@ -1,0 +1,59 @@
+{
+  "id": "msg_shapes_same_rotated_or_slightly_different",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "18c22c12",
+      "text": "These two shapes are either exactly the same shape but shown with a different orientation or they are in fact slightly different shapes."
+    },
+    "de": {
+      "version": 1,
+      "hash": "87b0ba3f",
+      "text": "Diese beiden Formen sind entweder genau dieselbe Form in anderer Ausrichtung, oder es sind in Wirklichkeit leicht unterschiedliche Formen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "0866618a",
+      "text": "Estas dos formas son exactamente la misma forma mostrada con otra orientación, o bien son en realidad formas ligeramente distintas.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "6d1105cc",
+      "text": "این دو شکل یا دقیقاً یک شکل‌اند که با جهت‌گیری متفاوت نشان داده شده‌اند، یا در واقع شکل‌هایی اندکی متفاوت‌اند.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "65ee9659",
+      "text": "Ces deux formes sont soit exactement la même forme, présentée avec une orientation différente, soit en réalité des formes légèrement différentes.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "dc686f01",
+      "text": "Dës zwou Forme sinn entweder genau déiselwecht Form, awer an enger anerer Ausriichtung gewisen, oder et si wierklech liicht ënnerschiddlech Forme.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "73aeb818",
+      "text": "Estas duas formas são exatamente a mesma forma mostrada com outra orientação ou são, na realidade, formas ligeiramente diferentes.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

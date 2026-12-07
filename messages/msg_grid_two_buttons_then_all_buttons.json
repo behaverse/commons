@@ -1,0 +1,66 @@
+{
+  "id": "msg_grid_two_buttons_then_all_buttons",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "c1aef028",
+      "image": "media/msg_grid_two_buttons_then_all_buttons/en.png",
+      "description": "On the left, the grid of image 1, dimmed, with the buttons 2 and 1 (the 1 in a yellow ring). An arrow points to the right, to the same grid after the click: sixteen buttons, white ones numbered 1 to 8 and black ones lettered A to H, with the 1 greyed out as already clicked."
+    },
+    "de": {
+      "version": 1,
+      "hash": "c1aef028",
+      "image": "media/msg_grid_two_buttons_then_all_buttons/en.png",
+      "description": "Links das Raster von Bild 1, abgedunkelt, mit den Schaltflächen 2 und 1 (die 1 in einem gelben Ring). Ein Pfeil zeigt nach rechts auf dasselbe Raster nach dem Klick: sechzehn Schaltflächen, die weißen von 1 bis 8 nummeriert und die schwarzen von A bis H beschriftet, wobei die 1 ausgegraut ist, weil sie bereits angeklickt wurde.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "c1aef028",
+      "image": "media/msg_grid_two_buttons_then_all_buttons/en.png",
+      "description": "A la izquierda, la cuadrícula de la imagen 1, atenuada, con los botones 2 y 1 (el 1 dentro de un aro amarillo). Una flecha apunta hacia la derecha, a la misma cuadrícula después del clic: dieciséis botones, los blancos numerados del 1 al 8 y los negros marcados con las letras de la A a la H, con el 1 en gris porque ya se hizo clic en él.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "c1aef028",
+      "image": "media/msg_grid_two_buttons_then_all_buttons/en.png",
+      "description": "در سمت چپ، شبکهٔ تصویر 1 به‌صورت کم‌رنگ، با دکمه‌های 2 و 1 (دکمهٔ 1 در یک حلقهٔ زرد). یک پیکان به سمت راست اشاره می‌کند، به همان شبکه پس از کلیک: شانزده دکمه، دکمه‌های سفید با شماره‌های 1 تا 8 و دکمه‌های سیاه با حروف A تا H، که دکمهٔ 1 خاکستری شده است چون قبلاً روی آن کلیک شده است.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "c1aef028",
+      "image": "media/msg_grid_two_buttons_then_all_buttons/en.png",
+      "description": "À gauche, la grille de l'image 1, atténuée, avec les boutons 2 et 1 (le 1 dans un anneau jaune). Une flèche pointe vers la droite, vers la même grille après le clic : seize boutons, les blancs numérotés de 1 à 8 et les noirs marqués des lettres A à H, le 1 étant grisé car on a déjà cliqué dessus.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "c1aef028",
+      "image": "media/msg_grid_two_buttons_then_all_buttons/en.png",
+      "description": "Lénks d'Gitter vum Bild 1, ofgedonkelt, mat de Knäppercher 2 an 1 (d'1 an engem giele Rank). E Feil weist no riets op datselwecht Gitter nom Klick: siechzéng Knäppercher, d'wäiss vun 1 bis 8 nummeréiert an d'schwaarz mat de Buschtawen A bis H, mat der 1 gro, well se schonn ugeklickt gouf.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "c1aef028",
+      "image": "media/msg_grid_two_buttons_then_all_buttons/en.png",
+      "description": "À esquerda, a grelha da imagem 1, esbatida, com os botões 2 e 1 (o 1 dentro de um anel amarelo). Uma seta aponta para a direita, para a mesma grelha depois do clique: dezasseis botões, os brancos numerados de 1 a 8 e os pretos identificados com as letras de A a H, com o 1 a cinzento por já se ter clicado nele.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

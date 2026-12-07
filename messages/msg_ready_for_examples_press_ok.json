@@ -1,0 +1,59 @@
+{
+  "id": "msg_ready_for_examples_press_ok",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "a034cc52",
+      "text": "You are now ready for the examples. Press {ok_button_label} to start."
+    },
+    "de": {
+      "version": 1,
+      "hash": "04261f65",
+      "text": "Sie sind jetzt bereit für die Beispiele. Drücken Sie {ok_button_label}, um zu beginnen.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "91b0af47",
+      "text": "Ya está listo/a para los ejemplos. Pulse {ok_button_label} para comenzar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "74a06d0e",
+      "text": "اکنون برای مثال‌ها آماده‌اید. برای شروع {ok_button_label} را فشار دهید.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "416acc50",
+      "text": "Vous êtes maintenant prêt(e) pour les exemples. Appuyez sur {ok_button_label} pour commencer.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "4bb20274",
+      "text": "Dir sidd elo prett fir d'Beispiller. Dréckt {ok_button_label}, fir unzefänken.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "0b7807b2",
+      "text": "Está agora pronto/a para os exemplos. Prima {ok_button_label} para começar.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

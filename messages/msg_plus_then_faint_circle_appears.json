@@ -1,0 +1,59 @@
+{
+  "id": "msg_plus_then_faint_circle_appears",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "9dcb9811",
+      "text": "You will see a + in the middle of the screen. Then a faint circle will appear on the left or on the right."
+    },
+    "de": {
+      "version": 1,
+      "hash": "5d7a2755",
+      "text": "Sie sehen in der Mitte des Bildschirms ein +. Danach erscheint links oder rechts ein blasser Kreis.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "88a283f3",
+      "text": "Verá un + en el centro de la pantalla. Después aparecerá un círculo tenue a la izquierda o a la derecha.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "3862cef1",
+      "text": "در میانهٔ صفحه علامت + را می‌بینید. سپس دایره‌ای کم‌رنگ در سمت چپ یا راست ظاهر می‌شود.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "a216b232",
+      "text": "Vous verrez un + au milieu de l'écran. Ensuite, un cercle pâle apparaîtra à gauche ou à droite.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "c7f97487",
+      "text": "Dir gesitt e + an der Mëtt vum Ecran. Duerno erschéngt e bleechde Krees op der lénker oder rietser Säit.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "92d517c5",
+      "text": "Verá um + no meio do ecrã. Depois, aparecerá um círculo ténue à esquerda ou à direita.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "msg_to_say_where_star_was_shown",
+  "source_language": "en",
+  "content": {
+    "en": {
+      "version": 1,
+      "hash": "9cfb8633",
+      "text": "Your job is to say where the star was shown."
+    },
+    "de": {
+      "version": 1,
+      "hash": "85292786",
+      "text": "Ihre Aufgabe ist es, anzugeben, wo der Stern gezeigt wurde.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "es": {
+      "version": 1,
+      "hash": "3a8a58b7",
+      "text": "Su tarea es decir dónde se mostró la estrella.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fa": {
+      "version": 1,
+      "hash": "19ecf27f",
+      "text": "کار شما این است که بگویید ستاره کجا نمایش داده شد.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "fr": {
+      "version": 1,
+      "hash": "a512b925",
+      "text": "Votre tâche est de dire où l'étoile s'est affichée.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "lb": {
+      "version": 1,
+      "hash": "830a6004",
+      "text": "Är Aufgab ass et, ze soen, wou de Stär gewise gouf.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    },
+    "pt": {
+      "version": 1,
+      "hash": "9c2bbaf1",
+      "text": "A sua tarefa é dizer onde foi mostrada a estrela.",
+      "source_version": 1,
+      "status": "draft",
+      "produced_by": "machine"
+    }
+  }
+}
